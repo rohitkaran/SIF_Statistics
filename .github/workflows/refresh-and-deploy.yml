@@ -35,6 +35,11 @@ permissions:
   contents: write               # commit refreshed nav_data.json + portfolios/ back to main
   issues: write                 # open an alert issue when the monitor detects changes
 
+concurrency:
+  # Shared with nav-quick.yml (hourly) so the two never race each other's push to main.
+  group: data-refresh
+  cancel-in-progress: false
+
 jobs:
   refresh:
     runs-on: ubuntu-latest
