@@ -43,6 +43,7 @@ newest funds not yet disclosed (Summit/Invesco, Infinity/Kotak, Prism/Jio — fi
 | `portfolios/raw/<amc>/<period>/…` | Original Excel/zip saved verbatim (committed). |
 | `portfolios/data/<period>/<amc>__<fund>.json` | Normalised holdings (committed). |
 | `.github/workflows/refresh-and-deploy.yml` | Daily NAV + monthly portfolio refresh → commits data back → deploys Pages. |
+| `.github/workflows/nav-quick.yml` | **Hourly** (:17) latest-NAV check; full history pull + commit only when a NAV changed. Added 2026-12 because GitHub was starting the fixed-time crons 9-11h late, so the site showed yesterday's returns all evening. Shares the `data-refresh` concurrency group with the main workflow. |
 | `db/schema.sql` | **D1 schema** for accounts + newsletters. Apply once with wrangler; bind as `DB`. |
 | `functions/_lib/*.js` | Shared edge modules (session/HMAC, SQL, Resend, digest builder). No handler export ⇒ no route. |
 | `functions/api/auth/*`, `account.js`, `unsubscribe.js` | Magic-link sign-in, preferences, opt-out. |
