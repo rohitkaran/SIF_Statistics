@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T14:35:10Z",
+ "generated": "2026-12-03T00:55:14Z",
  "refresh_seconds": 1800,
  "count": 140,
  "sources_ok": [
@@ -17,13 +17,609 @@
   "Mint Economy",
   "RBI",
   "SEBI",
-  "The Guardian"
+  "The Guardian",
+  "US Federal Reserve"
  ],
  "sources_failed": [
-  "US Federal Reserve",
   "Yahoo Finance"
  ],
  "items": [
+  {
+   "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
+   "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
+   "source": "CNBC International",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-03T00:47:35Z",
+   "summary": "Huang, the embattled CEO of the company at the forefront of the global AI race, is scheduled to publicly testify before the Senate banking committee Thursday.",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Will Oil Prices Keep Rising in December 2026?",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOelZtS2YwNXF6OWNfa1B6V1RSOXFWVDdTUXVZRFU5QVAxbTRlRTd4NWJWWFItRjJvSi1NT1d1NGtjSUhnSXBBN3FFX3lnOEMzWWlvWDdJSjFvZWFqQmNPXzlXdTFfNnN6SWJzcWVoNmJXNS1nVEItZ0tKRmtEV1lHRw?oc=5",
+   "source": "CryptoRank",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-03T00:45:21Z",
+   "summary": "",
+   "categories": [
+    "Commodities & energy"
+   ]
+  },
+  {
+   "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
+   "url": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
+   "source": "CNBC International",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-03T00:39:07Z",
+   "summary": "HHS and USDA proposed the first uniform federal research definition for ultraprocessed food.",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "XRP faces risk from shifting US policy landscape as market watches for further Federal Reserve signals",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVjM5N3NwT2JlejM0Vm5Ha0xtbWlUWEktczUtQ1pOU0lnNk1OV2NveHNXenFGbVJ1Umo5RUR3VVV1UjlJaHdiRDMwUmxTbVRXajk1V3padFhmc0RUMl82S09sWnd0YU94ZGtBUnhaU2FCbXNZMHZ3RWVsOGJDYm5QNnppX2FBSXg4VHRfcWFGM00?oc=5",
+   "source": "Traders Union",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-03T00:37:31Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates"
+   ]
+  },
+  {
+   "title": "Inside India newsletter: Why frontier AI won’t break India’s IT industry",
+   "url": "https://www.cnbc.com/2026/12/03/india-ai-software-niftyit-tech.html",
+   "source": "CNBC International",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-03T00:34:53Z",
+   "summary": "The conflict between AI labs wanting to maximize token bills and services companies trying to lower the costs could work in favor of Indian IT companies.",
+   "categories": [
+    "Geopolitics & trade",
+    "India"
+   ]
+  },
+  {
+   "title": "CICC | Precious Metals: Awaiting a Shift in Interest Rates",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLXRjb3Y3WnpqX3pPcVZEQm9iWm92VmRtVlhub0xJdWsxZmQ5RUFiZWs1dGJjMVA1QXpmeW93SndJbzdvWjY4MG5zbmZsLTd0VEs2b2dyRTFvWWFYemViNVgzQ1YxZXdweHV4NXB1eGNPZm5UZHc0SEtxeERoalNBSHZrdVRDWGd2Zl96Vjl0ZUxpZkF5aE5TSEQzVWdNaEU?oc=5",
+   "source": "富途牛牛",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-03T00:31:20Z",
+   "summary": "",
+   "categories": [
+    "Commodities & energy"
+   ]
+  },
+  {
+   "title": "AI cyberattacks stir business leaders on who should shoulder the costs",
+   "url": "https://www.investing.com/news/stock-market-news/ai-cyberattacks-stir-business-leaders-on-who-should-shoulder-the-costs-5062964",
+   "source": "Investing.com",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-03T00:30:24Z",
+   "summary": "",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Farms, fans and factories: why this November saw a crazy scramble for power",
+   "url": "https://www.livemint.com/economy/india-power-demand-november-delayed-winter-onset-electricity-discoms-11796210071850.html",
+   "source": "Mint Economy",
+   "region": "India",
+   "official": false,
+   "published": "2026-12-03T00:30:23Z",
+   "summary": "India’s electricity demand hit a November record as unusually warm weather, dry conditions, increased irrigation and strong industrial activity drove consumption higher. Discoms are now securing additional power, as demand and shortage risk",
+   "categories": [
+    "India"
+   ]
+  },
+  {
+   "title": "India legacy one visit, the Paytm loss and Ajit Jain",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-legacy-one-visit-the-paytm-loss-and-ajit-jain/articleshow/136395704.cms",
+   "source": "ET Markets",
+   "region": "India",
+   "official": false,
+   "published": "2026-12-03T00:29:29Z",
+   "summary": "Warren Buffet's relationship with India's economy was largely limited throughout his career to limited investments and one visit. He made a notable $300 million investment in Paytm, which eventually incurred losses for Berkshire Hathaway. D",
+   "categories": [
+    "India"
+   ]
+  },
+  {
+   "title": "U.S. stock futures fall as Nvidia faces more scrutiny, rate hike jitters grow",
+   "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-as-nvidia-faces-more-scrutiny-rate-hike-jitters-grow-5062959",
+   "source": "Investing.com",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-03T00:29:06Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates",
+    "Markets"
+   ]
+  },
+  {
+   "title": "What Warren Buffett can teach families about estate planning",
+   "url": "https://www.marketwatch.com/story/what-warren-buffett-can-teach-families-about-estate-planning-c5c5fe17?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "region": "US",
+   "official": false,
+   "published": "2026-12-03T00:24:00Z",
+   "summary": "As people mourn the iconic investor, they should also heed his estate-planning wisdom.",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+   "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-03T00:10:18Z",
+   "summary": "The Nvidia boss is set to be questioned again in a US Senate hearing on Thursday.",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "'It used to be against my morals': The young defence entrepreneurs",
+   "url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-03T00:08:05Z",
+   "summary": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
+   "categories": [
+    "Geopolitics & trade"
+   ]
+  },
+  {
+   "title": "Wall Street ends mixed; Nvidia weighs on Nasdaq",
+   "url": "https://www.investing.com/news/economy-news/nasdaq-futures-slip-as-ai-rebound-loses-momentum-5060952",
+   "source": "Investing.com",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-03T00:06:57Z",
+   "summary": "",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility",
+   "url": "https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-03T00:01:33Z",
+   "summary": "The Candy Kittens founder on the cost of taking shortcuts, and building a personal brand.",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+   "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-03T00:01:15Z",
+   "summary": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
+   "categories": [
+    "Geopolitics & trade"
+   ]
+  },
+  {
+   "title": "'Real' rates at zero show Fed has room to hike",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZldJNFBYZHJwaU1HWXRabi1WeXgweF9LMkR6NDZ1bTMwRWhKVWFlZ1l4ZFFJcWY1NXhoNUtub0gtVUN3MGI2MFd2RjRfNDByZUQ3b0FsTFItSVpTWU5CQmRuYlVNUzJmTWhva2NHQU8zWktoUXZRZVJ4STZLVGp5N2xRQThKbE1VNHRuMXlMcGR5bVNNNU9hT1NIUTdiU1JWalBJNGhER1lRMlI0LVZfTVFHQ0pKekdIeS15ZTIwY2JveGpBNzRtMkRnVkM0dURwS3dJdW0wRk9DVGpIZHc?oc=5",
+   "source": "Reuters",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T23:30:29Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates"
+   ]
+  },
+  {
+   "title": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’",
+   "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
+   "source": "CNBC International",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T23:16:08Z",
+   "summary": "Commerce Secretary Howard Lutnick is scheduled to appear before the Senate banking committee Dec. 17 about Nvidia chip exports and potential diversion to China.",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "CHECKS AND ELECTRONIC TRANSFERS—Fed finalizes rule permitting intermediary banks in FedNow transfers",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOMW1uSU9wNzY1ajFMWTl3Z3p3VjFZS1JJY3JXNDd3WjNzSGNVSlBOMGtncE1lbVFrX2phb2t4M2VucnRzWVV6VVEyblAwNFZnQURvcXNoZ1A4d3RkQm81R1h6RmxaOVdsSEtFdE80bzVNQ196b3FGcGxGLS1pU0w5d1RlcS1zbUtOX0FnTWlveDNxbkZTd3dFRDI1SWhyMWhCd1hNNDlldlRrNHBRXzZxVkdRSlB6cHVIdDhJUE9GcXdwOGdQaFltd1JxTDIyZ1dQVVI1M3Y4Ukx1ZnlfbFNMLTRucjRJQ01haG5Rc3dZRHZsMndmM1pzR3JhSHo?oc=5",
+   "source": "VitalLaw.com",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T23:11:51Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates"
+   ]
+  },
+  {
+   "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+   "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+   "source": "CNBC International",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T23:09:21Z",
+   "summary": "Salesforce beat on the top and bottom lines but issued a disappointing forecast for the current quarter.",
+   "categories": [
+    "Markets",
+    "Corporate & deals"
+   ]
+  },
+  {
+   "title": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died",
+   "url": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "region": "US",
+   "official": false,
+   "published": "2026-12-02T23:03:00Z",
+   "summary": "Buffett once said he thought the stock would gain ground upon his death because investors would start speculating about a breakup of the conglomerate.",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Canada taking Trump's threat of new tariffs seriously, negotiator says",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTE1NTXA5SWczTWNnUTRfdGFkZ05zYWQ2bmtMTjlYTlQ4TUY5VHpsWk92blFacFFlN3hVQ0gwVXNnQTNlU2ROWFUycTNHbUJ5bjJnTHQ3R2ZyQUpKZmRIa2lDSmY4SDhmSmc1d19VMkFxeEw0ZXljRm5kd21teE1ZWG1OQlFDM1NwZDJ6QWRjOHc3WVZ1djN5Nm95TncwVHNHOEc2S2N4MDRrY1BsVndESnBvNHpiRzV0Zmc?oc=5",
+   "source": "Reuters",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T23:00:47Z",
+   "summary": "",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "'I'm on a low income. This economy's like a bin fire'",
+   "url": "https://www.bbc.co.uk/news/articles/cqx2elgnjyr0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T22:48:25Z",
+   "summary": "Scots on a range of incomes talk about their finances and how the Scottish Budget affects them.",
+   "categories": [
+    "India"
+   ]
+  },
+  {
+   "title": "Jensen Huang accused of ‘willful blindness’ by lawmaker as another says he admitted Nvidia chips were smuggled to China",
+   "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+   "source": "CNBC International",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T22:46:46Z",
+   "summary": "\"We need to know if Nvidia broke export control laws ... and if the administration turned a blind eye,\" said Rep. Ro Khanna after Huang's testimony.",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies",
+   "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
+   "source": "CNBC International",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T22:41:51Z",
+   "summary": "Congress continues its investigation into Nvidia and CEO Jensen Huang, as the company's general counsel Tim Teter answers questions from House members.",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Much of Wall Street rises, but Nvidia’s drop keeps the U.S. stock market in check",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONVo3LVgtX0lCWURNT1JzbVNPU1hZaHlmVmhOVy1fTlZTQXcxdS0teDdkM0hPanlzNzhnT1FPME5iV1libG8wYkFMc1IwQ0NGNXJRaFN1XzlPV09MRE5VSWx0Yl9lclRQaUUtY2VGN1hOUVBVOVdTXzJzUklUd3h5X0h4aU9ULWxYcW1VeVo1REZ4WkFzU2FWN3BLcnFsanpZWHFhSWZ0V3h2cjJESmVpdElkQ2E4NUV5SDVTRzFwd08?oc=5",
+   "source": "Florida Politics",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T22:41:39Z",
+   "summary": "",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Decision on Rosebank oil field likely to be pushed into next year",
+   "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T22:37:03Z",
+   "summary": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.",
+   "categories": [
+    "Commodities & energy"
+   ]
+  },
+  {
+   "title": "Anthropic gives the encryption industry a scare. What investors need to know",
+   "url": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
+   "source": "CNBC International",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T22:36:39Z",
+   "summary": "A leak from Anthropic is posing theoretical threats to next-gen cryptographic standards",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Warren Buffett wanted the richest Americans to pay more in taxes. ‘He changed the conversation, but he didn’t change the tax code.’",
+   "url": "https://www.marketwatch.com/story/warren-buffett-wanted-the-richest-americans-to-pay-more-in-taxes-he-changed-the-conversation-but-he-didnt-change-the-tax-code-2315447e?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "region": "US",
+   "official": false,
+   "published": "2026-12-02T22:21:00Z",
+   "summary": "Buffett’s name is still attached to a proposal to increase taxes on millionaires. It hasn’t happened yet.",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+   "url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "region": "US",
+   "official": false,
+   "published": "2026-12-02T22:18:00Z",
+   "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "US inflation could cool to 2%, but be careful what you wish for",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOVVzWHU2bllab1Z6NWdtREdOdzYzZEVlZ2dqZThtZXdrVmRDck95bk95ajBuTC12SkhXbUtvQW9YSFZqSEFVVWNNYXZxU1pvc0syWm1HU0cwS1cyNlMwejZYNkNFQmZFNktyUEN1Rlh1aEJuRlYxX0w1c2RnRzJQeG9FakZLRzk4VE1wVlg0aE00a1FXa1pRblpRXy16NVJXZHk4ZDdZdC1Rc1RwbG0tdy1Qejg5VEE?oc=5",
+   "source": "The Star",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T22:11:50Z",
+   "summary": "",
+   "categories": [
+    "Inflation & growth"
+   ]
+  },
+  {
+   "title": "Government confirm 'historic' £1.7bn rail fleet deal",
+   "url": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T22:00:36Z",
+   "summary": "Alstom is chosen to deliver the new fleet, which will be built at its base in Derby.",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
+   "url": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "region": "US",
+   "official": false,
+   "published": "2026-12-02T21:53:00Z",
+   "summary": "Snowflake accelerated product-revenue growth for a fourth straight quarter, though less profitable AI workloads weighed on earnings.",
+   "categories": [
+    "Markets",
+    "Corporate & deals"
+   ]
+  },
+  {
+   "title": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth",
+   "url": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "region": "US",
+   "official": false,
+   "published": "2026-12-02T21:49:00Z",
+   "summary": "Salesforce beat earnings and revenue estimates but projected a fourth-quarter slowdown as acquisition tailwinds fade.",
+   "categories": [
+    "Inflation & growth",
+    "Markets",
+    "Corporate & deals"
+   ]
+  },
+  {
+   "title": "Inflation Pressures & Strengthening USD Impact Aussie Dollar Forecast",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUXU5ZlpSMFA3ZTB1a0tnTE9jbmVDNTJKNUc4WVdTT2MtYWZRXzFXazRkSGF4U2pmeG5JcjlzLW9oRXJqVTJZQXRjN1BXRmNZUFAxbjduNmIwcDNLSlZJZXo5RWx6aU55NEhzNHFQSUhZZmctak1JS3BOclJPb0dPUjJBcG5TR3VlMHdnV21SR3o4N2ZaRXc0ZkQ4ZnFDUElfWVhB?oc=5",
+   "source": "East & Partners",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T21:45:45Z",
+   "summary": "",
+   "categories": [
+    "Inflation & growth",
+    "Currencies"
+   ]
+  },
+  {
+   "title": "Sandisk’s stock may be ‘underestimated’ even after this year’s big rally",
+   "url": "https://www.marketwatch.com/story/sandisks-stock-may-be-underestimated-even-after-this-years-big-rally-484ccd01?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "region": "US",
+   "official": false,
+   "published": "2026-12-02T21:40:00Z",
+   "summary": "A Rosenblatt analyst says investors underappreciate the durability of Sandisk’s demand and earnings.",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Coinbase Asks Fed to Allow USDC Rewards; Banks Push Back, Calling It a GENIUS Act Workaround",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xM3J5UU5RZDJ0dDBNaS1JYnhoU01qODE3SEhSVk5RZ2NwUDI5QUJBaUFPZzQ5M2VXS2NOZmFyQ0U4eXpxaFo4bHFFUTBtMDAzZVhheFVIRmZwVkwyZXMxamlDdVJ0bUUzOUdYM2VTSmhFRENRc0E?oc=5",
+   "source": "BigGo Finance",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T21:36:00Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates"
+   ]
+  },
+  {
+   "title": "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
+   "url": "https://www.bbc.co.uk/news/articles/cq98x906k86go?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T21:35:09Z",
+   "summary": "Ford said owners \"can continue to drive their vehicles\" however urged people to stay alert for issues including the smell of exhaust fumes.",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "I found three magic beans to grow my finances. Warren Buffett would approve.",
+   "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "region": "US",
+   "official": false,
+   "published": "2026-12-02T21:30:00Z",
+   "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "NSA urges faster encryption upgrades as AI discovery raises security risks",
+   "url": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
+   "source": "CNBC International",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T21:28:43Z",
+   "summary": "NSA urges faster post-quantum cryptography upgrades as frontier AI research raises new questions about long-term encryption security",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Donald Trump's New Proposed Tariffs Could Make Kevin Warsh's Job Harder. Here's What That Could Mean for the S&P 500.",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPOFphZXhhMEVJemdnWmF0eEZvSVNGbXZQRFhydkt3M1I2WUpNY2RGX3Z4V3BNM3ltdmJKQzFsTTJjRGZwWWFlZFdhVVZsb2hHVjZqZVhyLXdPZERaNm40cHh2dVpYanlFY1A2TjZGVkFhVHJYNWtKQVE1a1ZYN0xmUlVPTk5mQXNZYnVlaE81SDZSY3ZHal82cEViZC1MdEVRb2VpU1huZHU1Y3ZMRy03U1ZaOElLX0xYek54OUt2SHhmUEV4blF6Z182QzJHVEZEaUo1aUVfSXZVQ3haM3pLeWtDN210NVh4RkxEZUlsNWd0U29JdkNvRWRTV01aWTR5d3lQVVlJMVdMV3ZtSUFvd1JKa0MtNHFzSWpVV3l4bE5vUQ?oc=5",
+   "source": "The Globe and Mail",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T21:25:59Z",
+   "summary": "",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "The 'VIX' just did something it hasn't done in 40 years",
+   "url": "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html",
+   "source": "CNBC International",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T21:20:04Z",
+   "summary": "The VIX just has an historic decline. Here's what the market has done under previous collapses",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Amazon's Twitch CEO plans to leave livestreaming site after nearly four years",
+   "url": "https://www.cnbc.com/2026/12/02/amazons-twitch-ceo-to-step-down-from-livestreamer.html",
+   "source": "CNBC International",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T21:05:01Z",
+   "summary": "Twitch CEO Dan Clancy said he plans to step down from the role but will remain until his successor joins.",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
+   "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
+   "source": "CNBC International",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T21:04:02Z",
+   "summary": "Huang had been absent from the conference's first day as he testified on Capitol Hill.",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Trump tariffs may complicate Fed policy, pressure S&P 500: report",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNW0tbnRvUjFnWlJ0cnZhOExsSjc4V0IwSFQ1RG14U3pJTEdrWk9PTDAwVkhhVUtMQ1hUdDFzMmx6QVc5ZWpJRURlTW5mOUJRcHNYQ19KQXBsZFVSWVY1ZUtfaklBc1U3UzNNMFFycGxGUHI5SktTcFNMS05TajFVdEdWMmpMUVp6WEdYcDBhWjRkNVZO?oc=5",
+   "source": "Crypto Briefing",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T21:02:17Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates",
+    "Markets"
+   ]
+  },
+  {
+   "title": "XRP Price Falls To $0.94 On Federal Reserve Rate Hike Bets",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUl9rWGkwcGhJR1RnMDB6TmQwV28zZ3A2LVB2Tm5yMmZWbnlQX1RlNjBtSW5rdjZCOWpuTm5GaklNTWFXRDRMV2MyS3ctVVZ4ZXc5aDR0ZWlOTUt2UDdvbG0tX3dxWVhKQlRTOGtOWmtKeXNtbW9EM3FldjFkSjRkMlhfcmZrbTFYaldwaw?oc=5",
+   "source": "MarketForces Africa",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T20:54:27Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates"
+   ]
+  },
+  {
+   "title": "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling on Thursday",
+   "url": "https://www.marketwatch.com/story/whats-at-stake-as-nvidia-ceo-jensen-huang-faces-public-senate-grilling-on-thursday-fa83a16e?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "region": "US",
+   "official": false,
+   "published": "2026-12-02T20:33:00Z",
+   "summary": "Rules around access to advanced U.S. chips have been debated for years, and Huang’s testimony could drive momentum to implement more, experts say.",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "What happens to Berkshire’s ‘enormous’ cash pile after Warren Buffett’s death? Perhaps something he long avoided.",
+   "url": "https://www.marketwatch.com/story/what-happens-to-berkshires-enormous-cash-pile-after-warren-buffetts-death-perhaps-something-he-long-avoided-eba7bb51?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "region": "US",
+   "official": false,
+   "published": "2026-12-02T20:09:00Z",
+   "summary": "Berkshire’s biggest post-Buffett shift could be paying a dividend.",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Business Insider to cut a quarter of staff as AI disrupts website traffic",
+   "url": "https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai",
+   "source": "The Guardian",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T20:01:10Z",
+   "summary": "Marking its third round of job cuts this year, an internal memo sent to staff said the company is ‘making significant changes’ Business Insider has announced plans to cut approximately 25% of its workforce, marking its third round of job cu",
+   "categories": [
+    "Markets"
+   ]
+  },
   {
    "title": "RBI invites public comments on the Draft “Reserve Bank of India (Treatment of Wilful Defaulters and Large Defaulters) Directions, 2026”",
    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64107",
@@ -31,10 +627,109 @@
    "region": "India",
    "official": true,
    "published": "2026-12-02T19:55:00Z",
-   "summary": "",
+   "summary": "Reserve Bank of India had framed a scheme effective April 1, 1999, requiring banks and notified All India Financial Institutions to report details of wilful defaulters. Representations have been received from banks highlighting the operatio",
    "categories": [
     "Central banks & rates",
     "India"
+   ]
+  },
+  {
+   "title": "Federal Reserve Finalizes Rule to Expand FedNow Intermediary Transfers",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZjBjanRybDZsb1M1MnJwTVJnN2ZUWjZDbHFrUVEzcW5tdDFtUDZqRWZBd1VDQzl4X2hjYXBTbmg5V3UteU5uTUhNdUpWWlVFenRBQXVrVFhNOElEaHBSWkJqdURkekFhRk1ZYXBJVnVqU09ZSzVMSmktWUowRnNXeTh2QTk5UzhBNzA3MG0xdFlPTnhDdkU5SXVITjliVlBsdEt4QmZMN3BlM0VWcnBFS1Eyaw?oc=5",
+   "source": "FF News",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T19:44:43Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates"
+   ]
+  },
+  {
+   "title": "Odds Fed will hike benchmark rate on Dec. 9 are 100%: Futures traders",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQndrQWt0QVpQSDB0dmRHbkVGRjh2NGxta1pjU3loUzdxZ1NWTUxTT2ItVVdlNkFIX1o5LXlIaXpLUFp2WktueTdWaVh4Ty02dGR1NktteDRremo4c3lCUzhrdHNTbms3dWRyMURJYndXUGVLaEdabV9sRjNHcFNiSEI0b1U2a1dMZzdndXQxMG0tX3V0UHJ1em1UbVlmZVo3SU00?oc=5",
+   "source": "WardsAuto",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T19:42:17Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates"
+   ]
+  },
+  {
+   "title": "Diverging Fed and RBA rate expectations fail to dent Australian Dollar gains",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTjVvc0NXS2hCZWJuSHppeDhCUWJrZGJLLXNyaFVOX1pYU1BaTlg5RnNaSXluMmhQUzdlZE5XSG42M1BFOHlXbHZIeWE3d080cU94Sk1TNmZHQnhEU1FFODdxZFJpX21UOVMzdFdaaEdaS29iMEt6VC1jNDVKaV83YzdNNGJaTnczQTVnRlpLakN6dGxGa0o5WlJZTDh2SVZKRzdRczJlR3pqcWdZRjVnX2hkLUpvR0pJVzdhZ3R0OXJqX0FhZEYxZ1VYOXk3V250aEtSYVlFSzdZdWdQRzVJ?oc=5",
+   "source": "www.tmgm.com",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T19:33:30Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates",
+    "Currencies"
+   ]
+  },
+  {
+   "title": "Australian Dollar maintains gains despite divergence in Fed and RBA rate expectations",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPd0NnNkVuVUYtSmhsb3RISU5EX0xuNHpuSENEYzJLNmk3aWRrcFc2clZZU3FNM2N1UzFNdjlwWXhLWWRZb0ItOVM1YVZjT3BxcnhYb1F2WG9KeDZSLURtbzAzNkU3amxvUjlUWXRwNm1Ya3ljVmN2M3Mtc1F6aWNtNU41bUdpd1E5MVRLWFliMkh6T3hqZmFtZE10Mzh4WDJNSzhsUnF4YlFhOVJFV0xMc013OWpGOXJyR2UxRk9EQk43OEpOZ1dxMThScmtaSGhFZldNcmE3T0ozS1VXODNV?oc=5",
+   "source": "www.tmgm.com",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T19:33:16Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates",
+    "Currencies"
+   ]
+  },
+  {
+   "title": "Australian Dollar holds gains despite diverging Fed and RBA rate expectations",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUGhnaDU2UU4yOENvMV9CbFY4NXJ5bHZqWEZQQkNld29FWEFjTVYzMUdUemxZSS11VkF2QnhXbXR2b2NXT3lpZERSbk5sZmNMVWxVWUQ1SkhQdHd4Vk9TMEZlVzVzTF9DdGxvcnRMU3h5ZVdrdnI4WmNMSjhUZU9iSy10YVBnM3FIay1uc0FVQzlrSWpRRUFqdmk2cXUyNnhNdm9Vb3AxWW9zN3RLNV9Cd2Y1TFlFYjNvMUNWMFprcTNkNXFLeUp4OHJHZndlZ2xBQ0N0RHpPSzBrSTA?oc=5",
+   "source": "www.tmgm.com",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T19:33:11Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates",
+    "Currencies"
+   ]
+  },
+  {
+   "title": "Private capital formation rising on strong demand: CEA Anantha Nageswaran at ET India Ascends",
+   "url": "https://economictimes.indiatimes.com/news/economy/indicators/private-capital-formation-rising-on-strong-demand-cea-anantha-nageswaran-at-et-india-ascends/articleshow/136389276.cms",
+   "source": "ET Economy",
+   "region": "India",
+   "official": false,
+   "published": "2026-12-02T19:17:13Z",
+   "summary": "India's economy demonstrates solid growth with rising private investment and improved export competitiveness. Structural reforms initiated in recent years are starting to produce positive outcomes. The chief economic advisor highlighted the",
+   "categories": [
+    "India"
+   ]
+  },
+  {
+   "title": "India's next big growth cycle could bring Rs 155 lakh crore in investments by 2031: Crisil",
+   "url": "https://economictimes.indiatimes.com/news/economy/finance/indias-next-big-growth-cycle-could-bring-rs-155-lakh-crore-in-investments-by-2031-crisil/articleshow/136389202.cms",
+   "source": "ET Economy",
+   "region": "India",
+   "official": false,
+   "published": "2026-12-02T19:16:21Z",
+   "summary": "India is projected to experience a major investment cycle from 2026 to 2031, with capital expenditure projected to reach Rs 145-155 lakh crore. This growth will be propelled by interconnected sectors including energy, infrastructure, manufa",
+   "categories": [
+    "India"
+   ]
+  },
+  {
+   "title": "Apollo's Slok Warns Warsh: Don't Repeat Europe's 2011 - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYi05eHNOZkwzU1ZoLXo4VVdhYk9ma3BLLThTNEdaa09Eem81N1E1cnA1OEVOOS1EQkNtZzJPUlJBTlJNa1VCN3VYb3BOa2lZMHJ6b2lyOWgwT09hYzhoWDNaNFNHS0JlbkoxQWVIMFhYWDNfY3NjbVliWW5mMV9EcWswV3A3TmxBWmFBZlE0VzdldVdNSXNiSnZMNXAzSk5RLXNwbVhGU2tpNWU2bERVT3B1RzZObVdMd3lMT3lqeGdjcFlKT0xMNQ?oc=5",
+   "source": "Benzinga",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T19:08:11Z",
+   "summary": "",
+   "categories": [
+    "Markets"
    ]
   },
   {
@@ -64,6 +759,141 @@
    ]
   },
   {
+   "title": "ET India Ascends Summit: FDI inflows to go past $100 billion this year, says Amardeep Singh Bhatia Secy, DPIIT",
+   "url": "https://economictimes.indiatimes.com/news/economy/policy/et-india-ascends-summit-fdi-inflows-to-go-past-100-billion-this-year-says-amardeep-singh-bhatia-secy-dpiit/articleshow/136388536.cms",
+   "source": "ET Economy",
+   "region": "India",
+   "official": false,
+   "published": "2026-12-02T18:53:26Z",
+   "summary": "Trade pacts enable companies to lower input costs and supply products to destination markets at competitive rates, Amardeep Singh Bhatia Secy, DPIIT, said, adding: \"These FTAs with developed countries provide a clear visibility of demand, d",
+   "categories": [
+    "Geopolitics & trade",
+    "India"
+   ]
+  },
+  {
+   "title": "Five UK trade unions urge PM to ditch plans for third Heathrow runway",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/02/five-uk-trade-unions-urge-pm-to-ditch-plans-for-third-heathrow-runway",
+   "source": "The Guardian",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T18:09:21Z",
+   "summary": "Letter to Andy Burnham expressed scepticism about job creation claims and fears for environment Five of Britain’s biggest trade unions have urged the prime minister to ditch plans for a third runway at Heathrow . The unions said the governm",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "India Seeks Lower US Tariffs As Both Sides Conclude Fresh Trade Talks",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVGZDS3RSdHJ3V3BhMFRKWVk4Y1E2eVZYdnYtaFZLa3ZoNzZicVNGN21FY1NWZW82WGdkMnBNT2x2RGdpMmE4R2JEMUE3d0M2blplTXJGNDZHaElIRG12WWlXUWcwTms1enk4R0lwTVpxbDcteHhzV3FMMXBDNG9ob2ZFYzdoNTNkbjVJVHpzeU1ETC1DcU1z?oc=5",
+   "source": "IndiaWest",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T18:07:45Z",
+   "summary": "",
+   "categories": [
+    "India"
+   ]
+  },
+  {
+   "title": "The Fed Is Expected to Rates Again: Here's What It Means for Savers | Banking Advice | U.S. News",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZHZobHBQQjU1SWZtRk52M1Z6SEVfSU1xZFlaNXdtYkxEMFlaVHhDb0FfQ2VWOTYtMzFmMmVteEJraS1mU3dqMTVFVFdHSExKQmhRNEJpOGVyUTc2SXlDVGh6QndjVXBDTENnRW92eVhIcG5CZjk2RExDdWJ3TkRPWG9ZV0ZnT0JYTkYzVjdR?oc=5",
+   "source": "U.S. News & World Report",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T18:04:00Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates"
+   ]
+  },
+  {
+   "title": "Inflation Signals Bolster Perks of Active Bond Investing",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSmhHcmdzY3doYzE1QUFJTi1mVmpjNzVXX29pYXZRb0VvdXJWcU1tWk05QjRaajdUQ0xvNGFOMlIxYndDdzlTQ3NER3hLYTRzSlJDdlBURlhfeGFPclZEbkJpTkJFdGJ3R2gteWw0b3VEU0wtWmN2U0dZVE1nd292ckJHX3pmam1WRmVxN2JVRk9pLTFEY09LcUM5clZJUQ?oc=5",
+   "source": "ETF Database",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T18:00:05Z",
+   "summary": "",
+   "categories": [
+    "Inflation & growth"
+   ]
+  },
+  {
+   "title": "Rosebank oilfield decision likely to be postponed until 2027",
+   "url": "https://www.theguardian.com/politics/2026/dec/02/rosebank-oilfield-decision-likely-postponed-2027",
+   "source": "The Guardian",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T17:41:46Z",
+   "summary": "Energy secretary has not yet told regulators whether she wants to approve project that has split Labour party The energy secretary has not yet told regulators whether she wants to approve the Rosebank oilfield, the Guardian has learned, mea",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Will the Fed ‘shock people’ at its December 2026 meeting? Fed’s Waller thinks a half-point hike may be needed",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeHBOQ2lWZlFzc1MyMnZsUmpMbzFyd2tHVUVnZFhvcm02bnhWcnBYRVdWQUc3VXE2MG9xV0dhS0JKX19UdlE5S1pDNVBrNEN5WEtzc2V4a0J3V0dsUXhFM05FR0VLOHhQSHhXUjhkVGE2WWs4d0UzM2FfVDE4dWpDTkpGYzhrWF9PUHZ5V0l3YmtBSG5tLTZkM1pkdEFjNVJZbXRxQmRtSG5NczdITUlxQjFWYmtwOWhad1BJTDBhRTZRZGRaa3hYN3loLTk1d0lfdGpXcw?oc=5",
+   "source": "Chase Bank",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T17:40:10Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates"
+   ]
+  },
+  {
+   "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
+   "source": "ECB",
+   "region": "Europe",
+   "official": true,
+   "published": "2026-12-02T17:30:00Z",
+   "summary": "",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "India, US wrap up three-day talks on first phase of trade pact",
+   "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-wrap-up-three-day-talks-on-first-phase-of-trade-pact/articleshow/136385466.cms",
+   "source": "ET Economy",
+   "region": "India",
+   "official": false,
+   "published": "2026-12-02T17:26:17Z",
+   "summary": "India and the US recently completed three days of negotiations related to a Bilateral Trade Agreement. These talks were prompted by the new tariffs imposed by the Trump administration last month. The US proposed tariffs of up to 25 percent",
+   "categories": [
+    "India"
+   ]
+  },
+  {
+   "title": "US Republican lawmaker accuses Nvidia CEO Jensen Huang of 'wilful blindness' – video",
+   "url": "https://www.theguardian.com/technology/video/2026/dec/02/us-republican-lawmaker-accuses-nvidia-ceo-jensen-huang-of-wilful-blindness-video",
+   "source": "The Guardian",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T17:10:08Z",
+   "summary": "US House lawmakers criticized Huang after a nearly 12-hour closed-door interview on Tuesday, saying he was evasive when questioned about the company's AI chip sales and links to China. House foreign affairs committee chair and Republican re",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Gold price action: Can Federal Reserve policy shifts revive demand amid a firm Dollar?",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQ3JsbjhES19MYjBpZzlmSlJxUW40blVSb0h3bUlRT1RkT0xWQ2IxbGZoNUNXV2xYSmlXazluMWZiZy02V3VKOGdsbE5WR0RWbkZWSzVwT1NzdWl1bzFkemx2UnBBal9KQV9ROTlRRk41M3l0WmNXZkpfeEU1MVRzQkR5Z1N1MkZUSkE?oc=5",
+   "source": "Traders Union",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T17:07:33Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates",
+    "Currencies",
+    "Commodities & energy"
+   ]
+  },
+  {
    "title": "RBI releases Annual Report of Ombudsman Scheme, 2025-26",
    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64104",
    "source": "RBI",
@@ -74,6 +904,349 @@
    "categories": [
     "Central banks & rates",
     "India"
+   ]
+  },
+  {
+   "title": "Banks Ask the Fed to Let Them Share a Stablecoin Issuer",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLVJnZ0JqQWJ6WGx3MTVkWWhtemdfN19sNk9nZERNVDYwR3RDUlBmX01jQ090VnlCaUZoZVdWaW11Szk0TlQwc1NBREs3Z3lhbTdmcmhsSVRzNUZ0UnhnWjhyZ0ZqdVo3aGVjMmFzWFZjU2FKRHdQQjlpTjluaURsTnV0M0hMY1l2Y3dkaTBYU2o2R3RubXJ0MkZ6TVNMdw?oc=5",
+   "source": "PYMNTS.com",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T17:03:37Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates",
+    "Crypto"
+   ]
+  },
+  {
+   "title": "Warren Buffett’s stockpicking skills were matched by his killer zingers",
+   "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/02/warren-buffett-remembered-zingers-economic-prowess",
+   "source": "The Guardian",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T16:48:36Z",
+   "summary": "Berkshire Hathaway boss’s annual shareholder letters contained gems that would be quoted for years When Warren Buffett’s annual letter to Berkshire Hathaway’s shareholders dropped each February, the first journalistic job was to find the zi",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Why market pros are growing worried that the Fed is about to make a big mistake",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdXh6V1YwdjlydnFyVVpwUkljRzhkTUhUMGVnMjV1Qk1SOXFSM21RbmNJUWN3ei05NUpuQThRYmM3VERVWTN1SkEzZG5iRHRwSmZ4WVh6VjB6bndmTklMdklIYjlad3kxc0N5aUpOTUhKS0YxcGthblViWlZZd0EwQVBZQlI3VUtBQm1OQUJ5QkRBSmNwZHRDc3pmd09TMktTbGJncWROUVBFZDdz?oc=5",
+   "source": "Business Insider",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T16:47:00Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates"
+   ]
+  },
+  {
+   "title": "Trump Just Targeted 14 Trading Partners With New Tariffs. Getting Rid of Them May Be Harder Than Wall Street Thinks.",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWldBUjBGblhvVEc1NXlLMlNQd1BsRDl6VEtJdkx3bEF6R3BVX2kySEVmdHVvT283UFlSZUZjSU5FVDBkbm5YYmU4N2Z3bU9Nc0RaMFZIZmRuQ0ctZ21RZHFyTGd2X2hKN3gzb3ktdkFEd1l1NWdkZ2k4ZldvaUFzdjRfODc4YU1TZXN3UWFVMkd6LUZRNW9oVDF6MUZqTFRjYTVFX3Nlaktacm0yb3VfajNXNWItSEt5Q25rTXhfVGhydlhITTY3Z1hUMU5ielBwR0s4SUx1T1dJNl83UHlGOXMySVpJeTVYQ1BJeEJFUQ?oc=5",
+   "source": "24/7 Wall St.",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T16:36:00Z",
+   "summary": "",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHhZUFZsVnd4X19SU2tJYnVtUngwMmxfdGY3bFhTM2NXVWwxeEhDMFVINjVjYnRjWG1jcTlSM3l0OE5YRXh3SlB1U291RHhQUXdmNFZTVWNTVFBia0xOcG9XTmVIUWpTcTdNb1UxdjJNZWhEWGwzSXVpWDdSa3dvMkdoVjVFbmNFclhnbXFwX1ZaNWtLYkUwcjdEWFFLSEtRbkg0ZHBiT0IwNXl6UlJ5MWV5Rmk?oc=5",
+   "source": "WSJ",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T16:22:58Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates",
+    "Markets"
+   ]
+  },
+  {
+   "title": "Reg Wrap: ECB executive says strengthening banks’ resilience ‘first priority’",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1VUUxLYU9RU2xNMGh3TUpDS2tKdkxUTENyc1dTd2dEREpRMzNUNGMtNG50dHV3OEltZTR1TXFud0xjUU1UN1pLYXBwdmxVYXU1UGZuRjFYU3RKM2Z2OFFsTEFfZUJXX2pLVGcwRlJHM1E5dWV5MHRvdTJn?oc=5",
+   "source": "TheBanker.com",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T16:22:06Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates"
+   ]
+  },
+  {
+   "title": "Increased Prosperity Among Retirees Is A Success Story, Giving Reason to Rethink Benefits",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVzF4WkQxaGNyTW1QbmEtLUtmYjhuRU50RlR1eW04d3NXdXFycUlrMWJ1bU5HMnlYbjNXRk5XUExIMnF2Um9CNVF4QTJpQWc4TVlpZV9vX0pKcmJIbWtUWnQwekNKMVRRbmRPNWc2cVNSaWNvbUtZdkhNNEJSbHlSLTgxclpxYm10UDBCYzgzV1pzTUxreTdjUGZ3dkM3eGQ1T3Vhb1BpbTY0VUJyXzhVaWdRblg0UQ?oc=5",
+   "source": "Tax Policy Center",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T16:20:05Z",
+   "summary": "",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+   "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T16:12:07Z",
+   "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday.",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Proposed US tariffs could ramp up pressure on air cargo",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX2JnSHluZU1MeUlMQlFvV2pHWTVMckZaVFZXSGJNOGFnM21XNVhoRml2R2ZFWmUzdWF0UHBrVUhaZm1aY2RJMlJfNGQtWEdUajRRbTdycmFxRTlVZmg5U2E2S1M0dmw5UnV4cHFvOTBmdlIzXzBaRHVVYTh5NUZyNXJoZS00WnZUeTNvQ1lWTTRYZFVBRldfU2Fsb0ZqcXJYQ3E0NFRJVUtOQQ?oc=5",
+   "source": "Air Cargo News",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T16:11:28Z",
+   "summary": "",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Vietnam EV maker reports over $1 bn Q3 loss despite rising sales",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/vietnam-ev-maker-reports-over-1-bn-q3-loss-despite-rising-sales/articleshow/136382910.cms",
+   "source": "ET Markets",
+   "region": "India",
+   "official": false,
+   "published": "2026-12-02T16:08:00Z",
+   "summary": "Nasdaq-listed Vietnamese electric vehicle maker VinFast lost more than $1 billion in the third quarter despite soaring sales, it said on Wednesday, following a prolonged trend. The figures come after VinFast reported net losses of more than",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "US Jobs Shock Keeps Markets Repricing the Federal Reserve Path",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb281eVZ6VEhkcHZiUk05M0dpam5zcHZaQkZTV0hUT2xIRFR4c2pXM243OFpLYUdFSFRCLVJQSnB2SUZfd3hZSTNWMTR2QVEyaDhvZUhRa1BhRkdURTd6TV9uN2FUSmxkYl8ySjY1WTY4RnlON195N2dCNk9WT05pOTVpZE5qMXVFa1QtNmdlZ040bmhvZXRfTzZRbHVIVkRLTnc?oc=5",
+   "source": "kalkine.ca",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T16:07:00Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates"
+   ]
+  },
+  {
+   "title": "FIU imposes over Rs 8-crore penalty on US crypto exchange Kraken",
+   "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/fiu-imposes-over-rs-8-crore-penalty-on-us-crypto-exchange-kraken/articleshow/136382848.cms",
+   "source": "ET Markets",
+   "region": "India",
+   "official": false,
+   "published": "2026-12-02T16:01:07Z",
+   "summary": "In a significant move, the Financial Intelligence Unit has levied a hefty penalty exceeding Rs 8.64 crore on Kraken due to serious breaches of India’s anti-money laundering laws. The company reportedly failed to meet essential reporting req",
+   "categories": [
+    "India",
+    "Crypto"
+   ]
+  },
+  {
+   "title": "Philip R. Lane: Interview with Die Zeit",
+   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
+   "source": "ECB",
+   "region": "Europe",
+   "official": true,
+   "published": "2026-12-02T16:00:00Z",
+   "summary": "",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Two central bank rate hikes expected",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PaFV1V0hJS2lVVUJLOU5nLTZQQW5nOHBBdVF4WWx3ejg1emx6Q2ZXMXRCdm41eUNzdmdZd3N0dE9qVGdyRzhWMi1tX2tNcmlWMFY1UVExVUhpYkFlS2xra2pjZkFhcHM2WkF1YjkzdGZyUGpGU2c?oc=5",
+   "source": "Taipei Times",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T16:00:00Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates"
+   ]
+  },
+  {
+   "title": "Govt clears urban infrastructure projects worth Rs 6,100 crore across six states",
+   "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/govt-clears-urban-infrastructure-projects-worth-rs-6100-crore-across-six-states/articleshow/136382715.cms",
+   "source": "ET Markets",
+   "region": "India",
+   "official": false,
+   "published": "2026-12-02T15:58:09Z",
+   "summary": "On Wednesday, the government approved urban infrastructure projects exceeding Rs 6,100 crore across six states, including Tamil Nadu and Andhra Pradesh. These projects encompass various urban initiatives, such as redevelopment of economical",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Govt sets roadmap for digital KYC of NRIs, FPIs; plans CKYCRR 2.0",
+   "url": "https://www.business-standard.com/economy/news/govt-sets-roadmap-for-digital-kyc-of-nris-fpis-plans-ckycrr-2-0-126120201300_1.html",
+   "source": "Business Standard",
+   "region": "India",
+   "official": false,
+   "published": "2026-12-02T15:41:58Z",
+   "summary": "The finance ministry has outlined a roadmap for CKYCRR 2.0 and digital KYC onboarding of NRIs and FPIs under the 'One Nation, One KYC' vision.",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Building, disrupting, defending: Corey Thomas on tech today",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQckljaERrLXhSVmZKX0VvYThiaElNS1E1cGlaeHE5OG1tR24xcjhhQ196V1YtdlAzU1Q2TDQ0bjV3MjJnRTlHZERGTk9wVTJFUUQ2dTdIVC1ITXB0QnB2R0R6QS04NzZsbEtmaWtaajNTbUYzUmJENTlZakFhZHdEY0FIQjR2eGhmV0dkMU1xUUt6WXozWE5mUkFmcFFlWkdKSzhUUnRMdkdMMEhoNmZoeWhtNmVDbWx0Q2ZPYktoZTRDZw?oc=5",
+   "source": "Federal Reserve Bank of Boston",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T15:39:27Z",
+   "summary": "",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Britons should open two bank accounts in case of AI cyber-attacks, says minister",
+   "url": "https://www.theguardian.com/money/2026/dec/02/britons-open-two-bank-accounts-ai-cyber-attacks",
+   "source": "The Guardian",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T15:27:49Z",
+   "summary": "Kanishka Narayan urges public to protect themselves financially, after government warnings to stock up on food and water Britons should consider having two bank accounts to protect themselves against the risk of cyber-attacks and AI-related",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Private companies added 76,000 jobs in November, close to expectations",
+   "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+   "source": "CNBC Economy",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T15:25:52Z",
+   "summary": "The ADP report serves as a precursor for the nonfarm payrolls count that the Bureau of Labor Statistics will release Friday.",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Inside billionaire Buffett's frugal lifestyle - from McDonald's breakfasts to modest cars",
+   "url": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T15:15:51Z",
+   "summary": "Buffett's plainspoken approach to life and business set him apart from his peers - both in the world of finance and among the super-rich.",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "CoinShares Sees Bitcoin At $60K-$90K Until Inflation Eases",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RY21XZWtrZ0s0MmN5RG5henBzLW1fRzRWRGVTMUpPVlNoVlVpM3JvMFpJZXZwdk5VRTRoMzU2RWdfYXFIVVpQQkNYaF9mblo4OW5ZaDlkZFBDYXROS2xyRFptWU5wZHdZUm95YmFseVJRQjZqZVE?oc=5",
+   "source": "Bitcoin Magazine",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T15:15:00Z",
+   "summary": "",
+   "categories": [
+    "Inflation & growth",
+    "Crypto"
+   ]
+  },
+  {
+   "title": "Payrolls should be good but not great, keeping the Fed’s focus on inflation – Natixis’ Hodge",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVkJBZG1RSm5XZGdmQkRWeGlxdkcxWW14WTJCTU15RlF2UGpoMHNHYjcwMUVxZVdfR21kZkJsYUViOGNjQ2ZsWmxzYTdxU0l2dGVyRmQxVktBMFp5WGI4bUxZX3pmVDI5bTFoSHBKVFJUTTFLWHFkWHQzU3JMTldOZE1xZVBWeFlRVV9mbi1INEZTRmVVelJENWlpaUxUNF9VSHJxT1BvcDJDTF9wNnRiWnVSdGRSLXc?oc=5",
+   "source": "Kitco",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T15:11:39Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates",
+    "Inflation & growth"
+   ]
+  },
+  {
+   "title": "Don’t bet your house and prioritise saving: Warren Buffett’s best money tips",
+   "url": "https://www.theguardian.com/business/2026/dec/02/go-long-and-dont-bet-your-house-warren-buffett-best-investment-tips",
+   "source": "The Guardian",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T15:06:55Z",
+   "summary": "The US billionaire, who has died aged 96, left behind a wealth of advice on how to make and look after your money Warren Buffett, famed investor and philanthropist, dies aged 96 Paying cash and ‘swimming naked’: Warren Buffett’s words of wi",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Anthropic announced its AI had cracked encryption. Here’s why not to panic",
+   "url": "https://www.theguardian.com/technology/2026/dec/02/anthropic-encryption-ai",
+   "source": "The Guardian",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T15:00:34Z",
+   "summary": "One of the company’s artificial intelligence models broke the process that protects sensitive online data Anthropic announced this week that one of the company’s artificial intelligence models had cracked an advanced form of encryption , th",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
+   "source": "ECB",
+   "region": "Europe",
+   "official": true,
+   "published": "2026-12-02T15:00:00Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates",
+    "Currencies"
+   ]
+  },
+  {
+   "title": "New U.S. tariffs on China goods sets up another trans-Pacific shipping rush",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONGRzOGVTS3lldnNVRFpFYTl0cWJRM08tMXBMdUVGVmY1Z0NqaHZacjVONURjeWNkMEl1dUdrRHR4V2dEQnMyelhrUF91TkdaLWZxbTliQ2wxa0ZWZHl6RmtiQ1oydEdxa01xckFyR0lrQlJBVk5ONHlPcDh2V2V1M0YyaWFHSnIxZUlrM29PdkRjOEpzbkhlWEhYZ3dxNDY1eFpNWlUzcWtiZFoy?oc=5",
+   "source": "FreightWaves",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T14:58:14Z",
+   "summary": "",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Fed: TD Securities expects three rate hikes as inflation remains a key concern",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYjdyRVA2bzc5Q2R3Y3NUamVmRnZjNU95a2J6dkxKQXl0SURyOVE4dDBncF8yUDVGbUlxTHRSR1ZMRGZteHd0Q2dRT25mckY4bG9HakYtdUtHS1N1elctbUlDa1R2bHNxcFpHRFhCRDdtT1ljQ3dkTWMyT3gzUTY1aUxjU0JPRFJPdVdnLTVHU1dHMlhGeV9ydHh1a1BzU1puMFJBbVhtN3RJNmoyT011NzNVMDVnSklVU0J2Q2Vhd2FXZHRiMkFGV1pmZERjakY0aVJkQjkwSQ?oc=5",
+   "source": "www.tmgm.com",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T14:51:37Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates",
+    "Inflation & growth"
+   ]
+  },
+  {
+   "title": "Open second bank account in case of cyber shutdown, Britons told",
+   "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T14:48:03Z",
+   "summary": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
+   "categories": [
+    "Markets"
    ]
   },
   {
@@ -89,6 +1262,19 @@
    ]
   },
   {
+   "title": "Fed: Three rate hikes expected as inflation stays in focus - TD Securities",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdnR0VmlFSWk1NmdGUUl2LWxtcGo3dndmVHNWbElsWXJTMTE3QzdPY3h5OFdCV09wY1FtS29sRmRMT09kWWpidXJtdnlOZ3NsNXV4eU5rSExjc1dDcDZzaUFpdTVrZzg2X25uNFhRR0hhaFVMRjMxcm03NFZhbEQ2VVlOb3I3a2ZBNF9VVEVPRHZPSXJDUHpwTGlPSTYwZS1YbUhsQzFuMm56NF9JOFlGZW9saUo?oc=5",
+   "source": "FXStreet",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T14:39:43Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates",
+    "Inflation & growth"
+   ]
+  },
+  {
    "title": "Zero Real rates at zero show Fed has room to hike’real’ rates show Fed has room to hike",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdUJEN3BSQUtwUEJVYm01VUpMc3lIVFdTTXF3QzRYYk43QlVUeGMyZHV3cVRXUTVQbkxiZjZWTzR2RmJ3bk5zcjZ2UThfWjhMNU9vX0ZlWnVxV3l5NUozYW5UOWhzSlUwRlRTUnZaOEJaTzZXS1g0V29LMGdGbzdMYklYM2JyV0djZW5RT0NwVGtBMUtqcnFHalR6eE92UWhjOXY5YmNGcGJ2UzVwLXl4RjdQY1RFT3JxUEww?oc=5",
    "source": "The Globe and Mail",
@@ -98,139 +1284,6 @@
    "summary": "",
    "categories": [
     "Central banks & rates"
-   ]
-  },
-  {
-   "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
-   "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
-   "source": "CNBC International",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T14:27:38Z",
-   "summary": "Congress continues its investigation into Nvidia and CEO Jensen Huang, as the company's general counsel Tim Teter answers questions from House members.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Intel gains potential Tesla chipmaking business as Musk’s Terafab hits delays",
-   "url": "https://www.investing.com/news/stock-market-news/intel-gains-potential-tesla-chipmaking-business-as-musks-terafab-hits-delays-5061837",
-   "source": "Investing.com",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T14:24:30Z",
-   "summary": "",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Tributes pour in for famed investor Warren Buffett, the ‘Oracle of Omaha’ who dies aged 96 – business live",
-   "url": "https://www.theguardian.com/business/live/2026/dec/02/tributes-warren-buffett-death-oil-prices-climb-berkeley-housebuilders-live-updates",
-   "source": "The Guardian",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T14:24:23Z",
-   "summary": "Politicians, business titans and philanthropists express deep respect for Buffett, described as a ‘voice of calm’ when other investors were panicking After graduating from the Wharton School of Business and Columbia School of Business, Warr",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Earnings call transcript: BMO posts strong Q4 2026 profit, misses on revenue",
-   "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-bmo-posts-strong-q4-2026-profit-misses-on-revenue-93CH-5061836",
-   "source": "Investing.com",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T14:23:28Z",
-   "summary": "",
-   "categories": [
-    "Markets",
-    "Corporate & deals"
-   ]
-  },
-  {
-   "title": "Belden at Goldman Sachs conference: solutions push lifts growth",
-   "url": "https://www.investing.com/news/transcripts/belden-at-goldman-sachs-conference-solutions-push-lifts-growth-93CH-5061835",
-   "source": "Investing.com",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T14:22:56Z",
-   "summary": "",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Aurubis FY 2025/26 slides: EBT jumps 46%, FCF turns positive",
-   "url": "https://www.investing.com/news/company-news/aurubis-fy-202526-slides-ebt-jumps-46-fcf-turns-positive-93CH-5061834",
-   "source": "Investing.com",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T14:22:28Z",
-   "summary": "",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "BrenX pursues EU heat auction bids, reports balance sheet progress",
-   "url": "https://www.investing.com/news/company-news/brenx-pursues-eu-heat-auction-bids-reports-balance-sheet-progress-93CH-5061833",
-   "source": "Investing.com",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T14:20:34Z",
-   "summary": "",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "eXoZymes and Hypercann sign hemp cannabinoid deal",
-   "url": "https://www.investing.com/news/company-news/exozymes-and-hypercann-sign-hemp-cannabinoid-deal-93CH-5061832",
-   "source": "Investing.com",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T14:20:31Z",
-   "summary": "",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "FDA expands Illumina TSO Comprehensive approval for thyroid cancer",
-   "url": "https://www.investing.com/news/company-news/fda-expands-illumina-tso-comprehensive-approval-for-thyroid-cancer-93CH-5061831",
-   "source": "Investing.com",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T14:20:30Z",
-   "summary": "",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Coherus secures $30M cash from UDENYCA divestiture settlement",
-   "url": "https://www.investing.com/news/company-news/coherus-secures-30m-cash-from-udenyca-divestiture-settlement-93CH-5061830",
-   "source": "Investing.com",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T14:20:27Z",
-   "summary": "",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "AeroVironment wins $99.8M AFRL space research contract",
-   "url": "https://www.investing.com/news/company-news/aerovironment-wins-998m-afrl-space-research-contract-93CH-5061828",
-   "source": "Investing.com",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T14:20:24Z",
-   "summary": "",
-   "categories": [
-    "Markets"
    ]
   },
   {
@@ -246,25 +1299,25 @@
    ]
   },
   {
-   "title": "US private sector job growth increases pace in November",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTUpJTEs0b3VxY1AxajhHa0I1bnpIdjVMTk1zZ1kybnpnc1dURndINERhOUlSZmYxbjNmWHg5dThMSWNUR0JqMEVhbkRVclNsMVBBd3N3bzRUNnVxUjUyQTh5d2RvaDRPSzdBRnhEc3llaTU5UFhubWROMXF3bDNlajJQZ0VHck85clN2SHRCbERHcFR4VnVoTmQxZnE2WFF4SkVqRUU0U1FEYi1hRDB3V1prNllJNVhSdUE?oc=5",
-   "source": "Free Malaysia Today",
+   "title": "RSM’s global central banking outlook for 2027",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNa3lkU3FqVkI2MGxDWUxiWnBaTGRQTnJRTmtIb29aX3VfYU5lOUdSTi1iYl9UZ0lKUGtKaVRWSkpTcFFhUTFOOEsyQTBHUUhlOXV6TzVsQzFPZTFiMFFtZ19uamJDclowMVctTGpzSlBCQlBqYno5bjlFNzgybmRMLTBoSkQ5SjA?oc=5",
+   "source": "RSM US",
    "region": "Global",
    "official": false,
-   "published": "2026-12-02T14:17:30Z",
+   "published": "2026-12-02T14:15:09Z",
    "summary": "",
    "categories": [
     "Markets"
    ]
   },
   {
-   "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
-   "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
-   "source": "CNBC International",
+   "title": "RSM’s U.S. outlook for 2027: Growth amid rising risks",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMkJ5bXdnT09ZT0FDb2ZoeEtScHNIc3QyTG1xNXpHSjQwQ0J4N19WUjR4eHFOTllGTTlMeDViLWF2MFE4TmxiNV9jb0h0emI3M3NSVjEzR014a0xUOTdlNElvMGZUUzVLc0dBa2RRYnZZLVFiampnYmU3Q1hUYUlXWkZ6eTZQcTRUY0E?oc=5",
+   "source": "RSM US",
    "region": "Global",
    "official": false,
-   "published": "2026-12-02T14:14:21Z",
-   "summary": "In remarks ahead of the hearing, Huang said Nvidia had not sold restricted chips to \"any customer it believed was diverting or would divert chips to China.\"",
+   "published": "2026-12-02T14:15:09Z",
+   "summary": "",
    "categories": [
     "Markets"
    ]
@@ -282,146 +1335,13 @@
    ]
   },
   {
-   "title": "Canada braces for potential 50% US tariffs from Jan 1, says trade negotiator",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObUpDTGp6c2ZMQ3pHU040MEt3SUpJTjB4eW9ZMUdyQ2FlNWc3djVEYjhMOC1VbXJjcm9tdzMtSEtDc3lHdEZWWXhRR3FPSUhoZkliT2xaOWFtQUNxOU9TWDdWRUlNMVV3Yk1aMGZhUmlnbmZPU2E0ZFZCZ1ZZNkI3VWswbUlGNEtIMXY0cFduUHV0MnM4VnE3MEV5bU1UbVVPRFE0VA?oc=5",
-   "source": "Crypto Briefing",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T14:11:22Z",
-   "summary": "",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "COMMENTARY: As Fed tightens, \"real\" rates are still zero",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZldJNFBYZHJwaU1HWXRabi1WeXgweF9LMkR6NDZ1bTMwRWhKVWFlZ1l4ZFFJcWY1NXhoNUtub0gtVUN3MGI2MFd2RjRfNDByZUQ3b0FsTFItSVpTWU5CQmRuYlVNUzJmTWhva2NHQU8zWktoUXZRZVJ4STZLVGp5N2xRQThKbE1VNHRuMXlMcGR5bVNNNU9hT1NIUTdiU1JWalBJNGhER1lRMlI0LVZfTVFHQ0pKekdIeS15ZTIwY2JveGpBNzRtMkRnVkM0dURwS3dJdW0wRk9DVGpIZHc?oc=5",
-   "source": "Reuters",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T14:08:37Z",
-   "summary": "",
-   "categories": [
-    "Central banks & rates"
-   ]
-  },
-  {
-   "title": "New investment announcements jump 44% to ₹39 trillion in FY27 so far",
+   "title": "New investment announcements up 44% in Apr-Nov of FY27: BoB report",
    "url": "https://www.business-standard.com/economy/news/new-investment-announcements-jump-44-to-39-trillion-in-fy27-so-far-126120201137_1.html",
    "source": "Business Standard",
    "region": "India",
    "official": false,
-   "published": "2026-12-02T14:05:17Z",
+   "published": "2026-12-02T14:05:38Z",
    "summary": "Investment intentions rose 44.3 per cent year-on-year in April-November, led by data centres and conventional power projects, while 29 sectors recorded announcements exceeding Rs 10,000 crore",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "10-year Treasury yield holds above 5% as traders look ahead to jobs data",
-   "url": "https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html",
-   "source": "CNBC International",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T14:04:09Z",
-   "summary": "Treasury yields rose on Wednesday, with the 10-year holding above 5% after rising sharply on Tuesday in response to better-than-expected manufacturing PMI data.",
-   "categories": [
-    "Central banks & rates",
-    "Inflation & growth"
-   ]
-  },
-  {
-   "title": "Go long and don’t bet your house: Warren Buffett’s best investment tips",
-   "url": "https://www.theguardian.com/business/2026/dec/02/go-long-and-dont-bet-your-house-warren-buffett-best-investment-tips",
-   "source": "The Guardian",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T14:03:52Z",
-   "summary": "The US billionaire, who has died aged 96, left behind a wealth of advice on how to make and look after your money Warren Buffett, famed investor and philanthropist, dies aged 96 Paying cash and ‘swimming naked’: Warren Buffett’s words of wi",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "LA28 Olympics organizers face blowback over fossil fuel sponsorship",
-   "url": "https://www.theguardian.com/us-news/2026/dec/02/la28-olympics-fossil-fuel-sponsorship",
-   "source": "The Guardian",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T14:00:33Z",
-   "summary": "Association with oil company Phillips 66 prompts county sustainability officer to quit advisory group The Los Angeles Olympic organizing committee’s decision to welcome a fossil fuel company as a sponsor of the 2028 Games has sparked intern",
-   "categories": [
-    "Commodities & energy"
-   ]
-  },
-  {
-   "title": "Open second bank account in case of cyber shutdown, Britons told",
-   "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T13:59:59Z",
-   "summary": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Why Active Growth ETF BKCG Can Beat Rate-Hike Volatility",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZl9WRkwxandsRGlSZjJmWmRma1BwU3lid09TQlNvMUh4b2kxUGRwd1o1SlRvSk9zOTFYWEJKc3pFWU05ZWlQbXVUYmhXbUZaS3UyR1hVTkNkTkw4SWNlZWV0UklCYndnaWM1YjFub21MYURoZmtXMDhRN09FWTg3LThacGxfbEI1Z3JUUUhXT3VKeEZuN2hNSkNzNzZ6SWdZVWhFc3BuWGZqbjBp?oc=5",
-   "source": "ETF Database",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T13:59:39Z",
-   "summary": "",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Private companies added 76,000 jobs in November, close to expectations",
-   "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
-   "source": "CNBC International",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T13:53:43Z",
-   "summary": "The ADP report serves as a precursor for the nonfarm payrolls count that the Bureau of Labor Statistics will release Friday.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Social Security’s new name for age 62 comes with a warning —a ‘minimum’ claim could now lock in a 45% cut for life.",
-   "url": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "region": "US",
-   "official": false,
-   "published": "2026-12-02T13:52:00Z",
-   "summary": "The new names are honest. The trust fund is not: the “standard” benefit is scheduled to pay 78% in late 2032.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "FILE PHOTO: The Federal Reserve on Mayday in Washington",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVHJYNnVKLWhwQ2JNazZja1lfTHc2R3J4Qk5VVE5HN3RsTThBUEF1NVFlVl82cXhJY3ZRa0ZzTkJqT0gzdGJscjU4RV9kSWNiRTlmMWxDZUY2c1hDOE9HNjA5Mm1vRGFmc1lWWkMwLURDZ08yOXNwc2tWMGVuYTU5Vmx2bTJtcTFZYXh6Ung2Q2tUcWpLTEhkTVBnaW5ENHVjT0FhcTFaVkhPblpTa2hScnZ3N0VrbmtQUmxnbjJyTVFMZkdxSGFxdkdEemRITy1zb0NVS1E1TVJuX3dIQ2tEMlJqYw?oc=5",
-   "source": "The Daily News | Texas' Oldest Newspaper",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T13:51:01Z",
-   "summary": "",
-   "categories": [
-    "Central banks & rates"
-   ]
-  },
-  {
-   "title": "¿El peso va a la baja? Este es el precio del dólar hoy miércoles 2 de diciembre 🟢💸",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMUtMYUEyR3I1dUltZDVWRG0yUjBZU282NTh4cFlVelluMWctYml5MzhYZnk4VGRkaG94MGRLd0NiQkFlSEpzRm15NGJMcnlNVkRGalRxQWt4dGJSN1lJTmJtM3pzZ0c4WE5DTXN1Vi1aMFdmVHQ5WUhoNkdObzNsVGFfWkduLWY5ZnNxZ0wzbWtDTXhlNkVIeFRNUzF4ZGlwSUZ6RVBCcVpkYjE1bzVoODNhTDdEd0lGLUhOdFVJanMtS1RXNmFCb1ByaklQT285WFhqY3FZNHF5UGNkRXpKZ01UdUt2WG8?oc=5",
-   "source": "Facebook",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T13:50:26Z",
-   "summary": "",
    "categories": [
     "Markets"
    ]
@@ -436,30 +1356,6 @@
    "summary": "",
    "categories": [
     "Central banks & rates"
-   ]
-  },
-  {
-   "title": "Macy's posts sixth straight quarter of comparable sales growth",
-   "url": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
-   "source": "CNBC International",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T13:48:45Z",
-   "summary": "Macy's reported its sixth consecutive quarter of comparable sales growth on Wednesday as the retailer continues to show signs of improvement.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Jensen Huang accused of ‘willful blindness’ by lawmaker as another says he admitted Nvidia chips were smuggled to China",
-   "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
-   "source": "CNBC International",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T13:46:43Z",
-   "summary": "\"We need to know if Nvidia broke export control laws ... and if the administration turned a blind eye,\" said Rep. Ro Khanna after Huang's testimony.",
-   "categories": [
-    "Markets"
    ]
   },
   {
@@ -489,6 +1385,18 @@
    ]
   },
   {
+   "title": "Mortgage Rates Forecast For 2026: Experts Predict Whether Interest Rates Will Drop",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kMlJHRWhRY2owbnpsZWhWOHVVZFR1ZmM3NzhqTUVEVnpHR2xlMHp0QnR2eXFwV2wzQ2FMbXZTN3lTLUJ5OHgxdnk0S3Z2Q3hEQ2pEYW9xcWhrRktVS3B0RXB0NkdnM0hPMzBReG5neWZ1TTdvVWs4bWgxdWFNUkk?oc=5",
+   "source": "Forbes",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-02T13:42:00Z",
+   "summary": "",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
    "title": "SEBI clarifies norms for dual directorships on AMC and sponsor group company boards",
    "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-clarifies-norms-for-dual-directorships-on-amc-and-sponsor-group-company-boards/articleshow/136377744.cms",
    "source": "ET Markets",
@@ -499,18 +1407,6 @@
    "categories": [
     "India",
     "Regulation"
-   ]
-  },
-  {
-   "title": "‘The casino has gotten very attractive to people’: Warren Buffett has died at a pivotal moment for the stock market",
-   "url": "https://www.marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "region": "US",
-   "official": false,
-   "published": "2026-12-02T13:40:00Z",
-   "summary": "Major investors pay tribute to the late Warren Buffett, who has died just as markets are grappling with uncertainty around one of the biggest investment themes in decades.",
-   "categories": [
-    "Markets"
    ]
   },
   {
@@ -550,18 +1446,6 @@
    ]
   },
   {
-   "title": "Increased Prosperity Among Retirees Is A Success Story, Giving Reason to Rethink Benefits",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVzF4WkQxaGNyTW1QbmEtLUtmYjhuRU50RlR1eW04d3NXdXFycUlrMWJ1bU5HMnlYbjNXRk5XUExIMnF2Um9CNVF4QTJpQWc4TVlpZV9vX0pKcmJIbWtUWnQwekNKMVRRbmRPNWc2cVNSaWNvbUtZdkhNNEJSbHlSLTgxclpxYm10UDBCYzgzV1pzTUxreTdjUGZ3dkM3eGQ1T3Vhb1BpbTY0VUJyXzhVaWdRblg0UQ?oc=5",
-   "source": "Tax Policy Center",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T13:35:47Z",
-   "summary": "",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
    "title": "Rates Spark: US 10yr back above 5%, and more to come",
    "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPTVBWY1gwNGVwbVExaUpvZmh3c09OV1VQSGhYUHNOZlVSa2VyQ09zNVBIclgwemtDQXQ1b0lDTzdUczdFUmloY2xmV3UxLVcyLUZGaXZZa0YtQlRJWXdpS1NRRmkwVzZibFFRNVUySGFWcThlNUpjSWIyZUh2VkVHZmdjQ2dNTlZXU2Y3WUF5bUxTNE80STBXNjh2ckpfZVlhWmhfNUo4ZEM5aHFEYjN5cWpPMF92cjFRdGJlaC01c2JKYk4yUDFkU0N1UThGQ2FLZ01rRU44ejhObzRxT1ZYQ3lEdjQ2SzlvaHZ6MXpmOTlYNnFMZFZUang3aDd5aEpIbnUyWlNpMmVjMDZNdGJYbVdtcVRYRElKalNWWGpSN083d28xWHlxVzFDeE9XdFFGNHp5T0Vva3FpUVFWWC10bXpkS2dlY1QtNEIw?oc=5",
    "source": "ing think",
@@ -574,7 +1458,7 @@
    ]
   },
   {
-   "title": "US Stock Market Live Updates: Nasdaq futures fall as AI rebound loses steam; oil prices rise",
+   "title": "US stocks end lower as AI-linked shares retreat: Stock Market Highlights",
    "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-ai-stocks-amd-nvidia-anthropic-marvell-micron-warren-buffett-berkshire-hathaway-brent-crude-inflation-fed-rate-hike-treasury-yield-news-2nd-december-2026/liveblog/136377553.cms",
    "source": "ET Markets",
    "region": "India",
@@ -582,8 +1466,7 @@
    "published": "2026-12-02T13:31:48Z",
    "summary": "",
    "categories": [
-    "Markets",
-    "Commodities & energy"
+    "Markets"
    ]
   },
   {
@@ -596,43 +1479,6 @@
    "summary": "A CDRI report warns that a severe disaster could add Rs 23,689 crore to central government debt, calling for stronger disaster risk financing and resilient infrastructure",
    "categories": [
     "India"
-   ]
-  },
-  {
-   "title": "My wealthy brother and I split a $6,000 bill for our parents’ Christmas flights and hotel 50/50. Is that fair?",
-   "url": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "region": "US",
-   "official": false,
-   "published": "2026-12-02T13:30:00Z",
-   "summary": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "ADP says businesses created mild 76,000 new jobs in November. Low-hire, low fire labor market isn’t going away.",
-   "url": "https://www.marketwatch.com/story/adp-says-businesses-created-mild-76-000-new-jobs-in-october-77cd5210?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "region": "US",
-   "official": false,
-   "published": "2026-12-02T13:27:00Z",
-   "summary": "U.S. businesses created 76,000 new jobs in November, ADP said, reflecting a modest increase in hiring this year that paints a picture of a stable but somewhat sluggish labor market.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Research Firm Lists 2027's Ten Most Unlikely Trades: Fed May Hike Before Cutting, Yen Seen Rising to 140",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WUjZhX3hDalFrRUVScmRubzltQWJvd0FsRWtwQnB0d0xnSkVVMkJBenkxVGFBeW5nZHgwV1FsbDM2UGNMQXNwVWRrQ24xb2lkSGJDUGpfV0hzXzk4MkF3ZWFDa2lSRTRJa29fNXpucmp1Ukpva3c?oc=5",
-   "source": "BigGo Finance",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T13:26:00Z",
-   "summary": "",
-   "categories": [
-    "Central banks & rates",
-    "Currencies"
    ]
   },
   {
@@ -660,21 +1506,9 @@
    ]
   },
   {
-   "title": "‘He wants to play golf’: My husband and I agreed to retire to a condo by the ocean. Now he’s changed his mind",
-   "url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "region": "US",
-   "official": false,
-   "published": "2026-12-02T13:15:00Z",
-   "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
    "title": "China restricts exports of humanoid robots — and underlying tech",
    "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-   "source": "CNBC International",
+   "source": "CNBC Finance",
    "region": "Global",
    "official": false,
    "published": "2026-12-02T13:11:42Z",
@@ -696,27 +1530,15 @@
    ]
   },
   {
-   "title": "Corporate bonds to beat equities on risk-adjusted basis in 2027",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRXlJNWk2V0gtZndiZVhGOXBUWklSUDRDbDVMR2EyZmoxRFpsQkIxYnQyaDNOY3VQYTNPaDFPWDRoNnNQZERfS2p6N1FJSW9IMUNDNVJISW1jc2U2RVZnNmhfU09LRlp1QXY0RkowU3YxRTRqWXh3ekl0dTJpM3pWRFUyc2NVVndlVlVPYWgxYWJaQmFlUU9TaC1xaWlxbHZYNHVjdW1jaDAxdC1kZlR3R0xreW1Ja25GdE5RZlhRU3FOaE5kNzRJYWdBRF9Ub1BIbVlmTw?oc=5",
-   "source": "Benefits and Pensions Monitor",
+   "title": "Hungarian Central Bank Had Three Votes for Rate Cut in November",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV1lnZ1RVNTVNOEpidllkb01FMFF1cGNiTmtLZWdtSUVWWjhfZ3dkYXhRalpxZl9DY053ejFCUjRhaWRiZGVxOVlJeFozcU1odEdUckstdlNtaVZLVTZOTVVhQW9ROGJCUnNGRE5Ya25LVFQ5OHB0b2N5ZjhEWkdiVGtVOW5zdEpqZHdUSXBtVWlPbVRIY01LN0xFcXpibzZWekg2VTdLVVI1TUdhaE1ncjM3LTY?oc=5",
+   "source": "Bloomberg.com",
    "region": "Global",
    "official": false,
-   "published": "2026-12-02T13:01:30Z",
+   "published": "2026-12-02T13:03:21Z",
    "summary": "",
    "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Domino’s might need more chicken if it wants to win the pizza wars, analyst says",
-   "url": "https://www.marketwatch.com/story/to-win-the-pizza-wars-dominos-might-need-more-chicken-analyst-says-e671adc8?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "region": "US",
-   "official": false,
-   "published": "2026-12-02T12:58:00Z",
-   "summary": "Domino’s is trying to reach more solo diners, which has involved venturing beyond traditional pies.",
-   "categories": [
-    "Markets"
+    "Central banks & rates"
    ]
   },
   {
@@ -732,77 +1554,15 @@
    ]
   },
   {
-   "title": "Tariffs, Oil and Interest Rates: Changes to Cool Inflation",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMkg0MW1ZYjVNNWRSRWU0YWQwWVZyYVRwYlA3eEotOUVTSmlDM19NNi1SU0tvSmxwOFpKdnpnMDk3d3hhSkNfVmxwSHZ0WDlFcTFIUUc3R2JTd3FlMVdEd3ZfUW9PZUN6T3UzOHpObExZWVh6VWtQS3hoMjc5OVZ3TUgzUkREOWI0S0t4VTQtX1BXSmtw?oc=5",
-   "source": "MoneyLion",
+   "title": "Could credit card interest rates change soon? What holiday shoppers should know",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZU9EQ1BwajRTNkZuS2M1ZHFwVnFxanhwRERFelRfUm1TSXc1eE9ObVppZWtodE1PTmNhYk53blBheGtfSmdRbVYwZ3g0bDE3ekhJOTM2NHU2NUNET2hWalFiMm4zallsM2ZjNWIzR0dYT2U5RzFfb0FYcjNubnRLMThfZmd2a0tuRTVnLXc3MGpGWC05Rkg4ZXRPLUR2NVN4aTlQNFcwMl90UjNEcFZ4NWRGQllUSnNv?oc=5",
+   "source": "Scripps News",
    "region": "Global",
    "official": false,
-   "published": "2026-12-02T12:42:22Z",
+   "published": "2026-12-02T12:26:49Z",
    "summary": "",
-   "categories": [
-    "Inflation & growth",
-    "Commodities & energy"
-   ]
-  },
-  {
-   "title": "Reg Wrap: ECB executive says strengthening banks’ resilience ‘first priority’",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1VUUxLYU9RU2xNMGh3TUpDS2tKdkxUTENyc1dTd2dEREpRMzNUNGMtNG50dHV3OEltZTR1TXFud0xjUU1UN1pLYXBwdmxVYXU1UGZuRjFYU3RKM2Z2OFFsTEFfZUJXX2pLVGcwRlJHM1E5dWV5MHRvdTJn?oc=5",
-   "source": "TheBanker.com",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T12:38:28Z",
-   "summary": "",
-   "categories": [
-    "Central banks & rates"
-   ]
-  },
-  {
-   "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
-   "url": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html",
-   "source": "CNBC International",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T12:37:44Z",
-   "summary": "Rubio warned NATO allies of a growing Ukraine war spillover risk as Estonia closed Russia crossings and Latvia tightened border controls.",
-   "categories": [
-    "Geopolitics & trade"
-   ]
-  },
-  {
-   "title": "Economists expect Fed funds rate to peak-4.5% amid inflation concerns",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNHdRVGQzY092WXF6UU1tb2xtdFF0WFE5YmVHZnhZYXZVMVRqYks4V0xPc2RGUVhGRnhpQXZhUDBaZE52SExFVm1SMHRaNks5QllIRmNadFZtT1dDdGhrQ1JRSVlydFF4eVVZLWN3NmgyREJTLVpvZHhGbGw4eEZhbEZBM3FhVUg4amxRNGViR0sxOVR2bUpNTHc1dw?oc=5",
-   "source": "Crypto Briefing",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T12:33:03Z",
-   "summary": "",
-   "categories": [
-    "Central banks & rates",
-    "Inflation & growth"
-   ]
-  },
-  {
-   "title": "Even a government watchdog is worried about the private-equity risks to your 401(k)",
-   "url": "https://www.marketwatch.com/story/even-a-government-watchdog-is-worried-about-the-private-equity-risks-to-your-401-k-010808b1?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "region": "US",
-   "official": false,
-   "published": "2026-12-02T12:30:00Z",
-   "summary": "The Government Accountability Office just raised the alarm on these investments",
    "categories": [
     "Markets"
-   ]
-  },
-  {
-   "title": "Fed to raise interest rates this month and again early next year: Reuters poll",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOOVdWczdfbzFucXFLRUtieUJhYWZEV0ZMVVBTLW1OVEM5UG1DX19EQU1PbDBnbzN1VUtHb1JWZkZaemxXLXFlNWhuLU5wcVpPZE1URVZPN1ZRVi1FRGkyWHM5cWliX1pfT0tLLXV6Q28wR2JMLUhVNHI4TThBUlhRbWdoZ0hEVGJHYjZ0TnVBYXU0N0RXeEVHZHhPR2wwR2lnR1ZpUDJkSERNZEUxMnE2a0ZVNG83ckJ6TEZrLWFuemFOQXVna25GVVNNYWlkV1R6akc4dmN6eU1JeUpGbHQzUE1hc0hNbjUycXBXbk9GbmhCb0xldlF2SERMaFZzX2dkb0Jpcg?oc=5",
-   "source": "The Daily News | Texas' Oldest Newspaper",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T12:24:11Z",
-   "summary": "",
-   "categories": [
-    "Central banks & rates"
    ]
   },
   {
@@ -831,18 +1591,6 @@
    ]
   },
   {
-   "title": "Remembering Warren Buffett, from the bets that made him famous to his investment plan for his wife",
-   "url": "https://www.marketwatch.com/story/remembering-warren-buffett-from-the-bets-that-made-him-famous-to-his-investment-plan-for-his-wife-795486b4?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "region": "US",
-   "official": false,
-   "published": "2026-12-02T12:21:00Z",
-   "summary": "The investment world is remembering the late, great Warren Buffett.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
    "title": "These 4 investments became Warren Buffett’s best bets",
    "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/these-4-investments-became-warren-buffetts-best-bets/slideshow/136374707.cms",
    "source": "ET Markets",
@@ -850,18 +1598,6 @@
    "official": false,
    "published": "2026-12-02T12:16:55Z",
    "summary": "Warren Buffett’s greatest investments included American Express, Coca-Cola, Apple and BYD. His strategic bets across financial services, consumer brands, technology and electric vehicles demonstrate his long-term investment philosophy and r",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-   "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "region": "US",
-   "official": false,
-   "published": "2026-12-02T12:15:00Z",
-   "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
    "categories": [
     "Markets"
    ]
@@ -886,42 +1622,6 @@
    "official": false,
    "published": "2026-12-02T12:07:21Z",
    "summary": "Warren Buffett’s investment journey reveals costly mistakes in IBM, Kraft Heinz and Berkshire Hathaway, alongside a major American Express success. His experiences highlight the risks of misjudging competitive advantages and the rewards of",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Could credit card interest rates change soon? What holiday shoppers should know",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZU9EQ1BwajRTNkZuS2M1ZHFwVnFxanhwRERFelRfUm1TSXc1eE9ObVppZWtodE1PTmNhYk53blBheGtfSmdRbVYwZ3g0bDE3ekhJOTM2NHU2NUNET2hWalFiMm4zallsM2ZjNWIzR0dYT2U5RzFfb0FYcjNubnRLMThfZmd2a0tuRTVnLXc3MGpGWC05Rkg4ZXRPLUR2NVN4aTlQNFcwMl90UjNEcFZ4NWRGQllUSnNv?oc=5",
-   "source": "Scripps News",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T12:06:57Z",
-   "summary": "",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian Americans",
-   "url": "https://www.cnbc.com/2026/12/01/musk-push-to-buy-starlink-spectrum-in-us-opposed-by-ukrainian-americans.html",
-   "source": "CNBC International",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T12:06:01Z",
-   "summary": "Ukrainian American groups are urging the FCC to deny a SpaceX plan to acquire valuable spectrum licenses for Starlink Mobile in the U.S.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Wall Street Economists Call Peak for AI, With Smaller Boost for 2027",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTUNpTndFWmw1WlVna0hneWstcHB0d1AwY2lhQjhRY1VPZklkczFSZHNCbWltYWxhZWl2UkhJUng5Q3BHbWg2WHM5eGJ2WE51bFl4bDV0Q0JCUGtPaENvUkVJVUktQ2VpWV9xZ0VPMW9JaUtlLTg3WWtMVEpFYUxOTFBfYzNaTXR5SzJYUjJNNnJvZXZmZWVMMDhMQjc2M2FLcTNkSkhKMkNMa3NMQl85YzUzUEl1dWhaSjU4emVn?oc=5",
-   "source": "Bloomberg.com",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T12:00:02Z",
-   "summary": "",
    "categories": [
     "Markets"
    ]
@@ -967,30 +1667,6 @@
    ]
   },
   {
-   "title": "Student Loan Debt Statistics [2026]: Average + Total Debt",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1NHFodVFrZi0xQTlWczFrQmRfZGotWldNNnlCNHBYdjZyclBvdVBTYkFOZ3ZNM0xTTm9EQTlmamZ2eEliVXdtMFRPMGxBbDJTemlINi1OblpRZ0JCbWNuUkREcGs?oc=5",
-   "source": "Education Data Initiative",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T11:32:35Z",
-   "summary": "",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Is the AI trade broken? These strategists say booming cloud forecasts and 50% higher GPU prices prove otherwise.",
-   "url": "https://www.marketwatch.com/story/is-the-ai-trade-broken-these-strategists-say-booming-cloud-forecasts-and-50-higher-gpu-prices-prove-otherwise-31b645f6?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "region": "US",
-   "official": false,
-   "published": "2026-12-02T11:31:00Z",
-   "summary": "Strategists at HSBC argue that valuations have hit 2022 lows while cloud revenues are set to soar.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
    "title": "Result of the Second Overnight Variable Rate Repo (VRR) auction held on December 02, 2026",
    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64100",
    "source": "RBI",
@@ -1003,90 +1679,51 @@
    ]
   },
   {
-   "title": "US Dollar Index Hits 21-Month High as Japanese Yen Breaks 161 and Taiwan Dollar Slips Below 33 in Intraday Trading",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FcGx3VE95aWJzU0YxU3ZyUE5UMzgzRERFbldfdDBNMVRHX0N1dTVvVHpfMzAya3lBeXFIUmlsZkpsZ2NZX2FoNjhtV045bXdianBuaXlfUWRPa1hwZkNxblhVZW52NGh4dmluaFJDeGk3SE8zS2c?oc=5",
-   "source": "BigGo Finance",
+   "title": "Federal Reserve finalises FedNow intermediary rule",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbXRKb1gwY1BBcnNVN3U5Y0JXQWQyYWk2cExzUmdRaVBtR3BRUzZ3UXA4YzBnLTdSRURmMTA3ZlRzek1yMnJqSEZBbkp3VTM3bENpU3BWWnp0S01aVWtaVGlNZ1pTYW81YXRmUnR5Ti12RmdNVXBoSzdJXy1tM3M2U3dkX25FTXoxeV9mME12WUxWSm11OEdPMklOYUFrTzB1WWMwdGtn?oc=5",
+   "source": "The Paypers",
    "region": "Global",
    "official": false,
-   "published": "2026-12-02T11:25:00Z",
-   "summary": "",
-   "categories": [
-    "Markets",
-    "Currencies"
-   ]
-  },
-  {
-   "title": "US Federal Reserve expands FedNow payment rules to support cross-border transfers",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTXpYVmRhSGdPbTlJSFBlaUUwb2ZCTG1uazg0S2ZtUmlMSE9ZWUNsblZyVjd5bWxxbHl5OXE4d2JGRnczbU9KWHpURVEzMTZwZTVGdTFrM3BjX1NCaDRlcHZJUDBBUncyTWNFaHIwWWRabXh0YWF3QnlnQzVQLWtpSVI1NmpIN1F1YnUwWWFRcTUya3JIWXBQMGZoNnp5by1kUEpRQl96T3N6UTg0bXc?oc=5",
-   "source": "London Daily News",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T11:23:49Z",
+   "published": "2026-12-02T11:28:05Z",
    "summary": "",
    "categories": [
     "Central banks & rates"
    ]
   },
   {
-   "title": "Investing world mourns the loss of Warren Buffett",
-   "url": "https://www.cnbc.com/2026/12/02/investing-world-mourns-warren-buffett-loss.html",
-   "source": "CNBC International",
+   "title": "New US tariffs come in at lower 10% rate",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1LZUcwUjFMeUFYYnhRZElpckF3Y1d2Q0FYU2hvTDhNLWg1WjR6ZHNjUTdEZkVaTXo5NDN1dzE1Wm9sOHdJS2o2cjZrNVBSVVNrQ0RSRXBoQU1zTzA4SnVsUmxuM2NIZ01iNG95Y3Bfa05HdUE?oc=5",
+   "source": "DD News",
    "region": "Global",
    "official": false,
-   "published": "2026-12-02T11:22:25Z",
-   "summary": "The legendary investor's market philosophy continues to influence traders worldwide.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "9 stocks that turned legendary investor and ‘Oracle of Omaha’ Warren Buffett into a billionaire",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/9-stocks-that-turned-legendary-investor-and-oracle-of-omaha-warren-buffett-into-a-billionaire/slideshow/136372209.cms",
-   "source": "ET Markets",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-02T11:16:21Z",
-   "summary": "Warren Buffett built his billionaire fortune by investing in businesses with strong brands, loyal customers and lasting competitive advantages. Here are nine companies that shaped the Oracle of Omaha's legacy.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "CD Interest Rates Forecast: Will CD Rates Go Up In 2026?",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14RUJjNzNLLThVbXpHemxkWWYwaWVWUG1Tamw3OXphWWU0LTBYRVN1MUdjT2lOTkwzeWpULTQyYUxYUTVwak1WQ1BycmhvU1R4SEpQZHRpaHVhLWNWM25IV1BvNDBYc2ZWTE5GVQ?oc=5",
-   "source": "Forbes",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T11:08:53Z",
+   "published": "2026-12-02T11:28:03Z",
    "summary": "",
    "categories": [
     "Markets"
    ]
   },
   {
-   "title": "Sticky inflation, an El Niño food shock and a yield-curve inversion: What could catch investors by surprise in 2027",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUEI2TlJFbnFtQURKc1JFdVNBWGVLc2loSS1yWWljX1BySHdKNF83alptNnA2NmdLRU1MemtnOVluUWFYc2l4czltWEhDeFctLWNNS3Zhd2ZpOFJrUFhnNGtNd3lnR1JMR3VRNGVLc3cwYW1aZklkck1ibnkwRllrUHY5ZUVhOTVTNFFVTHVYcHpRU283Z1p5RWlYV1g3MGs0bnhXQVR1M1ppT21qRHo4b0FJUGo5ZkNlQ0JCTnlqaW1FbjVlVnFnN3RnY3h2a0Y5V3A4dFc5SGU4NGJsMFdoNkhSajBIeGFCNGtCaw?oc=5",
-   "source": "MarketWatch",
+   "title": "What’s Driving the Canadian Dollar’s Losing Streak?",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN3doZzVmLUp3cXVSeXVnT0JxaTcwb2xyWnZHZkItTUl0ZVN5aXp3bUdOUUJpOWZUN2hIdlFldWRma2ZKZG82QjZqakVzV3B5c3NEeXVzdXZ0ZnlZS3p6dGt0S1Q2UWNxeDFhU3FTUkZMcDkxZjNrSm1PV1NtLTNFNmFJRDRDRjYyaUZGbVA4amd2cFE?oc=5",
+   "source": "Morningstar",
    "region": "Global",
    "official": false,
-   "published": "2026-12-02T11:05:00Z",
+   "published": "2026-12-02T11:17:49Z",
    "summary": "",
    "categories": [
-    "Central banks & rates",
-    "Inflation & growth"
+    "Currencies"
    ]
   },
   {
-   "title": "RBI Repo Rate Hike: Yes Bank Favours 50-bps Increase",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5OTW5Fa2NOcFhnZlhaaE9XUWpsdEFHWVhYV0dOeGJLbkROS3pZY3BHLS1hdEp5eFhWd2o5eVpRQ2NFSE1HZExtdFdwZl9SMjZzMTVIVFBtR0UxOTBCSm9IYjM3aWZ1UFZOZmZ4YTFiRnJGQnd0akZQM1RHNTc?oc=5",
-   "source": "Sarkaritel.com",
+   "title": "Global solar nears 650 GW in 2026 while 15% U.S. tariffs and China energy standards reshape supply",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdnB4UENRUlFKb1pyTHFOcnhEME1uYm1IMzdBbTRkT0tNaG4zRTk1d21yRkRBWVlOY1VTa3F0TmwzcEV2QnVqaHY3bnhOa2xmV25aQ3RzQkJibWp2VzRtUjBDV1FHV2tuRUtzN1lFSmpKdWhSQ3d5NFo1MWFhQ3FWRzMtaG1JRExlbzVwVlFyTzJNMjc1T1pzSHpuU2lkRElxRnpLRUhxZ1g5T2FiRlZFWkVXenZfNG05Vl9MT0lRelBoNmxRUmtXWWhyMTVOZU0tRGc?oc=5",
+   "source": "pv magazine Global",
    "region": "Global",
    "official": false,
-   "published": "2026-12-02T10:56:47Z",
+   "published": "2026-12-02T11:06:19Z",
    "summary": "",
    "categories": [
-    "Central banks & rates",
-    "India"
+    "Markets"
    ]
   },
   {
@@ -1098,661 +1735,6 @@
    "published": "2026-12-02T10:55:27Z",
    "summary": "",
    "categories": [
-    "Commodities & energy"
-   ]
-  },
-  {
-   "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
-   "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T10:51:48Z",
-   "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his temporary exit from the company.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Yen falls past 160 to dollar, lowest in over four months, as expectations of another Fed rate rise grow",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZHpvT2gyTFg5SHRWME0wVnQyWUJTRzJGS2h0UklOWW1lMXoxekw2b0d3OXRMdkRFbVZsM3dFdE9TZThMV1dsUl9SVElYQlFiSjhyWnZsbWdNQ0ZKbHdZSW5JQjY0U3Q0djhaSmUzOXVGWG5TS0dRc09XOTFOVUw1YWlMZDRwenY5NEhtc2xzMjh3UHlJRWJzMm52SzVtOFJKTy1pX3RSdWhLYUhXN245OVVocjZzcllIMEpOSzI3ZFVOSVB5OWtxT3ZWNkQ?oc=5",
-   "source": "联合早报",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T10:50:58Z",
-   "summary": "",
-   "categories": [
-    "Central banks & rates",
-    "Currencies"
-   ]
-  },
-  {
-   "title": "Rupee hits near two-week low on index rebalancing outflows, oil firms return",
-   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-hits-near-two-week-low-on-index-rebalancing-outflows-oil-firms-return/articleshow/136370559.cms",
-   "source": "ET Markets",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-02T10:49:35Z",
-   "summary": "The Indian rupee experienced a decline against the dollar due to heightened demand for foreign currency. Following a recent directive from the RBI, state-run oil refiners have returned to the FX market. Additionally, the strength of the dol",
-   "categories": [
-    "Central banks & rates",
-    "Markets",
-    "Currencies",
-    "Commodities & energy"
-   ]
-  },
-  {
-   "title": "Gold Holds Drop as Strong US Jobs Data Keeps Rate-Hike Bets High",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeE9KbVRoOThXYkJuMW13bDdfOWJ0TFAtNDNld2Y2bnFLSzJya3lWaVVmSHNaTWdDUVhkUG9HMzZDT243a25sN1ExU1dMT2ZmVUh6Q0RuaWZWV3ZtWlMtOUI5T2pnXzltLWs1MlhQVE1sS2RPMk51bl9YajVKS2hZUGQ5TThEOHZIcnlGOVJiM2JiVy16RXliUE1FcEVWdTVHMmRnX0RRYV9WM1BYemFrendXdFBqZw?oc=5",
-   "source": "Bloomberg.com",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T10:42:09Z",
-   "summary": "",
-   "categories": [
-    "Commodities & energy"
-   ]
-  },
-  {
-   "title": "Uttar Pradesh Pharmaceutical Industry Policy, 2018: Incentives, eligibility and implementation",
-   "url": "https://www.business-standard.com/economy/uttar-pradesh/uttar-pradesh-pharmaceutical-industry-policy-2018-incentives-eligibility-and-implementation-126120200277_1.html",
-   "source": "Business Standard",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-02T10:37:02Z",
-   "summary": "The 2018 policy sought to develop an integrated pharma ecosystem encompassing manufacturing, R&D, testing, intellectual property, environmental infra and specialised pharma parks",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "ICC Chief: New US Tariffs Unlikely to Spark Broader Trade War",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUXhFcDJqSUhfem5TZUxTdkhCWmdLTVY4aHZUVGR2c3o4Sm1sc3Fna18yMGo3SXNFMHFLWU4wazNfSkpTN0FOTkRSQ2lIcFl5YXA0S1U2ZWpnOXhQRkVwTlNqZmVMLVVGSWNyVkdVZTZ4RjBYVkhzOHBHYkZQV0Z0eWdDY0FFcjV5Wk9la3hhNERWY2p4QlBR?oc=5",
-   "source": "Global Trade Magazine",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T10:35:24Z",
-   "summary": "",
-   "categories": [
-    "Geopolitics & trade"
-   ]
-  },
-  {
-   "title": "RBI to conduct Second Overnight Variable Rate Repo (VRR) auction under LAF on December 02, 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64099",
-   "source": "RBI",
-   "region": "India",
-   "official": true,
-   "published": "2026-12-02T10:35:00Z",
-   "summary": "On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a second Variable Rate Repo (VRR) auction on Wednesday, December 02, 2026, as under: Sl. No. Notified Amount (₹ crore) Tenor (day) Win",
-   "categories": [
-    "Central banks & rates",
-    "India"
-   ]
-  },
-  {
-   "title": "European shares edge up as investors focus on Fed, ECB outlook",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOek1ycHRMTU0zRkRKeExSVFBvRUVZWVNYcWpKb25DbGEweDNXS20yXzhpSHdoemg3amZrTllfVWhqZjNDV3RSbF9ERDdJc2hMbXVmVl9UNkhHVWVwdHl5Ym9CTUQ1ZVRPTlBLaFRzcmFySS1LRzFfNTZSV3ZzcEpuLUFMYUVxblFCOHBQM2diTjBsakZfOHBrY2J4QVNJb2VCUjR4U0FR?oc=5",
-   "source": "Yahoo Finance",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T10:31:52Z",
-   "summary": "",
-   "categories": [
-    "Central banks & rates",
-    "Markets"
-   ]
-  },
-  {
-   "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 02, 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64098",
-   "source": "RBI",
-   "region": "India",
-   "official": true,
-   "published": "2026-12-02T10:30:00Z",
-   "summary": "Tenor 1-day Notified Amount (in ₹ crore) 1,00,000 Total amount of bids received (in ₹ crore) 1,39,279 Amount allotted (in ₹ crore) 1,00,004 Cut off Rate (%) 5.53 Weighted Average Rate (%) 5.56 Partial Allotment Percentage of bids received a",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "DAX recovery stalls – rising oil prices fuel renewed interest rate fears",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTTgyemhiYk55ai0wd3EtYS1OV0xLSjV2blMyRW9jMU10aXBKemJRQTdFeEtwRlhVZlZjd3loNmVTQUhlNlhoU1o0Mkk2US1qNXUweHB6enFEVFNZTHFJVmwzR1JGelBVWEdpdUh6X0lGejktZzFHT194bTFnX0YzN2lEZEJIcUNLTTZGR0QtYU96ZWNuV1V6eDhrRHZvajlZUHhPZm1jM2pKanU2RWxjRV9mMGdNWGk5Tm9TSzZ3?oc=5",
-   "source": "CMC Markets",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T10:27:48Z",
-   "summary": "",
-   "categories": [
-    "Central banks & rates",
-    "Markets",
-    "Commodities & energy"
-   ]
-  },
-  {
-   "title": "Gold Recovers from Early Losses as Markets Price In Further Federal Reserve Rate Increases",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVnR2NHBLU1Ezdk5Oc1NtUExURWh0RUlWUU1idnRCejdlREhfRU9HT0VGZkxqaEE2Sk0zckFpUG1NVDIyZmNTbVZXSXlIeUdJZThQV0pZQ3dpMnAwZzBPWGZWR1ZRUkhaUjBaVndSYjZ0WWw5Z0pfMWR4dXUwTGFlQWF2ZTBhNktmRWpB?oc=5",
-   "source": "Yahoo Finance UK",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T10:18:43Z",
-   "summary": "",
-   "categories": [
-    "Central banks & rates",
-    "Commodities & energy"
-   ]
-  },
-  {
-   "title": "How community supermarkets are a vital 'stop gap'",
-   "url": "https://www.bbc.co.uk/news/articles/cqwy4vlzp7jgo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T10:17:35Z",
-   "summary": "The county could get more community supermarkets to help people navigate the cost of living.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Tariffs and sovereignty: the history of Canada–US trade",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE45ZzZDVnJzTlBCYU1XbW9oM3FJZFdzMEtEWlJnQk82RmoxdDltRk8xR3E2Z3pBLXFZOE0ySzRTNnFsYU1QY3Y5SE1Hcm1mVElqNFRsbUdfVkpLdVdNMlEwUkhpX3lpV2dyX0tVdnJvdUhvYlRpWGMyVHBNaw?oc=5",
-   "source": "Engelsberg Ideas",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T10:07:51Z",
-   "summary": "",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Mint Explainer | RBI’s dilemma: 25-bps or 50-bps rate hike?",
-   "url": "https://www.livemint.com/economy/rbi-mpc-repo-rate-hike-interest-rate-hike-inflation-india-gdp-growth-11796196893134.html",
-   "source": "Mint Economy",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-02T10:05:18Z",
-   "summary": "India’s economy has surprised on the upside, while inflation remains above the RBI’s comfort zone. That combination could prompt the Monetary Policy Committee to deliver a larger rate hike. The question is whether it would be 25 bps or 50 b",
-   "categories": [
-    "Central banks & rates",
-    "Inflation & growth",
-    "India"
-   ]
-  },
-  {
-   "title": "India's palm oil imports hit 15-month high in November as prices ease",
-   "url": "https://www.business-standard.com/economy/news/india-s-palm-oil-imports-hit-15-month-high-in-november-as-prices-ease-126120200674_1.html",
-   "source": "Business Standard",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-02T10:01:20Z",
-   "summary": "Palm oil imports rose 11.4 per cent month-on-month to 974,000 tonnes, while overall edible oil imports fell 12.5 per cent to 1.54 million tonnes as soyoil and sunflower oil shipments declined",
-   "categories": [
-    "Commodities & energy",
-    "India"
-   ]
-  },
-  {
-   "title": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHhZUFZsVnd4X19SU2tJYnVtUngwMmxfdGY3bFhTM2NXVWwxeEhDMFVINjVjYnRjWG1jcTlSM3l0OE5YRXh3SlB1U291RHhQUXdmNFZTVWNTVFBia0xOcG9XTmVIUWpTcTdNb1UxdjJNZWhEWGwzSXVpWDdSa3dvMkdoVjVFbmNFclhnbXFwX1ZaNWtLYkUwcjdEWFFLSEtRbkg0ZHBiT0IwNXl6UlJ5MWV5Rmk?oc=5",
-   "source": "WSJ",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T09:54:00Z",
-   "summary": "",
-   "categories": [
-    "Central banks & rates",
-    "Markets"
-   ]
-  },
-  {
-   "title": "Warren Buffett’s top 10 quotes about life, investing and everything under the sun",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/warren-buffetts-top-10-quotes-about-life-investing-and-everything-under-the-sun/slideshow/136369335.cms",
-   "source": "ET Markets",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-02T09:45:50Z",
-   "summary": "",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Builder Berkeley warns of market challenges as UK house hunters struggle to afford homes",
-   "url": "https://www.theguardian.com/business/2026/dec/02/builder-berkeley-market-challenges-uk-house-hunters-struggle-to-afford-homes",
-   "source": "The Guardian",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T09:40:21Z",
-   "summary": "Firm’s shares tumble as it expects sales prices to be about 2% below previous forecasts amid weak housing market The London-focused housebuilder Berkeley has warned of an “exceptionally challenging” business environment as prospective buyer",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-   "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T09:37:40Z",
-   "summary": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Will the Fed raise interest rates this year? Divided economists weigh in - ABC News",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX3NMLXhhYU1lOVVLWU9sY0k0SDUyQnEwMG9SZ1RzNHZobTIyYk9KWGJlOGhic3FKdlQ2NXlIVDF6SW1oRlNWZlY2NHlNLWlnNGoybzAwLWlkV3V1Q1ZtM21KS2FLTy02NEF6VjY4UmFNc2hYa21mRURlSkJYZWxtc1R3VmRYZFlKNUU3NzZiMkZGNGJZcG1xZUNCN0RQNkRndEVPb9IBqgFBVV95cUxOU1FSZ3pWOURaQUxBS296TzBtRFFGclJXTnpLYWwzZXU1Q01kcVZUczBxUDAwR3FaYmFZdzlXUWM2T0Q3TDVldm9nSVY4OERYRUtkdm5sdndPSU1ETU1yc3BuMEpXLTd2VFFZRTVQcWdMZFdEZ0EzYjhTS200RFBkZy1jbE01WVhVbEgyX1Z2dXc4MWxmbXd6cl9pSlp2TDRldkdkS2hwOVE0Zw?oc=5",
-   "source": "Breaking News, Latest News and Videos",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T09:36:47Z",
-   "summary": "",
-   "categories": [
-    "Central banks & rates"
-   ]
-  },
-  {
-   "title": "Trump's 50% tariffs on Canada take effect as Carney vows to retaliate - ABC News",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeDdPQV9hVEo4eEFTSlhrVkowRE9mVVlJQzJkZTJnOG1TTUl1ZWYtNG1CcWk2MWlmZG51eVd2S0NJT0pWeHphblVQWThQMTc2OVhDd3VQQXZRU0gteVYtQlkxa29fcVpVV3VKSkl6NVdRTWhvT0E5X3VfVVI0UlVVdnhoUERGMFpxWVR1YXFiSENWQ2lTUTFNLTBEcU1ObHlfTW9OZ01VcmLSAa4BQVVfeXFMT0NxQThhZzl5Q29YNEt0Nl9FV3NrYzRMa1JXX0Vmd2pROGhvVHM3TFJ5NGRrOWVnY0FCOS1LM25MdVdINW8tNjZSS2NDSmhZbUZ4cFdOMWU4N1RObVVpNG43YTJRelY2R21VRDVjcm51cVk0b0ZISVdmNWFFcTdVOFJRdEZLamtrZXg0eER4cW9RbEt2R0lONGxjSXpYZ3RZbXRxbk9iaWdmREw0YVZB?oc=5",
-   "source": "Breaking News, Latest News and Videos",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T09:27:30Z",
-   "summary": "",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "New Inflation Data Shows Trumpflation Is Evolving, Which Is Terrible News for a Historically Pricey, AI-Driven Stock Market",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSWtKLTVYTjllWnExajhZMmZoUXhvUHFTdGZnOEM1TU5lVGpUOEFiVzhsWVRHZ3VIUjRESWJXVHItbVJ0QmR4a3lHZE9MWFVhRVhaMW5RUG9TbVNyYUNYLWRHckZ3VEk2R1FDRUZ4ejFWcWRQdXlCeUQyU3RBLWNvc3dUVjd0VlU2d0RNYjBBRXE0VnJwVzNXVllJMU96bWd6V19YbGd5UEk5a2s?oc=5",
-   "source": "Yahoo Finance",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T09:26:02Z",
-   "summary": "",
-   "categories": [
-    "Inflation & growth",
-    "Markets"
-   ]
-  },
-  {
-   "title": "Global markets trade positive as AI stocks rebound, eurozone inflation cools ahead of key data releases",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNEFfMWlCVW9Rc1BIa09lVTF6TjJVc2J0U3BmTmpIMVViaE5jVWN6OGlLMGp0dGRjSFRPTHphd3JXc3R5eGl6SjBaYVlWXzVNaDRETU5yOVVnVkZpUE9LbmdCeWlTSlc5YTlvdElhSkQyUTI4ZWRiX1ljNEFBWmJRQnd6UnBCaEZfMG9rdVcxRjdQNFQwZlpSS2FvMFhJNGxyWXRZNndoTmZhb2R5UUtaS2xwbXVObjRzZmxuYWE5ZTZ1RGpJeXEwRThieVQzUHEtUU9rUlNPaGxUY0E?oc=5",
-   "source": "Anadolu Ajansı",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T09:19:35Z",
-   "summary": "",
-   "categories": [
-    "Inflation & growth",
-    "Markets"
-   ]
-  },
-  {
-   "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
-   "url": "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html",
-   "source": "CNBC International",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T09:18:21Z",
-   "summary": "North Korean and Chinese leaders called for stronger collaboration and closer ties as Beijing seeks to pull the reclusive world power closer to its orbit.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Chinese copycats? Cars that look like European brands, from Range Rover to BMW",
-   "url": "https://www.theguardian.com/business/2026/dec/02/chinese-cars-european-brands-range-rover-bmw",
-   "source": "The Guardian",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T09:00:26Z",
-   "summary": "As BYD is banned from selling a ‘Defender clone’ in the EU, we look at vehicles that seemed to take inspiration from western models Tap the images, on mobile, to reveal the comparison The Chinese carmaker BYD boasts that its new seven-seate",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "ECB publishes new digital euro progress report",
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
-   "source": "ECB",
-   "region": "Europe",
-   "official": true,
-   "published": "2026-12-02T09:00:00Z",
-   "summary": "",
-   "categories": [
-    "Central banks & rates",
-    "Currencies"
-   ]
-  },
-  {
-   "title": "RBI Deputy Governor calls for broader bond market liquidity",
-   "url": "https://economictimes.indiatimes.com/markets/bonds/rbi-deputy-governor-calls-for-broader-bond-market-liquidity/articleshow/136366727.cms",
-   "source": "ET Markets",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-02T08:57:33Z",
-   "summary": "India's debt markets require significant upgrades to liquidity and transaction absorption mechanisms for better performance. With approximately 60 percent of trades happening in the seven-to-ten-year segment, diversifying offerings is vital",
-   "categories": [
-    "Central banks & rates",
-    "India"
-   ]
-  },
-  {
-   "title": "Indian Stocks Slide As Oil Prices And US Treasury Yields Weigh On Markets",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWDBuRjg3eENxUjl0cXBiZHZXRnQ2WlA4SVpwd1o1M2t3SElJNDRuUkRKRGg4NGZqNGtwLUtxT0RKQVdwUVhBNkI2cFdpQmpqcDdndXlsZ1FpLS1BNVVOOGl5UXJIZ0xXSnZYQ0l6LWVUNE5UY25fZUdiT0dXdjlOVEFURldCSXNrdU1wdkZRYkRCR0ZNa3RBSVhuQQ?oc=5",
-   "source": "Arise News",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T08:46:43Z",
-   "summary": "",
-   "categories": [
-    "Central banks & rates",
-    "Markets",
-    "Commodities & energy",
-    "India"
-   ]
-  },
-  {
-   "title": "Inflation Under Trump: Prices Up 6.9% in Second Term vs 4.7% at Same Point in First",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42ZjdBVHZra1g3V0RyZEVvSWNSelc4SHo5Q1dtaGU0V2c2YVdrWWxZZldaSnRwMnB6dFFPZEMwRWVwb1VBSlJKN09xMzNsbGswRUZKSDdJUHJtZE0?oc=5",
-   "source": "EBC Financial Group",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T08:41:00Z",
-   "summary": "",
-   "categories": [
-    "Inflation & growth"
-   ]
-  },
-  {
-   "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
-   "source": "ECB",
-   "region": "Europe",
-   "official": true,
-   "published": "2026-12-02T08:40:00Z",
-   "summary": "",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Federal Reserve raises interest rates for the 1st time since 2023 - ABC News",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYktxZlJxRVNrdUZFRWViQjVMLUh3OGJwNGhrVFpJY2E5QTAyajNfcnFSb09rZUVkSnVMUHd4WkpsYktvZGczX05nRzVhSTdKNWtfU2hWb09IYnNQQ01tTlMwMV95YzJkbWVDMklwZ19XMC1RNmVsckpGS3FpNUpiRlUxZkVtNXk5NE5YRnpBSTI4eEhVOWxaUlBzZDlxb3p1ZVBFeHFR0gGrAUFVX3lxTFBrZzU3UXhjRlBBblFYNzJZZ3dINVFwMnpIOFQwRlJ1NmRTa3JNUGlkamJyS08wRjM5UlFuMkRJcHAtUEQxYjF3b2Yyc2E2V1hOOEhQRHRPckpidllEOHpLRG9VUTFxSUwyaE95SzNNZ0pkemQwQkNBYkZPbTBpN0ZMYTBWU25nT3FrUVNNal9Eb0lCNnJwZTVFUVVhM0dDRlMzQ1pQTF8xRTV6bw?oc=5",
-   "source": "Breaking News, Latest News and Videos",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T08:39:38Z",
-   "summary": "",
-   "categories": [
-    "Central banks & rates"
-   ]
-  },
-  {
-   "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
-   "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
-   "source": "CNBC International",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T08:28:24Z",
-   "summary": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
-   "categories": [
-    "Central banks & rates",
-    "Inflation & growth"
-   ]
-  },
-  {
-   "title": "European stocks extend recovery as inflation eases",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1BQkd2cnR2cFE5Q0ctNl9nby0xRll2SkFFZVVWaVNkMDctZGVsQ2ZDcUhoZEZZXzJBUjdnUFlQZlJsRHBWTVlsclljdUc?oc=5",
-   "source": "سانا",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T08:25:56Z",
-   "summary": "",
-   "categories": [
-    "Inflation & growth",
-    "Markets"
-   ]
-  },
-  {
-   "title": "Strong US JOLTS data lifts dollar; Eurozone inflation decelerates",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWkNVbVhZZFZ6MFNCMzNOZ19iNk1LNVd5SWFIMzdSc0hjbm50Z04xdDlrbUR2eEFRRmtJanVwcU9ZcGpvZXViZ1ppeFpfXzNwOGpwb1VmSzVjZG1vN3V5YjQ3Q2N3bDlXN0xfZ3I3QXREQjlKTnZWNVdmeTJLZ3FaeXN2TDVPbklwNFY4QjhiQk93NkoxdC1XTVM0RzU2VEpyazlKNVZibkdOMWhrQ2VJZQ?oc=5",
-   "source": "www.equiti.com",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T08:00:47Z",
-   "summary": "",
-   "categories": [
-    "Inflation & growth",
-    "Currencies"
-   ]
-  },
-  {
-   "title": "EUR/USD drops as Eurozone inflation misses forecasts and US employment strengthens",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZjR1SEFyXzBfcFdjX2Z3a3phZ2VRMXB1a01aR190MXczY1BGb3JQUmNXUDg3Y1VWel9rMmtzbFJIWmNKWVZpNEQtbGFVNGFzVE5lc29kelZnYmxGc3BVaEtDalFQUzFjSlJWZEhHNkxCNFVNc0pRU2JXbkd3dXhCMnRuZ0NJb2lRNVFYdlEyZmJJclJZZmpnaXZ0M1JYa0FpdHBTakRuVlFaWkVTemNTM2d6a0JJZGlEcGtPRDJnNW5fR09ET2FJOWpB?oc=5",
-   "source": "www.equiti.com",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T08:00:39Z",
-   "summary": "",
-   "categories": [
-    "Inflation & growth"
-   ]
-  },
-  {
-   "title": "Singapore PM rejects proposed US tariffs of up to 20%",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZDNPakgwZGd6Y2YtNXkzUl9fUmZ0cE9pVXZiVmNQRWVVQzNsZGdMRGtIaDJPTlZlQkxLZXg5Tnh0VHNUOUNnT2RyYS1FLVJCMXVLMFRRRnhpek1URHdaR25LNGo4Yld2VGpKcW9xb3oybzFqczJqaXBWeWlBVVZ3UVcydm5vS2VXY2Z4SjBtS01ZQU0wNURmOWVEbjExdXFGRDdnMlVR?oc=5",
-   "source": "digitimes",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T07:58:09Z",
-   "summary": "",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Taiwan's central bank set to raise rates twice by end Q1 2027: Fubon Financial",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9aUTREemszZnBrUXdwU0ZVeVllalJJcms5VVJmeDlCdmtBM3E4ekk4dWRsVkk2WjAzbFQ5OVVlOW9IZjhPeWc5ZnhSUDY2UGRFRklqajl0WQ?oc=5",
-   "source": "Focus Taiwan",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T07:50:00Z",
-   "summary": "",
-   "categories": [
-    "Central banks & rates"
-   ]
-  },
-  {
-   "title": "EUR/USD forecast: fed and ECB policy divergence pressures the euro",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVW9sTmhtc0VKYmtnUjIwWVZMT3ZQLV85ZmNleVptUFR0RjVJMzVjYVFkZXczRkQ0Mnl3SE9NZ21vcGpTdFJZY3Q2Ylhkek5XYnRVUGNySnZVQ3BDMW03dFJHbUxXa3p0Ymh2b1JkNDZydHgyMERrWTBEa3FWaE5DU09xVWI3aFRzZV9JUXhXaUVCOTFJWXc?oc=5",
-   "source": "Equiti Global",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T07:32:24Z",
-   "summary": "",
-   "categories": [
-    "Central banks & rates",
-    "Currencies"
-   ]
-  },
-  {
-   "title": "Strictly and Star Wars studio Elstree ‘could shut if homes plan goes ahead’",
-   "url": "https://www.theguardian.com/media/2026/dec/02/strictly-star-wars-studio-elstree-shut-homes-plan-flats",
-   "source": "The Guardian",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T07:00:26Z",
-   "summary": "Exclusive: Developer’s plan for 14-storey block of flats poses ‘direct risk’ to production, says 100-year-old studio The production studio behind Star Wars, EastEnders and Strictly Come Dancing has said it faces closure if plans to build a",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "‘A line in the sand’: how Andy Burnham woke up to AI risks",
-   "url": "https://www.theguardian.com/technology/2026/dec/02/ai-hack-spook-andy-burnham-safeguards",
-   "source": "The Guardian",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T07:00:26Z",
-   "summary": "Cyber-attack on government department compels PM to try to position UK as a global dealmaker on AI controls Andy Burnham looked spooked on Monday as he told MPs the moment had come to “draw a line in the sand” over AI risks. The AI-enabled",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "From fridges to cyber-attacks, Russia is escalating its hybrid war on Europe. Isn’t it time we really hit back? | Simon Tisdall",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/02/russia-escalating-hybrid-warfare-europe-hit-back",
-   "source": "The Guardian",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T07:00:24Z",
-   "summary": "Sabotage and disinformation attributed to the Kremlin is sharply increasing. The best defence for democratic Europe is attack No one can say they weren’t warned. Britain’s spy chiefs, security agencies and military leaders have grown alarmi",
-   "categories": [
-    "Geopolitics & trade"
-   ]
-  },
-  {
-   "title": "EVs outsell petrol cars in EU over a full year for the first time",
-   "url": "https://www.theguardian.com/environment/2026/dec/02/evs-outsell-petrol-cars-eu-full-year-first-time",
-   "source": "The Guardian",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T07:00:23Z",
-   "summary": "Analysts hail milestone in shift to cleaner vehicles as EV sales reach record market shares in 49 countries Electric cars have outsold petrol cars in the EU for a full year for the first time, in what analysts have called a milestone in the",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Rising inflation tests RBI MPC ahead of December policy",
-   "url": "https://www.livemint.com/economy/india-inflation-rbi-mpc-rate-hike-food-fuel-prices-11796187139360.html",
-   "source": "Mint Economy",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-02T06:34:08Z",
-   "summary": "With food accounting for a rising share of inflation, household inflation expectations inching up and price pressures broadening across the CPI basket, the RBI MPC faces mounting challenges at its December policy meeting.",
-   "categories": [
-    "Central banks & rates",
-    "Inflation & growth",
-    "India"
-   ]
-  },
-  {
-   "title": "New Citizens Advice hub opens after demand",
-   "url": "https://www.bbc.co.uk/news/articles/cm70293ypp48o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T06:23:57Z",
-   "summary": "A new one-stop shop opens in Hanley, with Citizen's Advice services, a charity shop and internet café.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Christmas toy exchange cancelled over venue woes",
-   "url": "https://www.bbc.co.uk/news/articles/cq99e7rypz3no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T06:14:05Z",
-   "summary": "Organisers were left looking for a new site after they had to leave Darlington Market.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "'Soaring cost has forced us to stop selling fuel'",
-   "url": "https://www.bbc.co.uk/news/articles/c3ewv5n0r9n5o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T06:11:33Z",
-   "summary": "Garage owners in East Taphouse say they can no longer cover their running costs.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "India, US to conclude 3 day talks on 1st phase of proposed trade pact today",
-   "url": "https://www.business-standard.com/economy/news/india-us-to-conclude-3-day-talks-on-1st-phase-of-proposed-trade-pact-today-126120200303_1.html",
-   "source": "Business Standard",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-02T06:08:11Z",
-   "summary": "India and the US will on Wednesday wrap up a three-day negotiation round on the first phase of their proposed bilateral trade agreement (BTA), an official said. The negotiations began on November 30, and the US team will return tonight, the",
-   "categories": [
-    "India"
-   ]
-  },
-  {
-   "title": "RBI MPC begins repo rate review as growth, inflation test policy stance",
-   "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-mpc-begins-repo-rate-review-as-growth-inflation-test-policy-stance/articleshow/136361034.cms",
-   "source": "ET Economy",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-02T06:01:46Z",
-   "summary": "The Reserve Bank of India's (RBI) Monetary Policy Committee has begun its three day policy review this week, which has economists split over the anticipated repo rate increase, amid strong economic growth and rising inflation. Markets have",
-   "categories": [
-    "Central banks & rates",
-    "Inflation & growth",
-    "India"
-   ]
-  },
-  {
-   "title": "From Omaha to ukuleles: What set billionaire Buffett apart from the super-rich",
-   "url": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T05:55:50Z",
-   "summary": "Buffett's plainspoken approach to life and business set him apart from his peers - both in the world of finance and among the super-rich.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Nifty’s December Rally Faces Two Policy Tests as RBI Rate Decision and Fed Signals Raise Caution",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdzNrbXlLNWVNakNSMFhKYkM1c0MtYmlySzV0TTlUZGc0bndUM015bGlDbXBJamo5WUN1ZTNiV2ZmdjJDZklsWE9ObUFOMmpBR3BFZmxJX2lJUHRaUHFyYXIyT3pKb0lfSTBKQUtGdUF1MXc4VVYtZFc5TUc1TWdodzAxMDFqcWk2V0VDczJNUmdIbFhETDBIT3psbTVvTlNZc2c?oc=5",
-   "source": "Kotak Neo",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T05:41:37Z",
-   "summary": "",
-   "categories": [
-    "Central banks & rates",
-    "Markets",
-    "India"
-   ]
-  },
-  {
-   "title": "Warren Buffett: Not your average billionaire",
-   "url": "https://www.bbc.co.uk/news/videos/cj20qgwxv429o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T05:40:18Z",
-   "summary": "The US magnate and philanthropist died aged 96 after a decades-long investing and business career that made him one of the wealthiest people on the planet.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Northern Star Resources (ASX:NST): Can Gold Hold US$3,600 as Federal Reserve Rate-Rise Bets Build?",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNY1VmdnNfWXE0T2dJVFJQb0Q0UXlEbnFtbDd3dmg5RXp6RmpoN0txOVFCVGR3NTNIYkVlNG1MS1I4RFl1WXpjaHBaeGVkak5hV3pJNTc0YmV6RVFrSGo3UDRHWXlSVTF4a190Njc1em9GUkxIUExKLVhRS2tGcmhqbS1PRXk2T2huYUZFTEI4Z0dhRHNjZ3V5ejlnZlBoSEoxZE5ndTdKUmlTYWlMMFA0c3V1SzU5cFNYZ05JcUpRZ1JSdU5BdlNpb0JEbw?oc=5",
-   "source": "Kalkine",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-02T05:38:00Z",
-   "summary": "",
-   "categories": [
-    "Central banks & rates",
     "Commodities & energy"
    ]
   }
