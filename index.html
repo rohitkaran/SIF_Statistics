@@ -845,6 +845,9 @@ const SIFMetrics = (function(){
   const $ = s=>document.querySelector(s);
   let DATA=null;              // {generated, schemes:[{code,name,cat,sif,isin,series}]}
   let ROWS=[];               // computed rows
+  let LATEST_ASOF=null;      // newest NAV date any scheme has at the window end; rows older than
+                             // this are a publication behind (e.g. allocators publish T+1) and
+                             // their trailing returns end on an earlier day — flagged, not hidden
   let sortKey='name', sortDir=1;   // land on a clean A→Z order (per strategy group); click a metric header to re-sort
   const openSet=new Set();
   let PORT=null;             // portfolios/index.json {periods, amcs, schemes:{code:{periods:{}}}}
@@ -891,7 +894,8 @@ const SIFMetrics = (function(){
   // just the AMC brand (e.g. "Apex SIF" -> "Apex"), for the compact row labels —
   // the strategy is already clear from the group / category, so the brand is enough.
   function brandShort(sif){
-    return (''+sif).replace(/\s*\b(SIF|Mutual Fund|AMC|Asset Management Company|Asset Management|Investment Managers|Money Managers|Funds Management)\b.*$/i,'').trim() || sif;
+    // \s+ (not \b) before SIF: "H-SIF" is the whole brand, and \b matched after the hyphen → "H-".
+    return (''+sif).replace(/\s+(SIF|Mutual Fund|AMC|Asset Management Company|Asset Management|Investment Managers|Money Managers|Funds Management)\b.*$/i,'').trim() || sif;
   }
 
   // ---- columns ----
@@ -899,7 +903,7 @@ const SIFMetrics = (function(){
     {k:'name', label:'Scheme', cls:'', sortable:true, val:r=>r.name},
     {k:'rangeFrom', label:'Range', cls:'r', sortable:true, val:r=>r.m.rangeFrom||''},
     {k:'obs', label:'Obs', cls:'r num', sortable:true, val:r=>r.m.obs, fmt:r=>fmtObs(r)},
-    {k:'r1d', label:'1D %', cls:'r num', sortable:true, val:r=>r.m.r1d, fmt:r=>signed(r.m.r1d,2)},
+    {k:'r1d', label:'1D %', cls:'r num', sortable:true, val:r=>r.m.r1d, fmt:r=>signed(r.m.r1d,2)+behindFlag(r)},
     {k:'r1w', label:'1W %', cls:'r num', sortable:true, val:r=>r.m.r1w, fmt:r=>signed(r.m.r1w,2)},
     {k:'rwtd', label:'WTD %', cls:'r num', sortable:true, val:r=>r.m.rwtd, fmt:r=>signed(r.m.rwtd,2)},
     {k:'rmtd', label:'MTD %', cls:'r num', sortable:true, val:r=>r.m.rmtd, fmt:r=>signed(r.m.rmtd,2)},
@@ -970,6 +974,14 @@ const SIFMetrics = (function(){
   // ---- formatting ----
   const na='<span class="na">—</span>';
   function num(v,d){ return (v==null||!isFinite(v))?na:'<span>'+v.toFixed(d)+'</span>'; }
+  // Marks a row whose latest NAV is older than the newest in the table, so its 1D is a
+  // different day's move from its neighbours' (AMFI hasn't published this fund's NAV yet).
+  function fmtD(iso){ const p=iso.split('-'); return +p[2]+' '+['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+p[1]-1]; }
+  function behindFlag(r){
+    if(!r.m.asOf||!LATEST_ASOF||r.m.asOf>=LATEST_ASOF||r.m.r1d==null) return '';
+    return '<span class="flag" title="This 1D is for '+fmtD(r.m.asOf)+'. AMFI has not published this fund\'s '+
+           fmtD(LATEST_ASOF)+' NAV yet, so all its trailing returns end on '+fmtD(r.m.asOf)+'.">◷ '+fmtD(r.m.asOf)+'</span>';
+  }
   function signed(v,d){ if(v==null||!isFinite(v))return na;
     const c=v>=0?'var(--pos)':'var(--neg)'; return '<span style="color:'+c+'">'+(v>=0?'+':'')+v.toFixed(d)+'</span>'; }
   function fmtObs(r){ const f=r.m.obs<r.minobs?'<span class="flag" title="below min obs">▲</span>':'';
@@ -1052,6 +1064,7 @@ const SIFMetrics = (function(){
               group:groupOf(s.cat), m, minobs,
               mine: myrx?myrx.test(s.name):false};
     });
+    LATEST_ASOF=ROWS.reduce((a,r)=>r.m.asOf&&r.m.asOf>a?r.m.asOf:a,'')||null;
     if(srx) ROWS=ROWS.filter(r=>srx.test(r.name)||srx.test(r.sif));
     ROWS=ROWS.filter(r=>{
       if(strat!=='all' && r.group.id!==strat) return false;
@@ -1070,7 +1083,11 @@ const SIFMetrics = (function(){
     const enough=ROWS.filter(r=>r.m.obs>=r.minobs).length;
     const short=ROWS.filter(r=>r.m.obs>0 && r.m.obs<30).length;
     $('#dot').className='dot';
-    $('#stat').innerHTML='<b>'+all+'</b> schemes · <b>'+enough+'</b> ≥ min obs';
+    const behind=ROWS.filter(r=>r.m.asOf&&LATEST_ASOF&&r.m.asOf<LATEST_ASOF).length;
+    $('#stat').innerHTML='<b>'+all+'</b> schemes · <b>'+enough+'</b> ≥ min obs'+
+      (behind?' · <span class="flag" title="These funds\' latest NAV is older than '+fmtD(LATEST_ASOF)+
+       ' (not yet published by AMFI); their returns are marked ◷ with the date they end on.">◷ '+behind+
+       ' not yet at '+fmtD(LATEST_ASOF)+'</span>':'');
     $('#cov').textContent='window '+from+' → '+to+' · data '+DATA.dataFrom+' → '+DATA.dataTo+
        ' · generated '+(DATA.generated||'').slice(0,16).replace('T',' ');
     // data-quality flags
