@@ -1,21 +1,10 @@
 {
- "generated": "2026-11-28T10:46:54Z",
+ "generated": "2026-12-03T00:55:12Z",
  "source": "https://www.amfiindia.com/api/sif-nfo",
  "note": "AMFI publishes the open-NFO list without dates. first_seen/last_seen are the dates SIFintel observed each offer on that list; launched_on is the scheme's first published NAV.",
- "open_count": 2,
+ "open_count": 1,
  "total_tracked": 12,
  "nfos": [
-  {
-   "key": "infinity-sif__infinity-equity-long-short-fund",
-   "fund_house": "Infinity SIF",
-   "strategy": "Infinity Equity Long-Short Fund",
-   "scheme_id": "S-43",
-   "sif_id": "17",
-   "first_seen": "2026-11-16",
-   "last_seen": "2026-11-28",
-   "status": "open",
-   "launched_on": null
-  },
   {
    "key": "msif__msif-hybrid-long-short-fund",
    "fund_house": "MSIF",
@@ -23,7 +12,7 @@
    "scheme_id": "S-44",
    "sif_id": "69",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-12-03",
    "status": "open",
    "launched_on": null
   },
@@ -134,6 +123,17 @@
    "sif_id": "9",
    "first_seen": "2026-11-12",
    "last_seen": "2026-11-27",
+   "status": "closed",
+   "launched_on": null
+  },
+  {
+   "key": "infinity-sif__infinity-equity-long-short-fund",
+   "fund_house": "Infinity SIF",
+   "strategy": "Infinity Equity Long-Short Fund",
+   "scheme_id": "S-43",
+   "sif_id": "17",
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-12-01",
    "status": "closed",
    "launched_on": null
   }
