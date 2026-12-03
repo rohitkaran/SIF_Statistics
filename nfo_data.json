@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-03T16:46:28Z",
+ "generated": "2026-12-03T19:02:08Z",
  "source": "https://www.amfiindia.com/api/sif-nfo",
  "note": "AMFI publishes the open-NFO list without dates. first_seen/last_seen are the dates SIFintel observed each offer on that list; launched_on is the scheme's first published NAV.",
- "open_count": 1,
- "total_tracked": 12,
+ "open_count": 4,
+ "total_tracked": 15,
  "nfos": [
   {
    "key": "msif__msif-hybrid-long-short-fund",
@@ -12,6 +12,39 @@
    "scheme_id": "S-44",
    "sif_id": "69",
    "first_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
+   "status": "open",
+   "launched_on": null
+  },
+  {
+   "key": "altiva-sif__altiva-active-asset-allocator-long-short-fund",
+   "fund_house": "Altiva SIF",
+   "strategy": "Altiva Active Asset Allocator Long-Short Fund",
+   "scheme_id": "S-42",
+   "sif_id": "47",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "status": "open",
+   "launched_on": null
+  },
+  {
+   "key": "h-sif__h-sif-equity-ex-top-100-long-short-fund",
+   "fund_house": "H-SIF",
+   "strategy": "H-SIF Equity Ex-Top 100 Long-Short Fund",
+   "scheme_id": "S-47",
+   "sif_id": "9",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "status": "open",
+   "launched_on": null
+  },
+  {
+   "key": "nuvama-mutual-fund__numa-sif-equity-long-short-fund",
+   "fund_house": "Nuvama Mutual Fund",
+   "strategy": "Numa SIF Equity Long-Short Fund",
+   "scheme_id": "S-46",
+   "sif_id": "90",
+   "first_seen": "2026-12-03",
    "last_seen": "2026-12-03",
    "status": "open",
    "launched_on": null
