@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T11:14:38Z",
+ "generated": "2026-12-07T23:26:08Z",
  "benchmark": "NIFTY 50",
  "method": "Daily fund returns regressed on daily NIFTY 50 returns. Market contribution = beta x cumulative benchmark return; manager contribution is the residual, i.e. everything not explained by market exposure — selection, the short book, timing, cash and fees together.",
  "not_brinson": "This is returns-based, not a Brinson allocation/selection attribution. Brinson requires benchmark sector weights at each date, which are not published for this category.",
@@ -7974,7 +7974,7 @@
    "category": "Equity Oriented Investment Strategies - Equity Ex-Top 100 Long-Short Fund",
    "fund_house": "DynaSIF SIF",
    "isin": "INF579M30174",
-   "observations": 57
+   "observations": 58
   },
   {
    "code": "SIF-163",
@@ -7982,7 +7982,7 @@
    "category": "Equity Oriented Investment Strategies - Equity Long-Short Fund",
    "fund_house": "Altiva SIF",
    "isin": "INF754K30177",
-   "observations": 42
+   "observations": 43
   },
   {
    "code": "SIF-162",
@@ -7990,7 +7990,7 @@
    "category": "Equity Oriented Investment Strategies - Equity Long-Short Fund",
    "fund_house": "Altiva SIF",
    "isin": "INF754K30185",
-   "observations": 42
+   "observations": 43
   },
   {
    "code": "SIF-161",
@@ -7998,7 +7998,7 @@
    "category": "Equity Oriented Investment Strategies - Equity Long-Short Fund",
    "fund_house": "Altiva SIF",
    "isin": "INF754K30219",
-   "observations": 42
+   "observations": 43
   },
   {
    "code": "SIF-164",
@@ -8006,7 +8006,7 @@
    "category": "Equity Oriented Investment Strategies - Equity Long-Short Fund",
    "fund_house": "Altiva SIF",
    "isin": "INF754K30227",
-   "observations": 42
+   "observations": 43
   },
   {
    "code": "SIF-167",
@@ -8062,7 +8062,7 @@
    "category": "Equity Oriented Investment Strategies - Equity Long-Short Fund",
    "fund_house": "MSIF",
    "isin": "INF174V30019",
-   "observations": 28
+   "observations": 29
   },
   {
    "code": "SIF-171",
@@ -8070,7 +8070,7 @@
    "category": "Equity Oriented Investment Strategies - Equity Long-Short Fund",
    "fund_house": "MSIF",
    "isin": "INF174V30027",
-   "observations": 28
+   "observations": 29
   },
   {
    "code": "SIF-172",
@@ -8078,7 +8078,7 @@
    "category": "Equity Oriented Investment Strategies - Equity Long-Short Fund",
    "fund_house": "MSIF",
    "isin": "INF174V30043",
-   "observations": 28
+   "observations": 29
   },
   {
    "code": "SIF-175",
@@ -8118,7 +8118,7 @@
    "category": "Hybrid Investment Strategies - Hybrid Long-Short Fund",
    "fund_house": "Eminence SIF",
    "isin": "INF2VOA30011",
-   "observations": 18
+   "observations": 19
   },
   {
    "code": "SIF-183",
@@ -8126,7 +8126,7 @@
    "category": "Hybrid Investment Strategies - Hybrid Long-Short Fund",
    "fund_house": "Eminence SIF",
    "isin": "INF2VOA30045",
-   "observations": 18
+   "observations": 19
   },
   {
    "code": "SIF-186",
@@ -8134,7 +8134,7 @@
    "category": "Equity Oriented Investment Strategies - Equity Ex-Top 100 Long-Short Fund",
    "fund_house": "Select SIF",
    "isin": "INF903J30032",
-   "observations": 17
+   "observations": 18
   },
   {
    "code": "SIF-189",
@@ -8142,7 +8142,7 @@
    "category": "Equity Oriented Investment Strategies - Equity Ex-Top 100 Long-Short Fund",
    "fund_house": "Select SIF",
    "isin": "INF903J30024",
-   "observations": 17
+   "observations": 18
   },
   {
    "code": "SIF-190",
@@ -8150,7 +8150,7 @@
    "category": "Equity Oriented Investment Strategies - Equity Ex-Top 100 Long-Short Fund",
    "fund_house": "Select SIF",
    "isin": "INF903J30065",
-   "observations": 17
+   "observations": 18
   },
   {
    "code": "SIF-188",
@@ -8158,7 +8158,7 @@
    "category": "Equity Oriented Investment Strategies - Equity Ex-Top 100 Long-Short Fund",
    "fund_house": "Select SIF",
    "isin": "INF903J30057",
-   "observations": 17
+   "observations": 18
   },
   {
    "code": "SIF-194",
@@ -8166,7 +8166,7 @@
    "category": "Hybrid Investment Strategies - Hybrid Long-Short Fund",
    "fund_house": "H-SIF",
    "isin": "INF179K30011",
-   "observations": 4
+   "observations": 5
   },
   {
    "code": "SIF-193",
@@ -8174,7 +8174,7 @@
    "category": "Hybrid Investment Strategies - Hybrid Long-Short Fund",
    "fund_house": "H-SIF",
    "isin": "INF179K30029",
-   "observations": 4
+   "observations": 5
   },
   {
    "code": "SIF-192",
@@ -8182,7 +8182,7 @@
    "category": "Hybrid Investment Strategies - Hybrid Long-Short Fund",
    "fund_house": "H-SIF",
    "isin": "INF179K30045",
-   "observations": 4
+   "observations": 5
   },
   {
    "code": "SIF-191",
@@ -8190,7 +8190,7 @@
    "category": "Hybrid Investment Strategies - Hybrid Long-Short Fund",
    "fund_house": "H-SIF",
    "isin": "INF179K30052",
-   "observations": 4
+   "observations": 5
   }
  ],
  "portfolio_changes": [
@@ -8214,9 +8214,9 @@
     "cash_other": 0.0
    },
    "allocation_shift": {
-    "cash_other": 0,
     "money_market": 610.0,
-    "equity": 796.0
+    "equity": 796.0,
+    "cash_other": 0
    },
    "sector_shifts": [
     {
@@ -8289,9 +8289,9 @@
     "cash_other": 13.47
    },
    "allocation_shift": {
-    "cash_other": -4.48,
     "money_market": 0.52,
-    "equity": 3.96
+    "equity": 3.96,
+    "cash_other": -4.48
    },
    "sector_shifts": [
     {
@@ -8366,10 +8366,10 @@
     "cash_other": 18.85
    },
    "allocation_shift": {
+    "debt": -4.15,
     "money_market": -2.67,
-    "equity": 15.07,
     "cash_other": -8.25,
-    "debt": -4.15
+    "equity": 15.07
    },
    "sector_shifts": [
     {
@@ -8397,16 +8397,16 @@
      "change_pct": 1.75
     },
     {
-     "sector": "It - Software",
-     "from_pct": 2.28,
-     "to_pct": 0.69,
-     "change_pct": -1.58
-    },
-    {
      "sector": "Automobiles",
      "from_pct": 8.29,
      "to_pct": 9.88,
      "change_pct": 1.58
+    },
+    {
+     "sector": "It - Software",
+     "from_pct": 2.28,
+     "to_pct": 0.69,
+     "change_pct": -1.58
     },
     {
      "sector": "Power",
@@ -8442,9 +8442,9 @@
     "cash_other": 18.38
    },
    "allocation_shift": {
-    "cash_other": -2.92,
     "money_market": 0.25,
-    "equity": 2.67
+    "equity": 2.67,
+    "cash_other": -2.92
    },
    "sector_shifts": [
     {
@@ -8515,8 +8515,8 @@
     "cash_other": 13.31
    },
    "allocation_shift": {
-    "cash_other": -9.43,
-    "equity": 9.43
+    "equity": 9.43,
+    "cash_other": -9.43
    },
    "sector_shifts": [
     {
@@ -8591,10 +8591,10 @@
     "cash_other": 9.71
    },
    "allocation_shift": {
+    "debt": 0.34,
     "money_market": -0.68,
-    "equity": -0.72,
     "cash_other": 1.06,
-    "debt": 0.34
+    "equity": -0.72
    },
    "sector_shifts": [
     {
@@ -8667,9 +8667,9 @@
     "cash_other": 7.65
    },
    "allocation_shift": {
-    "cash_other": -5.82,
     "money_market": 0.86,
-    "equity": 4.96
+    "equity": 4.96,
+    "cash_other": -5.82
    },
    "sector_shifts": [
     {
@@ -8744,10 +8744,10 @@
     "cash_other": 0.0
    },
    "allocation_shift": {
+    "debt": -164.0,
     "money_market": 129.0,
-    "equity": -81.0,
     "cash_other": 0,
-    "debt": -164.0
+    "equity": -81.0
    },
    "sector_shifts": [
     {
@@ -8820,9 +8820,9 @@
     "cash_other": 23.08
    },
    "allocation_shift": {
-    "cash_other": 15.43,
     "money_market": -6.26,
-    "equity": -9.17
+    "equity": -9.17,
+    "cash_other": 15.43
    },
    "sector_shifts": [
     {
@@ -8895,9 +8895,9 @@
     "cash_other": 9.38
    },
    "allocation_shift": {
-    "cash_other": -13.7,
     "money_market": 0.41,
-    "equity": 13.29
+    "equity": 13.29,
+    "cash_other": -13.7
    },
    "sector_shifts": [
     {

@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-05T11:14:38Z",
+ "generated": "2026-12-07T23:26:07Z",
  "source": "https://www.amfiindia.com/api/sif-nfo",
  "note": "AMFI publishes the open-NFO list without dates. first_seen/last_seen are the dates SIFintel observed each offer on that list; launched_on is the scheme's first published NAV.",
- "open_count": 4,
- "total_tracked": 15,
+ "open_count": 5,
+ "total_tracked": 17,
  "nfos": [
   {
    "key": "msif__msif-hybrid-long-short-fund",
@@ -12,7 +12,7 @@
    "scheme_id": "S-44",
    "sif_id": "69",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-07",
    "status": "open",
    "launched_on": null
   },
@@ -23,7 +23,7 @@
    "scheme_id": "S-42",
    "sif_id": "47",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-07",
    "status": "open",
    "launched_on": null
   },
@@ -34,18 +34,29 @@
    "scheme_id": "S-47",
    "sif_id": "9",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-07",
    "status": "open",
    "launched_on": null
   },
   {
-   "key": "nuvama-mutual-fund__numa-sif-equity-long-short-fund",
-   "fund_house": "Nuvama Mutual Fund",
+   "key": "numa-sif__numa-sif-equity-long-short-fund",
+   "fund_house": "Numa SIF",
    "strategy": "Numa SIF Equity Long-Short Fund",
    "scheme_id": "S-46",
    "sif_id": "90",
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-05",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "status": "open",
+   "launched_on": null
+  },
+  {
+   "key": "isif-sif__isif-sector-rotation-long-short-fund",
+   "fund_house": "iSIF SIF",
+   "strategy": "iSIF Sector Rotation Long-Short Fund",
+   "scheme_id": "S-45",
+   "sif_id": "20",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
    "status": "open",
    "launched_on": null
   },
@@ -167,6 +178,17 @@
    "sif_id": "17",
    "first_seen": "2026-11-16",
    "last_seen": "2026-12-01",
+   "status": "closed",
+   "launched_on": null
+  },
+  {
+   "key": "nuvama-mutual-fund__numa-sif-equity-long-short-fund",
+   "fund_house": "Nuvama Mutual Fund",
+   "strategy": "Numa SIF Equity Long-Short Fund",
+   "scheme_id": "S-46",
+   "sif_id": "90",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "closed",
    "launched_on": null
   }
