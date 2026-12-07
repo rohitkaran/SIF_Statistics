@@ -9,8 +9,9 @@ name: Quick NAV refresh
 # so a newly published NAV is picked up within about an hour of when the runs actually start.
 #
 # Each run is deliberately cheap and quiet:
-#   - ONE AMFI request (api/sif-latest-nav via --latest), pinned onto the committed history.
-#     The full-history pull (gap filling, corrections) stays in the main workflow.
+#   - ONE AMFI request (api/sif-latest-nav via --latest), pinned onto the committed history,
+#     plus per-scheme history only where a day is missing (--fill-gaps). The full 150-scheme
+#     history pull (corrections) stays in the main workflow.
 #   - It commits ONLY when a NAV actually changed, ignoring the "generated" timestamp. Every
 #     commit is a Cloudflare Pages build (free plan: 500/month), and NAVs change a few times a
 #     day, so this adds a handful of builds a day, not 24.
@@ -41,7 +42,11 @@ jobs:
           python-version: '3.12'
 
       - name: Pin AMFI's latest NAVs onto the committed history
-        run: python fetch_amfi_sif.py --latest --out nav_data.json
+        # One AMFI request, plus a history pull ONLY for schemes whose new NAV would follow a
+        # missing day (so no "1D" spans two days) — usually none. Pulling all ~150 histories
+        # here tripped AMFI's 429 rate limit, ran past the timeout and got the job cancelled
+        # before the new NAVs were committed (4-7 Dec 2026).
+        run: python fetch_amfi_sif.py --latest --fill-gaps --out nav_data.json
 
       - name: Did any NAV change?
         id: diff
@@ -57,17 +62,6 @@ jobs:
           with open(os.environ["GITHUB_OUTPUT"], "a") as f:
               f.write(f"changed={'true' if changed else 'false'}\n")
           PY
-
-      - name: Fill the history behind the new NAVs
-        # The latest-only snapshot can leave a hole: a fund whose committed series stopped at
-        # Thu would jump straight to Mon, and its "1D" return would really be two days. Only
-        # when something changed (a few times a day) do the full per-scheme pull, which merges
-        # onto the file above and fills those days in.
-        if: steps.diff.outputs.changed == 'true'
-        run: |
-          python fetch_amfi_sif.py --from 2025-10-01 --to "$(date -u +%F)" \
-            --out nav_data.json --rate 0.35 \
-          || echo "::warning::history pull failed — committing latest-only snapshot"
 
       - name: Refresh benchmarks + attribution for the new NAVs
         if: steps.diff.outputs.changed == 'true'

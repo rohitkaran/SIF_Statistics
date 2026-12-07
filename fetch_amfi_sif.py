@@ -25,6 +25,7 @@ Examples:
 """
 
 import argparse
+import bisect
 import concurrent.futures as cf
 import datetime as dt
 import gzip
@@ -294,8 +295,30 @@ def _build_row(s, frm, to, url_tmpl, chunk_days, prev):
     return _row(s, [[d, n] for d, n in series]), incomplete
 
 
+def gapped_codes(rows):
+    """Schemes whose 1-day return would span more than one trading day.
+
+    For each scheme with latest date L, the previous trading day P is the newest date
+    before L that ANY scheme has a NAV for. If this scheme's point before L is older
+    than P, it skipped a day (e.g. a latest-only pin on top of a series that missed a
+    refresh) and its "1D" would really be a multi-day move. Brand-new schemes with a
+    single NAV are not gaps.
+    """
+    all_dates = sorted({d for r in rows for d, _ in r["series"]})
+    out = set()
+    for r in rows:
+        ser = r["series"]
+        if len(ser) < 2:
+            continue
+        last, before = ser[-1][0], ser[-2][0]
+        i = bisect.bisect_left(all_dates, last)
+        if i > 0 and before < all_dates[i - 1]:
+            out.add(r["code"])
+    return out
+
+
 def build_dataset(frm, to, filt, url_tmpl, chunk_days, latest_only, workers,
-                  prev=None, progress=True):
+                  prev=None, progress=True, fill_gaps=False):
     prev = prev or {}
     schemes = enumerate_schemes()
     rx = re.compile(filt, re.I) if filt else None
@@ -306,13 +329,24 @@ def build_dataset(frm, to, filt, url_tmpl, chunk_days, latest_only, workers,
         sys.stderr.write(f"[enumerate] {len(schemes)} schemes match filter\n")
 
     if latest_only:
-        result = []
+        rows = {}
         for s in schemes:
             merged = dict(prev.get(s["code"], {}))
             if s["latest_date"] and s["latest_nav"] is not None:
                 merged[s["latest_date"]] = float(s["latest_nav"])
-            result.append(_row(s, [[d, n] for d, n in sorted(merged.items())]))
-        return _package(sorted(result, key=lambda r: (r["cat"], r["name"])))
+            rows[s["code"]] = _row(s, [[d, n] for d, n in sorted(merged.items())])
+        if fill_gaps:
+            gapped = gapped_codes(rows.values())
+            if progress:
+                sys.stderr.write(f"[gaps] {len(gapped)} scheme(s) missing the day before their "
+                                 f"latest NAV{': ' + ', '.join(sorted(gapped)) if gapped else ''}\n")
+            for s in schemes:
+                if s["code"] in gapped:
+                    row, inc = _build_row(s, frm, to, url_tmpl, chunk_days, prev)
+                    rows[s["code"]] = row
+                    if inc:
+                        sys.stderr.write(f"::warning::{s['code']} history still incomplete\n")
+        return _package(sorted(rows.values(), key=lambda r: (r["cat"], r["name"])))
 
     rows_by_code = {}
 
@@ -489,6 +523,10 @@ def main(argv=None):
                    help="rebuild from scratch, ignoring any existing --out file")
     p.add_argument("--latest", action="store_true",
                    help="today's snapshot only (uses api/sif-latest-nav)")
+    p.add_argument("--fill-gaps", action="store_true",
+                   help="with --latest: also pull full history, but ONLY for schemes whose "
+                        "latest NAV would otherwise follow a missing day (usually none) — "
+                        "a full 149-scheme pull trips AMFI's 429 rate limit")
     p.add_argument("--serve", action="store_true",
                    help="serve this folder on 127.0.0.1:8765 with CORS + /refresh")
     p.add_argument("--host", default="127.0.0.1")
@@ -508,7 +546,7 @@ def main(argv=None):
 
     prev = load_prev(args.out) if args.merge else {}
     data = build_dataset(frm, to, args.filter, args.url, args.chunk_days,
-                         args.latest, args.workers, prev=prev)
+                         args.latest, args.workers, prev=prev, fill_gaps=args.fill_gaps)
 
     with open(args.out, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False)
