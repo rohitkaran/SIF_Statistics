@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T15:29:54Z",
+ "generated": "2026-12-10T05:22:05Z",
  "source": "AMFI SIF Monthly Report — https://www.amfiindia.com/sif/sif-monthly",
  "basis": "Official AMFI industry figures. Every month is a whole-industry snapshot at the same month-end, so month-on-month comparisons are valid.",
  "units": "INR crore",
@@ -16,98 +16,98 @@
   "2026-07",
   "2026-08",
   "2026-09",
-  "2026-10"
+  "2026-10",
+  "2026-11"
  ],
  "months_missing": [
-  "2026-11",
   "2026-12"
  ],
- "latest": "2026-10",
+ "latest": "2026-11",
  "latest_total": {
-  "period": "2026-10",
-  "schemes": 37.0,
-  "folios": 176542.0,
-  "inflow_cr": 5696.58,
-  "redemption_cr": 546.17,
-  "net_flow_cr": 5150.41,
-  "aum_cr": 42669.52,
-  "avg_aum_cr": 40758.32
+  "period": "2026-11",
+  "schemes": 39.0,
+  "folios": 193301.0,
+  "inflow_cr": 5041.67,
+  "redemption_cr": 846.92,
+  "net_flow_cr": 4194.75,
+  "aum_cr": 48653.98,
+  "avg_aum_cr": 46265.6
  },
  "latest_categories": [
   {
    "category": "Hybrid Long-Short Fund",
    "group": "Hybrid",
-   "schemes": 11.0,
-   "folios": 64559.0,
-   "inflow_cr": 3271.59,
-   "redemption_cr": 361.5,
-   "net_flow_cr": 2910.09,
-   "aum_cr": 26678.9,
-   "avg_aum_cr": 25509.56,
-   "period": "2026-10",
-   "aum_change_cr": 2722.0,
-   "aum_change_pct": 11.36,
-   "share_pct": 62.52
+   "schemes": 12.0,
+   "folios": 69861.0,
+   "inflow_cr": 3006.81,
+   "redemption_cr": 592.38,
+   "net_flow_cr": 2414.43,
+   "aum_cr": 29841.93,
+   "avg_aum_cr": 28483.57,
+   "period": "2026-11",
+   "aum_change_cr": 3163.03,
+   "aum_change_pct": 11.86,
+   "share_pct": 61.34
   },
   {
    "category": "Equity Ex-Top 100 Long-Short Fund",
    "group": "Equity Oriented",
-   "schemes": 7.0,
-   "folios": 59199.0,
-   "inflow_cr": 779.63,
-   "redemption_cr": 67.05,
-   "net_flow_cr": 712.59,
-   "aum_cr": 7911.4,
-   "avg_aum_cr": 7869.24,
-   "period": "2026-10",
-   "aum_change_cr": 316.05,
-   "aum_change_pct": 4.16,
-   "share_pct": 18.54
+   "schemes": 8.0,
+   "folios": 64543.0,
+   "inflow_cr": 776.33,
+   "redemption_cr": 114.83,
+   "net_flow_cr": 661.5,
+   "aum_cr": 9175.91,
+   "avg_aum_cr": 8766.9,
+   "period": "2026-11",
+   "aum_change_cr": 1264.51,
+   "aum_change_pct": 15.98,
+   "share_pct": 18.86
   },
   {
    "category": "Equity Long-Short Fund",
    "group": "Equity Oriented",
    "schemes": 13.0,
-   "folios": 34408.0,
-   "inflow_cr": 668.86,
-   "redemption_cr": 65.86,
-   "net_flow_cr": 603.0,
-   "aum_cr": 4755.82,
-   "avg_aum_cr": 4446.26,
-   "period": "2026-10",
-   "aum_change_cr": 539.76,
-   "aum_change_pct": 12.8,
-   "share_pct": 11.15
+   "folios": 38000.0,
+   "inflow_cr": 573.07,
+   "redemption_cr": 84.5,
+   "net_flow_cr": 488.58,
+   "aum_cr": 5636.35,
+   "avg_aum_cr": 5259.25,
+   "period": "2026-11",
+   "aum_change_cr": 880.53,
+   "aum_change_pct": 18.51,
+   "share_pct": 11.58
   },
   {
    "category": "Active Asset Allocator Long-Short Fund",
    "group": "Hybrid",
    "schemes": 5.0,
-   "folios": 17172.0,
-   "inflow_cr": 966.13,
-   "redemption_cr": 50.77,
-   "net_flow_cr": 915.36,
-   "aum_cr": 3251.05,
-   "avg_aum_cr": 2866.0,
-   "period": "2026-10",
-   "aum_change_cr": 794.82,
-   "aum_change_pct": 32.36,
-   "share_pct": 7.62
+   "folios": 19471.0,
+   "inflow_cr": 632.4,
+   "redemption_cr": 53.0,
+   "net_flow_cr": 579.4,
+   "aum_cr": 3873.94,
+   "avg_aum_cr": 3640.82,
+   "period": "2026-11",
+   "aum_change_cr": 622.89,
+   "aum_change_pct": 19.16,
+   "share_pct": 7.96
   },
   {
    "category": "Sector Rotation Long-Short Fund",
    "group": "Equity Oriented",
    "schemes": 1.0,
-   "folios": 1204.0,
-   "inflow_cr": 10.36,
-   "redemption_cr": 0.99,
-   "net_flow_cr": 9.37,
-   "aum_cr": 72.35,
-   "avg_aum_cr": 67.26,
-   "period": "2026-10",
-   "aum_change_cr": 9.95,
-   "aum_change_pct": 15.95,
-   "share_pct": 0.17
+   "folios": 1426.0,
+   "inflow_cr": 53.07,
+   "redemption_cr": 2.22,
+   "net_flow_cr": 50.85,
+   "aum_cr": 125.85,
+   "avg_aum_cr": 115.06,
+   "period": "2026-11",
+   "aum_change_cr": 53.5,
+   "aum_change_pct": 73.95,
+   "share_pct": 0.26
   }
  ],
  "totals": [
@@ -240,6 +240,16 @@
    "net_flow_cr": 5150.41,
    "aum_cr": 42669.52,
    "avg_aum_cr": 40758.32
+  },
+  {
+   "period": "2026-11",
+   "schemes": 39.0,
+   "folios": 193301.0,
+   "inflow_cr": 5041.67,
+   "redemption_cr": 846.92,
+   "net_flow_cr": 4194.75,
+   "aum_cr": 48653.98,
+   "avg_aum_cr": 46265.6
   }
  ],
  "categories": [
@@ -1417,8 +1427,7 @@
    "avg_aum_cr": 4446.26,
    "period": "2026-10",
    "aum_change_cr": 539.76,
-   "aum_change_pct": 12.8,
-   "share_pct": 11.15
+   "aum_change_pct": 12.8
   },
   {
    "category": "Equity Ex-Top 100 Long-Short Fund",
@@ -1432,8 +1441,7 @@
    "avg_aum_cr": 7869.24,
    "period": "2026-10",
    "aum_change_cr": 316.05,
-   "aum_change_pct": 4.16,
-   "share_pct": 18.54
+   "aum_change_pct": 4.16
   },
   {
    "category": "Sector Rotation Long-Short Fund",
@@ -1447,8 +1455,7 @@
    "avg_aum_cr": 67.26,
    "period": "2026-10",
    "aum_change_cr": 9.95,
-   "aum_change_pct": 15.95,
-   "share_pct": 0.17
+   "aum_change_pct": 15.95
   },
   {
    "category": "Debt Long-Short Fund",
@@ -1490,8 +1497,7 @@
    "avg_aum_cr": 2866.0,
    "period": "2026-10",
    "aum_change_cr": 794.82,
-   "aum_change_pct": 32.36,
-   "share_pct": 7.62
+   "aum_change_pct": 32.36
   },
   {
    "category": "Hybrid Long-Short Fund",
@@ -1505,8 +1511,110 @@
    "avg_aum_cr": 25509.56,
    "period": "2026-10",
    "aum_change_cr": 2722.0,
-   "aum_change_pct": 11.36,
-   "share_pct": 62.52
+   "aum_change_pct": 11.36
+  },
+  {
+   "category": "Equity Long-Short Fund",
+   "group": "Equity Oriented",
+   "schemes": 13.0,
+   "folios": 38000.0,
+   "inflow_cr": 573.07,
+   "redemption_cr": 84.5,
+   "net_flow_cr": 488.58,
+   "aum_cr": 5636.35,
+   "avg_aum_cr": 5259.25,
+   "period": "2026-11",
+   "aum_change_cr": 880.53,
+   "aum_change_pct": 18.51,
+   "share_pct": 11.58
+  },
+  {
+   "category": "Equity Ex-Top 100 Long-Short Fund",
+   "group": "Equity Oriented",
+   "schemes": 8.0,
+   "folios": 64543.0,
+   "inflow_cr": 776.33,
+   "redemption_cr": 114.83,
+   "net_flow_cr": 661.5,
+   "aum_cr": 9175.91,
+   "avg_aum_cr": 8766.9,
+   "period": "2026-11",
+   "aum_change_cr": 1264.51,
+   "aum_change_pct": 15.98,
+   "share_pct": 18.86
+  },
+  {
+   "category": "Sector Rotation Long-Short Fund",
+   "group": "Equity Oriented",
+   "schemes": 1.0,
+   "folios": 1426.0,
+   "inflow_cr": 53.07,
+   "redemption_cr": 2.22,
+   "net_flow_cr": 50.85,
+   "aum_cr": 125.85,
+   "avg_aum_cr": 115.06,
+   "period": "2026-11",
+   "aum_change_cr": 53.5,
+   "aum_change_pct": 73.95,
+   "share_pct": 0.26
+  },
+  {
+   "category": "Debt Long-Short Fund",
+   "group": "Debt Oriented",
+   "schemes": 0.0,
+   "folios": 0.0,
+   "inflow_cr": 0.0,
+   "redemption_cr": 0.0,
+   "net_flow_cr": 0.0,
+   "aum_cr": 0.0,
+   "avg_aum_cr": 0.0,
+   "period": "2026-11",
+   "aum_change_cr": 0.0,
+   "aum_change_pct": null
+  },
+  {
+   "category": "Sectoral Debt Long-Short Fund",
+   "group": "Debt Oriented",
+   "schemes": 0.0,
+   "folios": 0.0,
+   "inflow_cr": 0.0,
+   "redemption_cr": 0.0,
+   "net_flow_cr": 0.0,
+   "aum_cr": 0.0,
+   "avg_aum_cr": 0.0,
+   "period": "2026-11",
+   "aum_change_cr": 0.0,
+   "aum_change_pct": null
+  },
+  {
+   "category": "Active Asset Allocator Long-Short Fund",
+   "group": "Hybrid",
+   "schemes": 5.0,
+   "folios": 19471.0,
+   "inflow_cr": 632.4,
+   "redemption_cr": 53.0,
+   "net_flow_cr": 579.4,
+   "aum_cr": 3873.94,
+   "avg_aum_cr": 3640.82,
+   "period": "2026-11",
+   "aum_change_cr": 622.89,
+   "aum_change_pct": 19.16,
+   "share_pct": 7.96
+  },
+  {
+   "category": "Hybrid Long-Short Fund",
+   "group": "Hybrid",
+   "schemes": 12.0,
+   "folios": 69861.0,
+   "inflow_cr": 3006.81,
+   "redemption_cr": 592.38,
+   "net_flow_cr": 2414.43,
+   "aum_cr": 29841.93,
+   "avg_aum_cr": 28483.57,
+   "period": "2026-11",
+   "aum_change_cr": 3163.03,
+   "aum_change_pct": 11.86,
+   "share_pct": 61.34
   }
  ],
  "new_schemes": [
@@ -1815,6 +1923,24 @@
    "schemes_in_row": 2.0,
    "funds_mobilized_cr": 517.86,
    "amount_is_row_total": true
+  },
+  {
+   "period": "2026-11",
+   "group": null,
+   "category": "Equity Ex-Top 100 Long-Short Fund",
+   "scheme": "Select Equity Ex-Top 100 Long-Short Fund",
+   "schemes_in_row": 1.0,
+   "funds_mobilized_cr": 234.0,
+   "amount_is_row_total": false
+  },
+  {
+   "period": "2026-11",
+   "group": null,
+   "category": "Hybrid Long-Short Fund",
+   "scheme": "Eminence Hybrid Long Short Fund",
+   "schemes_in_row": 1.0,
+   "funds_mobilized_cr": 38.93,
+   "amount_is_row_total": false
   }
  ]
 }
