@@ -1,30 +1,30 @@
 {
- "generated": "2026-12-10T17:21:11+00:00",
+ "generated": "2026-12-11T07:27:03+00:00",
  "latest_nav": "2026-12-10",
  "schemes": {
   "SIF-120": {
    "name": "Altiva Equity Ex- Top 100 Long - Short Fund - Direct Plan - Growth",
    "sif": "Altiva SIF",
    "first": "2026-06-10",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-121": {
    "name": "Altiva Equity Ex- Top 100 Long - Short Fund - Direct Plan - IDCW",
    "sif": "Altiva SIF",
    "first": "2026-06-10",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-122": {
    "name": "Altiva Equity Ex- Top 100 Long - Short Fund - Regular Plan - Growth",
    "sif": "Altiva SIF",
    "first": "2026-06-10",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-123": {
    "name": "Altiva Equity Ex- Top 100 Long - Short Fund - Regular Plan - IDCW",
    "sif": "Altiva SIF",
    "first": "2026-06-10",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-155": {
    "name": "Apex Equity Ex-Top 100 Long-short Fund-Direct Growth",
@@ -66,25 +66,25 @@
    "name": "Magnum Equity Ex-Top 100 Long Short Fund - Direct Plan - Growth",
    "sif": "Magnum SIF",
    "first": "2026-09-02",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-160": {
    "name": "Magnum Equity Ex-Top 100 Long Short Fund - Direct Plan - IDCW",
    "sif": "Magnum SIF",
    "first": "2026-09-02",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-157": {
    "name": "Magnum Equity Ex-Top 100 Long Short Fund - Regular Plan - Growth",
    "sif": "Magnum SIF",
    "first": "2026-09-02",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-158": {
    "name": "Magnum Equity Ex-Top 100 Long Short Fund - Regular Plan - IDCW",
    "sif": "Magnum SIF",
    "first": "2026-09-02",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-186": {
    "name": "SELECT EQUITY EX-TOP 100 LONG-SHORT FUND-DIRECT-GROWTH",
@@ -174,25 +174,25 @@
    "name": "Altiva Equity Long-Short Fund-Direct Growth",
    "sif": "Altiva SIF",
    "first": "2026-10-05",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-162": {
    "name": "Altiva Equity Long-Short Fund-Direct-IDCW",
    "sif": "Altiva SIF",
    "first": "2026-10-05",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-161": {
    "name": "Altiva Equity Long-Short Fund-Regular Growth",
    "sif": "Altiva SIF",
    "first": "2026-10-05",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-164": {
    "name": "Altiva Equity Long-Short Fund-Regular IDCW",
    "sif": "Altiva SIF",
    "first": "2026-10-05",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-153": {
    "name": "Apex Equity Long-short Fund-Direct Growth",
@@ -302,6 +302,30 @@
    "first": "2026-05-27",
    "last": "2026-12-10"
   },
+  "SIF-196": {
+   "name": "Infinity Equity Long-Short Fund - Direct Plan - Growth",
+   "sif": "Infinity SIF",
+   "first": "2026-12-10",
+   "last": "2026-12-10"
+  },
+  "SIF-198": {
+   "name": "Infinity Equity Long-Short Fund - Direct Plan - IDCW Option",
+   "sif": "Infinity SIF",
+   "first": "2026-12-10",
+   "last": "2026-12-10"
+  },
+  "SIF-197": {
+   "name": "Infinity Equity Long-Short Fund - Regular Plan - Growth",
+   "sif": "Infinity SIF",
+   "first": "2026-12-10",
+   "last": "2026-12-10"
+  },
+  "SIF-199": {
+   "name": "Infinity Equity Long-Short Fund - Regular Plan - IDCW Option",
+   "sif": "Infinity SIF",
+   "first": "2026-12-10",
+   "last": "2026-12-10"
+  },
   "SIF-174": {
    "name": "MSIF EQUITY LONG-SHORT FUND - REGULAR GROWTH",
    "sif": "MSIF",
@@ -372,37 +396,37 @@
    "name": "Titanium Equity Long-Short Fund Direct Growth",
    "sif": "Titanium SIF",
    "first": "2026-05-20",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-100": {
    "name": "Titanium Equity Long-Short Fund Direct IDCW Payout",
    "sif": "Titanium SIF",
    "first": "2026-05-26",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-103": {
    "name": "Titanium Equity Long-Short Fund Direct IDCW Reinvestment",
    "sif": "Titanium SIF",
    "first": "2026-05-26",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-102": {
    "name": "Titanium Equity Long-Short Fund Regular Growth",
    "sif": "Titanium SIF",
    "first": "2026-05-20",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-98": {
    "name": "Titanium Equity Long-Short Fund Regular IDCW Payout",
    "sif": "Titanium SIF",
    "first": "2026-05-20",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-101": {
    "name": "Titanium Equity Long-Short Fund Regular IDCW Reinvestment",
    "sif": "Titanium SIF",
    "first": "2026-05-20",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-108": {
    "name": "WSIF Equity Long-Short Fund - Direct Growth",
@@ -486,145 +510,145 @@
    "name": "DynaSIF Active Asset Allocator Long- Short Fund - Direct Plan - Growth Option",
    "sif": "DynaSIF SIF",
    "first": "2026-03-30",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-86": {
    "name": "DynaSIF Active Asset Allocator Long-Short Fund - Direct Plan - IDCW Option",
    "sif": "DynaSIF SIF",
    "first": "2026-03-30",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-87": {
    "name": "DynaSIF Active Asset Allocator Long-Short Fund - Regular Plan - Growth Option",
    "sif": "DynaSIF SIF",
    "first": "2026-03-30",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-89": {
    "name": "DynaSIF Active Asset Allocator Long-Short Fund - Regular Plan - IDCW Option",
    "sif": "DynaSIF SIF",
    "first": "2026-03-30",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-175": {
    "name": "Summit Active Asset Allocator Long-Short Fund - Direct Plan - Growth",
    "sif": "SUMMIT SIF",
    "first": "2026-11-04",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-176": {
    "name": "Summit Active Asset Allocator Long-Short Fund - Direct Plan - IDCW",
    "sif": "SUMMIT SIF",
    "first": "2026-11-04",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-177": {
    "name": "Summit Active Asset Allocator Long-Short Fund - Regular Plan - Growth",
    "sif": "SUMMIT SIF",
    "first": "2026-11-04",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-178": {
    "name": "Summit Active Asset Allocator Long-Short Fund - Regular Plan - IDCW",
    "sif": "SUMMIT SIF",
    "first": "2026-11-04",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-167": {
    "name": "Titanium Active Asset Allocator Long-Short Fund Direct Growth",
    "sif": "Titanium SIF",
    "first": "2026-10-16",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-170": {
    "name": "Titanium Active Asset Allocator Long-Short Fund Direct IDCW Payout",
    "sif": "Titanium SIF",
    "first": "2026-10-16",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-166": {
    "name": "Titanium Active Asset Allocator Long-Short Fund Direct IDCW Reinvestment",
    "sif": "Titanium SIF",
    "first": "2026-10-16",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-169": {
    "name": "Titanium Active Asset Allocator Long-Short Fund Regular Growth",
    "sif": "Titanium SIF",
    "first": "2026-10-16",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-165": {
    "name": "Titanium Active Asset Allocator Long-Short Fund Regular IDCW Payout",
    "sif": "Titanium SIF",
    "first": "2026-10-16",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-168": {
    "name": "Titanium Active Asset Allocator Long-Short Fund Regular IDCW Reinvestment",
    "sif": "Titanium SIF",
    "first": "2026-10-16",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-125": {
    "name": "iSIF Active Asset Allocator Long-Short Fund - Direct Plan - Growth",
    "sif": "iSIF SIF",
    "first": "2026-06-08",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-124": {
    "name": "iSIF Active Asset Allocator Long-Short Fund - Growth",
    "sif": "iSIF SIF",
    "first": "2026-06-08",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-92": {
    "name": "qsif Actice Asset Allocator Long-Short Fund - IDCW Option - Direct Plan",
    "sif": "qsif SIF",
    "first": "2026-04-24",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-91": {
    "name": "qsif Actice Asset Allocator Long-Short Fund - IDCW Option - Regular Plan",
    "sif": "qsif SIF",
    "first": "2026-04-24",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-90": {
    "name": "qsif Active Asset Allocator Long-Short Fund - Growth Option - Direct Plan",
    "sif": "qsif SIF",
    "first": "2026-04-24",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-93": {
    "name": "qsif Active Asset Allocator Long-Short Fund - Growth Option - Regular Plan",
    "sif": "qsif SIF",
    "first": "2026-04-24",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-9": {
    "name": "Altiva Hybrid Long-Short Fund - Direct Plan - Growth",
    "sif": "Altiva SIF",
    "first": "2025-10-24",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-10": {
    "name": "Altiva Hybrid Long-Short Fund - Direct Plan - IDCW",
    "sif": "Altiva SIF",
    "first": "2025-10-24",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-11": {
    "name": "Altiva Hybrid Long-Short Fund - Regular Plan - Growth",
    "sif": "Altiva SIF",
    "first": "2025-10-24",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-12": {
    "name": "Altiva Hybrid Long-Short Fund - Regular Plan - IDCW",
    "sif": "Altiva SIF",
    "first": "2025-10-24",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-83": {
    "name": "Apex Hybrid Long-Short Fund - Direct - Payout of IDCW",
@@ -702,49 +726,49 @@
    "name": "H-SIF Hybrid Long-Short Fund-Direct Plan-Growth Option",
    "sif": "H-SIF",
    "first": "2026-12-01",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-193": {
    "name": "H-SIF Hybrid Long-Short Fund-Direct Plan-IDCW Option",
    "sif": "H-SIF",
    "first": "2026-12-01",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-192": {
    "name": "H-SIF Hybrid Long-Short Fund-Growth Option",
    "sif": "H-SIF",
    "first": "2026-12-01",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-191": {
    "name": "H-SIF Hybrid Long-Short Fund-IDCW Option",
    "sif": "H-SIF",
    "first": "2026-12-01",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-145": {
    "name": "INFINITY HYBRID LONG-SHORT FUND-DIRECT - GROWTH",
    "sif": "Infinity SIF",
    "first": "2026-07-09",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-148": {
    "name": "INFINITY HYBRID LONG-SHORT FUND-DIRECT - IDCW",
    "sif": "Infinity SIF",
    "first": "2026-07-09",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-146": {
    "name": "INFINITY HYBRID LONG-SHORT FUND-REGULAR - GROWTH",
    "sif": "Infinity SIF",
    "first": "2026-07-09",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-147": {
    "name": "INFINITY HYBRID LONG-SHORT FUND-REGULAR - IDCW",
    "sif": "Infinity SIF",
    "first": "2026-07-09",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-14": {
    "name": "Magnum Hybrid Long Short Fund - Direct  Plan - Growth",
@@ -756,19 +780,19 @@
    "name": "Magnum Hybrid Long Short Fund - Direct Plan - Income Distribution Cum Capital Withdrawal",
    "sif": "Magnum SIF",
    "first": "2025-10-29",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-13": {
    "name": "Magnum Hybrid Long Short Fund - Regular Plan - Growth",
    "sif": "Magnum SIF",
    "first": "2025-10-29",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-16": {
    "name": "Magnum Hybrid Long Short Fund - Regular Plan - Income Distribution Cum Capital Withdrawal",
    "sif": "Magnum SIF",
    "first": "2025-10-29",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-134": {
    "name": "Platinum Hybrid Long-Short Fund - Direct Plan - Growth",
@@ -828,37 +852,37 @@
    "name": "Titanium Hybrid Long-Short Fund Direct Plan Growth",
    "sif": "Titanium SIF",
    "first": "2025-12-17",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-31": {
    "name": "Titanium Hybrid Long-Short Fund Direct Plan IDCW Payout",
    "sif": "Titanium SIF",
    "first": "2025-12-17",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-28": {
    "name": "Titanium Hybrid Long-Short Fund Direct Plan IDCW Reinvestment",
    "sif": "Titanium SIF",
    "first": "2025-12-17",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-29": {
    "name": "Titanium Hybrid Long-Short Fund Regular Plan Growth",
    "sif": "Titanium SIF",
    "first": "2025-12-17",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-30": {
    "name": "Titanium Hybrid Long-Short Fund Regular Plan IDCW Payout",
    "sif": "Titanium SIF",
    "first": "2025-12-17",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-27": {
    "name": "Titanium Hybrid Long-Short Fund Regular Plan IDCW Reinvestment",
    "sif": "Titanium SIF",
    "first": "2025-12-17",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "SIF-36": {
    "name": "iSIF Hybrid Long-Short Fund - Direct Plan - Growth",

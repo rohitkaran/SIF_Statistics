@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T17:20:21Z",
+ "generated": "2026-12-11T07:26:18Z",
  "source": "https://www.amfiindia.com/api/sif-nfo",
  "note": "AMFI publishes the open-NFO list without dates. first_seen/last_seen are the dates SIFintel observed each offer on that list; launched_on is the scheme's first published NAV.",
  "open_count": 5,
@@ -12,7 +12,7 @@
    "scheme_id": "S-44",
    "sif_id": "69",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": "open",
    "launched_on": null
   },
@@ -23,7 +23,7 @@
    "scheme_id": "S-42",
    "sif_id": "47",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": "open",
    "launched_on": null
   },
@@ -34,7 +34,7 @@
    "scheme_id": "S-47",
    "sif_id": "9",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": "open",
    "launched_on": null
   },
@@ -45,7 +45,7 @@
    "scheme_id": "S-46",
    "sif_id": "90",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": "open",
    "launched_on": null
   },
@@ -56,7 +56,7 @@
    "scheme_id": "S-45",
    "sif_id": "20",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": "open",
    "launched_on": null
   },
@@ -178,8 +178,8 @@
    "sif_id": "17",
    "first_seen": "2026-11-16",
    "last_seen": "2026-12-01",
-   "status": "closed",
-   "launched_on": null
+   "status": "launched",
+   "launched_on": "2026-12-10"
   },
   {
    "key": "nuvama-mutual-fund__numa-sif-equity-long-short-fund",
