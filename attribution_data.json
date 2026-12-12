@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T09:08:01Z",
+ "generated": "2026-12-12T11:02:50Z",
  "benchmark": "NIFTY 50",
  "method": "Daily fund returns regressed on daily NIFTY 50 returns. Market contribution = beta x cumulative benchmark return; manager contribution is the residual, i.e. everything not explained by market exposure — selection, the short book, timing, cash and fees together.",
  "not_brinson": "This is returns-based, not a Brinson allocation/selection attribution. Brinson requires benchmark sector weights at each date, which are not published for this category.",
@@ -8245,7 +8245,7 @@
    "category": "Hybrid Investment Strategies - Active Asset Allocator Long-Short Fund",
    "fund_house": "SUMMIT SIF",
    "isin": "INF205K30105",
-   "observations": 25
+   "observations": 26
   },
   {
    "code": "SIF-176",
@@ -8253,7 +8253,7 @@
    "category": "Hybrid Investment Strategies - Active Asset Allocator Long-Short Fund",
    "fund_house": "SUMMIT SIF",
    "isin": "INF205K30113",
-   "observations": 25
+   "observations": 26
   },
   {
    "code": "SIF-177",
@@ -8261,7 +8261,7 @@
    "category": "Hybrid Investment Strategies - Active Asset Allocator Long-Short Fund",
    "fund_house": "SUMMIT SIF",
    "isin": "INF205K30071",
-   "observations": 25
+   "observations": 26
   },
   {
    "code": "SIF-178",
@@ -8269,7 +8269,7 @@
    "category": "Hybrid Investment Strategies - Active Asset Allocator Long-Short Fund",
    "fund_house": "SUMMIT SIF",
    "isin": "INF205K30089",
-   "observations": 25
+   "observations": 26
   },
   {
    "code": "SIF-181",
@@ -8559,8 +8559,8 @@
    "allocation_shift": {
     "equity": 15.07,
     "money_market": -2.67,
-    "debt": -4.15,
-    "cash_other": -8.25
+    "cash_other": -8.25,
+    "debt": -4.15
    },
    "sector_shifts": [
     {
@@ -8681,9 +8681,9 @@
      "change_pct": -1.24
     },
     {
-     "sector": "Petroleum Products",
-     "from_pct": 0.74,
-     "to_pct": 1.76,
+     "sector": "Personal Products",
+     "from_pct": 2.36,
+     "to_pct": 3.38,
      "change_pct": 1.02
     }
    ]
@@ -8706,8 +8706,8 @@
     "cash_other": 13.31
    },
    "allocation_shift": {
-    "cash_other": -9.43,
-    "equity": 9.43
+    "equity": 9.43,
+    "cash_other": -9.43
    },
    "sector_shifts": [
     {
@@ -8784,8 +8784,8 @@
    "allocation_shift": {
     "equity": -0.72,
     "money_market": -0.68,
-    "debt": 0.34,
-    "cash_other": 1.06
+    "cash_other": 1.06,
+    "debt": 0.34
    },
    "sector_shifts": [
     {
@@ -8937,8 +8937,8 @@
    "allocation_shift": {
     "equity": -81.0,
     "money_market": 129.0,
-    "debt": -164.0,
-    "cash_other": 0
+    "cash_other": 0,
+    "debt": -164.0
    },
    "sector_shifts": [
     {
