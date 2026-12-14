@@ -460,8 +460,8 @@
       </div>
     </div>
     <button id="filtToggle" class="mobtoggle" aria-expanded="false">☰ Filters</button>
-    <div class="fld"><label>From</label><input type="date" id="from"></div>
-    <div class="fld"><label>To</label><input type="date" id="to"></div>
+    <div class="fld"><label>From</label><input type="date" id="from" autocomplete="off"></div>
+    <div class="fld"><label>To</label><input type="date" id="to" autocomplete="off"></div>
     <div class="fld"><label>Risk-free %</label><input class="small num" id="rf" value="6.5"></div>
     <div class="fld"><label>Trading days</label><input class="small num" id="days" value="252"></div>
     <div class="fld"><label>Min obs</label><input class="small num" id="minobs" value="10"></div>
@@ -845,6 +845,7 @@ const SIFMetrics = (function(){
   const $ = s=>document.querySelector(s);
   let DATA=null;              // {generated, schemes:[{code,name,cat,sif,isin,series}]}
   let ROWS=[];               // computed rows
+  let FIRST_INGEST=true;     // first data load of this page view (see ingest)
   let LATEST_ASOF=null;      // newest NAV date any scheme has at the window end; rows older than
                              // this are a publication behind (e.g. allocators publish T+1) and
                              // their trailing returns end on an earlier day — flagged, not hidden
@@ -1497,9 +1498,12 @@ const SIFMetrics = (function(){
   function ingest(data, note){
     scanQC(data);
     DATA=data;
-    // default window = full data extent (clamped)
-    if(!$('#from').value){ $('#from').value=data.dataFrom; }
-    if(!$('#to').value){ $('#to').value=data.dataTo; }
+    // default window = full data extent. On the FIRST load always take it: browsers (Firefox
+    // especially) refill date inputs from the previous visit on reload, and a restored To of an
+    // older day silently anchored every return to that day — the site "stayed on 11 Dec".
+    if(FIRST_INGEST || !$('#from').value){ $('#from').value=data.dataFrom; }
+    if(FIRST_INGEST || !$('#to').value){ $('#to').value=data.dataTo; }
+    FIRST_INGEST=false;
     $('#fnote').textContent=note||('source: '+(data.source||'nav_data.json'));
     const nt=$('#navtill');
     if(nt) nt.innerHTML='NAVs updated till <b>'+(data.dataTo? niceDate(data.dataTo):'—')+'</b>';
