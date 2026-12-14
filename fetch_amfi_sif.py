@@ -295,14 +295,31 @@ def _build_row(s, frm, to, url_tmpl, chunk_days, prev):
     return _row(s, [[d, n] for d, n in series]), incomplete
 
 
+def _weekday_between(a, b):
+    d, end = parse_ymd(a) + dt.timedelta(days=1), parse_ymd(b)
+    while d < end:
+        if d.weekday() < 5:
+            return True
+        d += dt.timedelta(days=1)
+    return False
+
+
+# More gapped schemes than this and the per-scheme history pull would trip AMFI's 429 limit
+# (that is what got the hourly job cancelled). Hold those NAVs back instead; the main
+# workflow's full pull fills the gap and adds them properly.
+MAX_GAP_FILL = 20
+
+
 def gapped_codes(rows):
     """Schemes whose 1-day return would span more than one trading day.
 
     For each scheme with latest date L, the previous trading day P is the newest date
     before L that ANY scheme has a NAV for. If this scheme's point before L is older
     than P, it skipped a day (e.g. a latest-only pin on top of a series that missed a
-    refresh) and its "1D" would really be a multi-day move. Brand-new schemes with a
-    single NAV are not gaps.
+    refresh) and its "1D" would really be a multi-day move. A weekday strictly between
+    the two points also counts — when EVERY scheme missed a day (no run all Monday),
+    the union of dates can't show it. Holidays get flagged too; that only costs a
+    history pull. Brand-new schemes with a single NAV are not gaps.
     """
     all_dates = sorted({d for r in rows for d, _ in r["series"]})
     out = set()
@@ -312,7 +329,7 @@ def gapped_codes(rows):
             continue
         last, before = ser[-1][0], ser[-2][0]
         i = bisect.bisect_left(all_dates, last)
-        if i > 0 and before < all_dates[i - 1]:
+        if (i > 0 and before < all_dates[i - 1]) or _weekday_between(before, last):
             out.add(r["code"])
     return out
 
@@ -339,13 +356,21 @@ def build_dataset(frm, to, filt, url_tmpl, chunk_days, latest_only, workers,
             gapped = gapped_codes(rows.values())
             if progress:
                 sys.stderr.write(f"[gaps] {len(gapped)} scheme(s) missing the day before their "
-                                 f"latest NAV{': ' + ', '.join(sorted(gapped)) if gapped else ''}\n")
-            for s in schemes:
-                if s["code"] in gapped:
-                    row, inc = _build_row(s, frm, to, url_tmpl, chunk_days, prev)
-                    rows[s["code"]] = row
-                    if inc:
-                        sys.stderr.write(f"::warning::{s['code']} history still incomplete\n")
+                                 f"latest NAV{': ' + ', '.join(sorted(gapped)[:15]) + (' …' if len(gapped) > 15 else '') if gapped else ''}\n")
+            if len(gapped) > MAX_GAP_FILL:
+                sys.stderr.write(f"::warning::{len(gapped)} schemes have a missing day — too many "
+                                 f"to back-fill here; keeping their committed series\n")
+                for s in schemes:
+                    if s["code"] in gapped:
+                        rows[s["code"]] = _row(s, [[d, n] for d, n in
+                                                   sorted(prev.get(s["code"], {}).items())])
+            else:
+                for s in schemes:
+                    if s["code"] in gapped:
+                        row, inc = _build_row(s, frm, to, url_tmpl, chunk_days, prev)
+                        rows[s["code"]] = row
+                        if inc:
+                            sys.stderr.write(f"::warning::{s['code']} history still incomplete\n")
         return _package(sorted(rows.values(), key=lambda r: (r["cat"], r["name"])))
 
     rows_by_code = {}
