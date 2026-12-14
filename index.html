@@ -1518,13 +1518,44 @@ const SIFMetrics = (function(){
   function loadJSON(tries){
     tries = tries||0;
     fetch('nav_data.json',{cache:'no-store'}).then(r=>{ if(!r.ok)throw new Error(r.status); return r.json(); })
-      .then(d=>ingest(d))
+      .then(d=>{ ingest(d); pinLatest(d); })
       .catch(e=>{
         if(tries<3){ setTimeout(()=>loadJSON(tries+1), 350); return; }  // self-heal transient reset
         $('#dot').className='dot err';
         $('#stat').innerHTML='could not load nav_data.json ('+e.message+
           ') — run <code>python fetch_amfi_sif.py --serve</code> then open via http://127.0.0.1:8765/sif_dashboard.html, or drag a raw AMFI file here.';
       });
+  }
+  // Pin AMFI's latest NAVs (served by the /api/nav-latest edge function, cached 15 min) onto the
+  // committed history, so a newly published NAV shows up without waiting for a GitHub Actions
+  // commit — GitHub's scheduler has gone 15+ hours without a run. A point is added ONLY when no
+  // weekday is missing between the committed last NAV and the new one: AMFI's feed has no previous
+  // NAV, so a gap would turn "1D" into a multi-day move. Those funds keep their committed date
+  // (and the ◷ marker) until the next full refresh fills the gap in.
+  function weekdayBetween(a,b){
+    for(let d=addDayISO(a,1); d<b; d=addDayISO(d,1)){ const w=new Date(d+'T00:00:00Z').getUTCDay(); if(w>0&&w<6) return true; }
+    return false;
+  }
+  function addDayISO(iso,n){ return new Date(Date.parse(iso+'T00:00:00Z')+n*86400000).toISOString().slice(0,10); }
+  function pinLatest(data){
+    if(location.protocol==='file:') return;
+    fetch('/api/nav-latest').then(r=>r.ok?r.json():null).then(j=>{
+      if(!j||!j.ok||!j.latest||DATA!==data) return;
+      let added=0, held=0;
+      data.schemes.forEach(s=>{
+        const p=j.latest[s.code]; if(!p||!s.series.length) return;
+        const last=s.series[s.series.length-1][0];
+        if(p[0]<=last) return;                                   // nothing newer
+        if(weekdayBetween(last,p[0])){ held++; return; }        // would hide a missing day
+        s.series.push([p[0],+p[1]]); added++;
+      });
+      if(!added) return;
+      data.source=(data.source||'nav_data.json')+' + live AMFI latest NAV';
+      const keepTo=$('#to').value, oldTo=data.dataTo;
+      scanQC(data);
+      if(keepTo===oldTo) $('#to').value=data.dataTo;           // window was "up to latest": follow it
+      ingest(data, 'source: '+data.source+' ('+added+' scheme(s) updated live'+(held?', '+held+' held back for a missing day':'')+')');
+    }).catch(()=>{});
   }
   function loadBenchmark(){
     fetch('benchmark_data.json',{cache:'no-store'}).then(r=>{ if(!r.ok)throw new Error(r.status); return r.json(); })
