@@ -1,0 +1,1186 @@
+{
+ "amc": "diviniti",
+ "fund_code": "DIVLSF",
+ "fund_name": "Diviniti Equity Long Short Fund",
+ "period": "2026-11",
+ "as_of": "2026-11-30",
+ "source_url": "https://sif.itiamc.com/Files/PortfolioDisclosureFiles/DIVINITI%20SIF_Monthly%20Portfolio_November%202026.xlsx",
+ "raw": "portfolios/raw/diviniti/2026-11/DIVINITI%20SIF_Monthly%20Portfolio_November%202026.xlsx",
+ "fetched": "2026-12-15T12:04:55+00:00",
+ "net_assets_cr": 238.81,
+ "n_holdings": 90,
+ "allocation": {
+  "equity": 91.16,
+  "money_market": 4.17,
+  "cash_other": 4.67
+ },
+ "sectors": [
+  {
+   "sector": "Banks",
+   "weight": 23.21
+  },
+  {
+   "sector": "IT - Software",
+   "weight": 10.03
+  },
+  {
+   "sector": "Petroleum Products",
+   "weight": 7.83
+  },
+  {
+   "sector": "Pharmaceuticals & Biotechnology",
+   "weight": 6.9
+  },
+  {
+   "sector": "Telecom - Services",
+   "weight": 5.62
+  },
+  {
+   "sector": "Capital Markets",
+   "weight": 5.04
+  },
+  {
+   "sector": "Healthcare Services",
+   "weight": 2.8
+  },
+  {
+   "sector": "Auto Components",
+   "weight": 2.63
+  },
+  {
+   "sector": "Electrical Equipment",
+   "weight": 2.62
+  },
+  {
+   "sector": "Automobiles",
+   "weight": 2.33
+  },
+  {
+   "sector": "Retailing",
+   "weight": 2.13
+  },
+  {
+   "sector": "Consumer Durables",
+   "weight": 2.08
+  },
+  {
+   "sector": "Agricultural Food & other Products",
+   "weight": 1.99
+  },
+  {
+   "sector": "Power",
+   "weight": 1.87
+  },
+  {
+   "sector": "Diversified FMCG",
+   "weight": 1.61
+  },
+  {
+   "sector": "Gas",
+   "weight": 1.42
+  },
+  {
+   "sector": "Aerospace & Defense",
+   "weight": 1.39
+  },
+  {
+   "sector": "Financial Technology (Fintech)",
+   "weight": 1.1
+  },
+  {
+   "sector": "Food Products",
+   "weight": 0.95
+  },
+  {
+   "sector": "Cement & Cement Products",
+   "weight": 0.9
+  },
+  {
+   "sector": "Industrial Products",
+   "weight": 0.88
+  },
+  {
+   "sector": "Finance",
+   "weight": 0.86
+  },
+  {
+   "sector": "Industrial Manufacturing",
+   "weight": 0.75
+  },
+  {
+   "sector": "Beverages",
+   "weight": 0.72
+  },
+  {
+   "sector": "Leisure Services",
+   "weight": 0.71
+  },
+  {
+   "sector": "Chemicals & Petrochemicals",
+   "weight": 0.5
+  },
+  {
+   "sector": "IT - Services",
+   "weight": 0.5
+  },
+  {
+   "sector": "Consumable Fuels",
+   "weight": 0.41
+  },
+  {
+   "sector": "Ferrous Metals",
+   "weight": 0.4
+  },
+  {
+   "sector": "Realty",
+   "weight": 0.32
+  },
+  {
+   "sector": "Construction",
+   "weight": 0.23
+  },
+  {
+   "sector": "Textiles & Apparels",
+   "weight": 0.22
+  },
+  {
+   "sector": "Telecom - Equipment & Accessories",
+   "weight": 0.21
+  }
+ ],
+ "derivatives": [
+  {
+   "underlying": "ICICI Bank Limited",
+   "position": "Long",
+   "weight": 3.4
+  },
+  {
+   "underlying": "ITC Limited",
+   "position": "Long",
+   "weight": 2.81
+  },
+  {
+   "underlying": "Larsen & Toubro Limited",
+   "position": "Long",
+   "weight": 1.42
+  },
+  {
+   "underlying": "Mahindra & Mahindra Limited",
+   "position": "Long",
+   "weight": 0.53
+  }
+ ],
+ "top": [
+  {
+   "name": "HDFC Bank Limited",
+   "isin": "INE040A01034",
+   "sector": "Banks",
+   "qty": 236556.0,
+   "mv_cr": 20.6821,
+   "weight": 8.65,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Reliance Industries Limited",
+   "isin": "INE002A01018",
+   "sector": "Petroleum Products",
+   "qty": 135371.0,
+   "mv_cr": 18.7272,
+   "weight": 7.83,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Bharti Airtel Limited",
+   "isin": "INE397D01024",
+   "sector": "Telecom - Services",
+   "qty": 62583.0,
+   "mv_cr": 13.4322,
+   "weight": 5.62,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "91 Days Tbill (MD 24/12/2026)",
+   "isin": "IN002026X255",
+   "sector": "Sovereign",
+   "qty": 1000000.0,
+   "mv_cr": 9.965,
+   "weight": 4.17,
+   "category": "money_market",
+   "position": "Long"
+  },
+  {
+   "name": "State Bank of India",
+   "isin": "INE062A01020",
+   "sector": "Banks",
+   "qty": 83532.0,
+   "mv_cr": 9.7273,
+   "weight": 4.07,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Axis Bank Limited",
+   "isin": "INE238A01034",
+   "sector": "Banks",
+   "qty": 58881.0,
+   "mv_cr": 8.1903,
+   "weight": 3.43,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Infosys Limited",
+   "isin": "INE009A01021",
+   "sector": "IT - Software",
+   "qty": 55927.0,
+   "mv_cr": 6.624,
+   "weight": 2.77,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "ICICI Bank Limited",
+   "isin": "INE090A01021",
+   "sector": "Banks",
+   "qty": 36931.0,
+   "mv_cr": 6.2232,
+   "weight": 2.6,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "National Stock Exchange Of India Ltd",
+   "isin": "INE721I01024",
+   "sector": "Capital Markets",
+   "qty": 25504.0,
+   "mv_cr": 5.8907,
+   "weight": 2.46,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Tata Consultancy Services Limited",
+   "isin": "INE467B01029",
+   "sector": "IT - Software",
+   "qty": 20485.0,
+   "mv_cr": 5.3265,
+   "weight": 2.23,
+   "category": "equity",
+   "position": "Long"
+  }
+ ],
+ "holdings": [
+  {
+   "name": "HDFC Bank Limited",
+   "isin": "INE040A01034",
+   "sector": "Banks",
+   "qty": 236556.0,
+   "mv_cr": 20.6821,
+   "weight": 8.65,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Reliance Industries Limited",
+   "isin": "INE002A01018",
+   "sector": "Petroleum Products",
+   "qty": 135371.0,
+   "mv_cr": 18.7272,
+   "weight": 7.83,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Bharti Airtel Limited",
+   "isin": "INE397D01024",
+   "sector": "Telecom - Services",
+   "qty": 62583.0,
+   "mv_cr": 13.4322,
+   "weight": 5.62,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "91 Days Tbill (MD 24/12/2026)",
+   "isin": "IN002026X255",
+   "sector": "Sovereign",
+   "qty": 1000000.0,
+   "mv_cr": 9.965,
+   "weight": 4.17,
+   "category": "money_market",
+   "position": "Long"
+  },
+  {
+   "name": "State Bank of India",
+   "isin": "INE062A01020",
+   "sector": "Banks",
+   "qty": 83532.0,
+   "mv_cr": 9.7273,
+   "weight": 4.07,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Axis Bank Limited",
+   "isin": "INE238A01034",
+   "sector": "Banks",
+   "qty": 58881.0,
+   "mv_cr": 8.1903,
+   "weight": 3.43,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Infosys Limited",
+   "isin": "INE009A01021",
+   "sector": "IT - Software",
+   "qty": 55927.0,
+   "mv_cr": 6.624,
+   "weight": 2.77,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "ICICI Bank Limited",
+   "isin": "INE090A01021",
+   "sector": "Banks",
+   "qty": 36931.0,
+   "mv_cr": 6.2232,
+   "weight": 2.6,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "National Stock Exchange Of India Ltd",
+   "isin": "INE721I01024",
+   "sector": "Capital Markets",
+   "qty": 25504.0,
+   "mv_cr": 5.8907,
+   "weight": 2.46,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Tata Consultancy Services Limited",
+   "isin": "INE467B01029",
+   "sector": "IT - Software",
+   "qty": 20485.0,
+   "mv_cr": 5.3265,
+   "weight": 2.23,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Tech Mahindra Limited",
+   "isin": "INE669C01036",
+   "sector": "IT - Software",
+   "qty": 51364.0,
+   "mv_cr": 4.8821,
+   "weight": 2.04,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Divi's Laboratories Limited",
+   "isin": "INE361B01024",
+   "sector": "Pharmaceuticals & Biotechnology",
+   "qty": 3411.0,
+   "mv_cr": 4.1473,
+   "weight": 1.73,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Kotak Mahindra Bank Limited",
+   "isin": "INE237A01036",
+   "sector": "Banks",
+   "qty": 75319.0,
+   "mv_cr": 3.8529,
+   "weight": 1.61,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Laurus Labs Limited",
+   "isin": "INE947Q01028",
+   "sector": "Pharmaceuticals & Biotechnology",
+   "qty": 14968.0,
+   "mv_cr": 3.8523,
+   "weight": 1.61,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Hindustan Unilever Limited",
+   "isin": "INE030A01027",
+   "sector": "Diversified FMCG",
+   "qty": 17881.0,
+   "mv_cr": 3.8385,
+   "weight": 1.61,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Apollo Hospitals Enterprise Limited",
+   "isin": "INE437A01024",
+   "sector": "Healthcare Services",
+   "qty": 3224.0,
+   "mv_cr": 2.9319,
+   "weight": 1.23,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Titan Company Limited",
+   "isin": "INE280A01028",
+   "sector": "Consumer Durables",
+   "qty": 5969.0,
+   "mv_cr": 2.8144,
+   "weight": 1.18,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "HCL Technologies Limited",
+   "isin": "INE860A01027",
+   "sector": "IT - Software",
+   "qty": 19118.0,
+   "mv_cr": 2.7431,
+   "weight": 1.15,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Indian Bank",
+   "isin": "INE562A01011",
+   "sector": "Banks",
+   "qty": 27283.0,
+   "mv_cr": 2.6223,
+   "weight": 1.1,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Anand Rathi Wealth Limited",
+   "isin": "INE463V01026",
+   "sector": "Capital Markets",
+   "qty": 10559.0,
+   "mv_cr": 2.5764,
+   "weight": 1.08,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Aegis Logistics Limited",
+   "isin": "INE208C01025",
+   "sector": "Gas",
+   "qty": 19596.0,
+   "mv_cr": 2.521,
+   "weight": 1.05,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "BSE Limited",
+   "isin": "INE118H01025",
+   "sector": "Capital Markets",
+   "qty": 5962.0,
+   "mv_cr": 2.4162,
+   "weight": 1.01,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Marico Limited",
+   "isin": "INE196A01026",
+   "sector": "Agricultural Food & other Products",
+   "qty": 26067.0,
+   "mv_cr": 2.387,
+   "weight": 1.0,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Tata Consumer Products Limited",
+   "isin": "INE192A01025",
+   "sector": "Agricultural Food & other Products",
+   "qty": 21358.0,
+   "mv_cr": 2.3754,
+   "weight": 0.99,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Samvardhana Motherson International Limited",
+   "isin": "INE775A01035",
+   "sector": "Auto Components",
+   "qty": 133816.0,
+   "mv_cr": 2.3141,
+   "weight": 0.97,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Nestle India Limited",
+   "isin": "INE239A01024",
+   "sector": "Food Products",
+   "qty": 17111.0,
+   "mv_cr": 2.2652,
+   "weight": 0.95,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Data Patterns (India) Limited",
+   "isin": "INE0IX101010",
+   "sector": "Aerospace & Defense",
+   "qty": 5193.0,
+   "mv_cr": 2.2305,
+   "weight": 0.93,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Adani Power Limited",
+   "isin": "INE814H01029",
+   "sector": "Power",
+   "qty": 107312.0,
+   "mv_cr": 2.1591,
+   "weight": 0.9,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Grasim Industries Limited",
+   "isin": "INE047A01021",
+   "sector": "Cement & Cement Products",
+   "qty": 6654.0,
+   "mv_cr": 2.1552,
+   "weight": 0.9,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Bank of Maharashtra",
+   "isin": "INE457A01014",
+   "sector": "Banks",
+   "qty": 216607.0,
+   "mv_cr": 2.1422,
+   "weight": 0.9,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Moneyview Limited",
+   "isin": "INE0PTN01011",
+   "sector": "Financial Technology (Fintech)",
+   "qty": 373650.0,
+   "mv_cr": 2.0962,
+   "weight": 0.88,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Bajaj Auto Limited",
+   "isin": "INE917I01010",
+   "sector": "Automobiles",
+   "qty": 1984.0,
+   "mv_cr": 2.0931,
+   "weight": 0.88,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Zydus Lifesciences Limited",
+   "isin": "INE010B01027",
+   "sector": "Pharmaceuticals & Biotechnology",
+   "qty": 16469.0,
+   "mv_cr": 1.9391,
+   "weight": 0.81,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Hitachi Energy India Limited",
+   "isin": "INE07Y701011",
+   "sector": "Electrical Equipment",
+   "qty": 581.0,
+   "mv_cr": 1.8612,
+   "weight": 0.78,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Zetwerk Manufacturing Businesses Limited",
+   "isin": "INE09PO01019",
+   "sector": "Industrial Manufacturing",
+   "qty": 92000.0,
+   "mv_cr": 1.7873,
+   "weight": 0.75,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Sai Life Sciences Limited",
+   "isin": "INE570L01029",
+   "sector": "Pharmaceuticals & Biotechnology",
+   "qty": 9750.0,
+   "mv_cr": 1.7819,
+   "weight": 0.75,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "ABB India Limited",
+   "isin": "INE117A01022",
+   "sector": "Electrical Equipment",
+   "qty": 2397.0,
+   "mv_cr": 1.7529,
+   "weight": 0.73,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Bosch Limited",
+   "isin": "INE323A01026",
+   "sector": "Auto Components",
+   "qty": 329.0,
+   "mv_cr": 1.747,
+   "weight": 0.73,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "TVS Motor Company Limited",
+   "isin": "INE494B01023",
+   "sector": "Automobiles",
+   "qty": 3745.0,
+   "mv_cr": 1.7279,
+   "weight": 0.72,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Radico Khaitan Limited",
+   "isin": "INE944F01028",
+   "sector": "Beverages",
+   "qty": 3593.0,
+   "mv_cr": 1.7277,
+   "weight": 0.72,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Dr. Lal Path Labs Limited",
+   "isin": "INE600L01024",
+   "sector": "Healthcare Services",
+   "qty": 8549.0,
+   "mv_cr": 1.7151,
+   "weight": 0.72,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Cartrade Tech Limited",
+   "isin": "INE290S01011",
+   "sector": "Retailing",
+   "qty": 6751.0,
+   "mv_cr": 1.7122,
+   "weight": 0.72,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "The Indian Hotels Company Limited",
+   "isin": "INE053A01029",
+   "sector": "Leisure Services",
+   "qty": 18926.0,
+   "mv_cr": 1.6926,
+   "weight": 0.71,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Eternal Limited",
+   "isin": "INE758T01015",
+   "sector": "Retailing",
+   "qty": 43650.0,
+   "mv_cr": 1.6666,
+   "weight": 0.7,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "LG Electronics India Ltd",
+   "isin": "INE324D01010",
+   "sector": "Consumer Durables",
+   "qty": 9361.0,
+   "mv_cr": 1.648,
+   "weight": 0.69,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Craftsman Automation Limited",
+   "isin": "INE00LO01017",
+   "sector": "Auto Components",
+   "qty": 1325.0,
+   "mv_cr": 1.6099,
+   "weight": 0.67,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "CG Power and Industrial Solutions Limited",
+   "isin": "INE067A01029",
+   "sector": "Electrical Equipment",
+   "qty": 19290.0,
+   "mv_cr": 1.5721,
+   "weight": 0.66,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "LTM Limited",
+   "isin": "INE214T01019",
+   "sector": "IT - Software",
+   "qty": 3370.0,
+   "mv_cr": 1.4757,
+   "weight": 0.62,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "IPCA Laboratories Limited",
+   "isin": "INE571A01038",
+   "sector": "Pharmaceuticals & Biotechnology",
+   "qty": 7999.0,
+   "mv_cr": 1.4051,
+   "weight": 0.59,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Bajaj Holdings & Investment Limited",
+   "isin": "INE118A01012",
+   "sector": "Finance",
+   "qty": 1072.0,
+   "mv_cr": 1.3462,
+   "weight": 0.56,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Paras Healthcare Limited",
+   "isin": "INE661T01029",
+   "sector": "Healthcare Services",
+   "qty": 15157.0,
+   "mv_cr": 1.3239,
+   "weight": 0.55,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Mahindra & Mahindra Limited",
+   "isin": "INE101A01026",
+   "sector": "Automobiles",
+   "qty": 3455.0,
+   "mv_cr": 1.2093,
+   "weight": 0.51,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Navin Fluorine International Limited",
+   "isin": "INE048G01026",
+   "sector": "Chemicals & Petrochemicals",
+   "qty": 1156.0,
+   "mv_cr": 1.2011,
+   "weight": 0.5,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "L&T Technology Services Limited",
+   "isin": "INE010V01017",
+   "sector": "IT - Services",
+   "qty": 2709.0,
+   "mv_cr": 1.1971,
+   "weight": 0.5,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Torrent Pharmaceuticals Limited",
+   "isin": "INE685A01028",
+   "sector": "Pharmaceuticals & Biotechnology",
+   "qty": 2197.0,
+   "mv_cr": 1.1373,
+   "weight": 0.48,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Lenskart Solutions Limited",
+   "isin": "INE956O01016",
+   "sector": "Retailing",
+   "qty": 15222.0,
+   "mv_cr": 1.1175,
+   "weight": 0.47,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Ajanta Pharma Limited",
+   "isin": "INE031B01049",
+   "sector": "Pharmaceuticals & Biotechnology",
+   "qty": 3280.0,
+   "mv_cr": 1.1101,
+   "weight": 0.46,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Bharat Electronics Limited",
+   "isin": "INE263A01024",
+   "sector": "Aerospace & Defense",
+   "qty": 26764.0,
+   "mv_cr": 1.0991,
+   "weight": 0.46,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "TD Power Systems Limited",
+   "isin": "INE419M01035",
+   "sector": "Electrical Equipment",
+   "qty": 16446.0,
+   "mv_cr": 1.0719,
+   "weight": 0.45,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "NTPC Limited",
+   "isin": "INE733E01010",
+   "sector": "Power",
+   "qty": 31952.0,
+   "mv_cr": 1.0715,
+   "weight": 0.45,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Mahanadi Coalfields Limited",
+   "isin": "INE03K401026",
+   "sector": "Consumable Fuels",
+   "qty": 73301.0,
+   "mv_cr": 0.9719,
+   "weight": 0.41,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Tata Steel Limited",
+   "isin": "INE081A01020",
+   "sector": "Ferrous Metals",
+   "qty": 57343.0,
+   "mv_cr": 0.9505,
+   "weight": 0.4,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Gujarat Energy Ltd",
+   "isin": "INE844O01030",
+   "sector": "Gas",
+   "qty": 36036.0,
+   "mv_cr": 0.8864,
+   "weight": 0.37,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Oracle Financial Services Software Limited",
+   "isin": "INE881D01027",
+   "sector": "IT - Software",
+   "qty": 894.0,
+   "mv_cr": 0.8612,
+   "weight": 0.36,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Persistent Systems Limited",
+   "isin": "INE262H01021",
+   "sector": "IT - Software",
+   "qty": 1326.0,
+   "mv_cr": 0.8541,
+   "weight": 0.36,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "PTC Industries Limited",
+   "isin": "INE596F01018",
+   "sector": "Industrial Products",
+   "qty": 304.0,
+   "mv_cr": 0.7725,
+   "weight": 0.32,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Acme Solar Holdings Ltd",
+   "isin": "INE622W01025",
+   "sector": "Power",
+   "qty": 17613.0,
+   "mv_cr": 0.7641,
+   "weight": 0.32,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "The Phoenix Mills Limited",
+   "isin": "INE211B01039",
+   "sector": "Realty",
+   "qty": 3267.0,
+   "mv_cr": 0.7617,
+   "weight": 0.32,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Karur Vysya Bank Limited",
+   "isin": "INE036D01028",
+   "sector": "Banks",
+   "qty": 21616.0,
+   "mv_cr": 0.7598,
+   "weight": 0.32,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Sun Pharmaceutical Industries Limited",
+   "isin": "INE044A01036",
+   "sector": "Pharmaceuticals & Biotechnology",
+   "qty": 3701.0,
+   "mv_cr": 0.7291,
+   "weight": 0.3,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Aster DM Quality Care Limited",
+   "isin": "INE914M01019",
+   "sector": "Healthcare Services",
+   "qty": 9343.0,
+   "mv_cr": 0.7144,
+   "weight": 0.3,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "CRISIL Limited",
+   "isin": "INE007A01025",
+   "sector": "Finance",
+   "qty": 1798.0,
+   "mv_cr": 0.7058,
+   "weight": 0.3,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "R R Kabel Limited",
+   "isin": "INE777K01022",
+   "sector": "Industrial Products",
+   "qty": 3846.0,
+   "mv_cr": 0.6904,
+   "weight": 0.29,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Bank of India",
+   "isin": "INE084A01016",
+   "sector": "Banks",
+   "qty": 39163.0,
+   "mv_cr": 0.6414,
+   "weight": 0.27,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "KEI Industries Limited",
+   "isin": "INE878B01027",
+   "sector": "Industrial Products",
+   "qty": 1685.0,
+   "mv_cr": 0.6352,
+   "weight": 0.27,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Mphasis Limited",
+   "isin": "INE356A01018",
+   "sector": "IT - Software",
+   "qty": 2583.0,
+   "mv_cr": 0.6313,
+   "weight": 0.26,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "The Federal Bank Limited",
+   "isin": "INE171A01029",
+   "sector": "Banks",
+   "qty": 16655.0,
+   "mv_cr": 0.6289,
+   "weight": 0.26,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Schaeffler India Limited",
+   "isin": "INE513A01022",
+   "sector": "Auto Components",
+   "qty": 1716.0,
+   "mv_cr": 0.6279,
+   "weight": 0.26,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Multi Commodity Exchange of India Limited",
+   "isin": "INE745G01043",
+   "sector": "Capital Markets",
+   "qty": 1494.0,
+   "mv_cr": 0.6126,
+   "weight": 0.26,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Coforge Limited",
+   "isin": "INE591G01025",
+   "sector": "IT - Software",
+   "qty": 2778.0,
+   "mv_cr": 0.5834,
+   "weight": 0.24,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "FSN E-Commerce Ventures Limited",
+   "isin": "INE388Y01029",
+   "sector": "Retailing",
+   "qty": 15693.0,
+   "mv_cr": 0.568,
+   "weight": 0.24,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Larsen & Toubro Limited",
+   "isin": "INE018A01030",
+   "sector": "Construction",
+   "qty": 1332.0,
+   "mv_cr": 0.5594,
+   "weight": 0.23,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Billionbrains Garage Ventures Ltd",
+   "isin": "INE0HOQ01053",
+   "sector": "Capital Markets",
+   "qty": 24125.0,
+   "mv_cr": 0.5415,
+   "weight": 0.23,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Hero MotoCorp Limited",
+   "isin": "INE158A01026",
+   "sector": "Automobiles",
+   "qty": 938.0,
+   "mv_cr": 0.5377,
+   "weight": 0.22,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "K.P.R. Mill Limited",
+   "isin": "INE930H01031",
+   "sector": "Textiles & Apparels",
+   "qty": 4383.0,
+   "mv_cr": 0.5322,
+   "weight": 0.22,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "One 97 Communications Limited",
+   "isin": "INE982J01020",
+   "sector": "Financial Technology (Fintech)",
+   "qty": 2889.0,
+   "mv_cr": 0.5312,
+   "weight": 0.22,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Sterlite Technologies Limited",
+   "isin": "INE089C01029",
+   "sector": "Telecom - Equipment & Accessories",
+   "qty": 7925.0,
+   "mv_cr": 0.5096,
+   "weight": 0.21,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Berger Paints (I) Limited",
+   "isin": "INE463A01038",
+   "sector": "Consumer Durables",
+   "qty": 10429.0,
+   "mv_cr": 0.4904,
+   "weight": 0.21,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "JSW Energy Limited",
+   "isin": "INE121E01018",
+   "sector": "Power",
+   "qty": 9887.0,
+   "mv_cr": 0.4728,
+   "weight": 0.2,
+   "category": "equity",
+   "position": "Long"
+  },
+  {
+   "name": "Aurobindo Pharma Limited",
+   "isin": "INE406A01037",
+   "sector": "Pharmaceuticals & Biotechnology",
+   "qty": 2172.0,
+   "mv_cr": 0.4036,
+   "weight": 0.17,
+   "category": "equity",
+   "position": "Long"
+  }
+ ],
+ "_codes": [
+  "SIF-19",
+  "SIF-20",
+  "SIF-21",
+  "SIF-22"
+ ],
+ "managers": "Vasav Sahgal",
+ "strategy": "Mainly buys shares it expects to rise and takes limited short bets (via derivatives) on shares it expects to fall, to cushion losses when markets drop. Returns come from stock selection on both the long and short sides.",
+ "presentation": "https://sif.itiamc.com/Home/DownloaddFile/10"
+}
