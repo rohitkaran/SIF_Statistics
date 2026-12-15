@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T04:33:03+00:00",
+ "generated": "2026-12-15T12:25:49+00:00",
  "note": "SIFs disclose portfolios bi-monthly. Source: each AMC's own website (registry.json).",
  "periods": [
   "2025-10",
@@ -9,6 +9,7 @@
   "2026-08",
   "2026-09",
   "2026-10",
+  "2026-11",
   "unknown"
  ],
  "amcs": {
@@ -677,7 +678,8 @@
     "2026-07": "portfolios/data/2026-07/diviniti__DIVLSF.json",
     "2026-08": "portfolios/data/2026-08/diviniti__DIVLSF.json",
     "2026-09": "portfolios/data/2026-09/diviniti__DIVLSF.json",
-    "2026-10": "portfolios/data/2026-10/diviniti__DIVLSF.json"
+    "2026-10": "portfolios/data/2026-10/diviniti__DIVLSF.json",
+    "2026-11": "portfolios/data/2026-11/diviniti__DIVLSF.json"
    }
   },
   "SIF-20": {
@@ -689,7 +691,8 @@
     "2026-07": "portfolios/data/2026-07/diviniti__DIVLSF.json",
     "2026-08": "portfolios/data/2026-08/diviniti__DIVLSF.json",
     "2026-09": "portfolios/data/2026-09/diviniti__DIVLSF.json",
-    "2026-10": "portfolios/data/2026-10/diviniti__DIVLSF.json"
+    "2026-10": "portfolios/data/2026-10/diviniti__DIVLSF.json",
+    "2026-11": "portfolios/data/2026-11/diviniti__DIVLSF.json"
    }
   },
   "SIF-21": {
@@ -701,7 +704,8 @@
     "2026-07": "portfolios/data/2026-07/diviniti__DIVLSF.json",
     "2026-08": "portfolios/data/2026-08/diviniti__DIVLSF.json",
     "2026-09": "portfolios/data/2026-09/diviniti__DIVLSF.json",
-    "2026-10": "portfolios/data/2026-10/diviniti__DIVLSF.json"
+    "2026-10": "portfolios/data/2026-10/diviniti__DIVLSF.json",
+    "2026-11": "portfolios/data/2026-11/diviniti__DIVLSF.json"
    }
   },
   "SIF-22": {
@@ -713,7 +717,8 @@
     "2026-07": "portfolios/data/2026-07/diviniti__DIVLSF.json",
     "2026-08": "portfolios/data/2026-08/diviniti__DIVLSF.json",
     "2026-09": "portfolios/data/2026-09/diviniti__DIVLSF.json",
-    "2026-10": "portfolios/data/2026-10/diviniti__DIVLSF.json"
+    "2026-10": "portfolios/data/2026-10/diviniti__DIVLSF.json",
+    "2026-11": "portfolios/data/2026-11/diviniti__DIVLSF.json"
    }
   },
   "SIF-125": {
