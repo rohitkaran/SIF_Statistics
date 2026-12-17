@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T23:42:58Z",
+ "generated": "2026-12-17T08:57:11Z",
  "source": "https://www.amfiindia.com/api/sif-nfo",
  "note": "AMFI publishes the open-NFO list without dates. first_seen/last_seen are the dates SIFintel observed each offer on that list; launched_on is the scheme's first published NAV.",
  "open_count": 5,
@@ -12,7 +12,7 @@
    "scheme_id": "S-42",
    "sif_id": "47",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "status": "open",
    "launched_on": null
   },
@@ -23,7 +23,7 @@
    "scheme_id": "S-47",
    "sif_id": "9",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "status": "open",
    "launched_on": null
   },
@@ -34,7 +34,7 @@
    "scheme_id": "S-46",
    "sif_id": "90",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "status": "open",
    "launched_on": null
   },
@@ -45,7 +45,7 @@
    "scheme_id": "S-45",
    "sif_id": "20",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "status": "open",
    "launched_on": null
   },
@@ -56,7 +56,7 @@
    "scheme_id": "S-48",
    "sif_id": "17",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "status": "open",
    "launched_on": null
   },
