@@ -10,7 +10,7 @@ live roughly a minute after you publish it.
 ## The two commands
 
 ```bash
-cd C:\Users\rohit\ClaudeCodeTradingView\sif-dashboard
+cd <path-to>/sif-dashboard
 
 # 1. write your note to  content/commentary/<YYYY-MM-DD>-<short-slug>.md   (format below)
 

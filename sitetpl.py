@@ -89,6 +89,7 @@ FOOTER = f'''<footer class="site">
       <h4>For business</h4>
       <a href="/data">SIF data &amp; API</a>
       <a href="/services">Build with us</a>
+      <a href="/strategy-attribution">Strategy attribution</a>
       <a href="/api/v1/meta">API reference</a>
     </div>
     <div class="footcol">
