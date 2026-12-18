@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T19:25:25+00:00",
+ "generated": "2026-12-18T21:29:55+00:00",
  "latest_nav": "2026-12-18",
  "schemes": {
   "SIF-120": {
@@ -732,25 +732,25 @@
    "name": "H-SIF Hybrid Long-Short Fund-Direct Plan-Growth Option",
    "sif": "H-SIF",
    "first": "2026-12-01",
-   "last": "2026-12-17"
+   "last": "2026-12-18"
   },
   "SIF-193": {
    "name": "H-SIF Hybrid Long-Short Fund-Direct Plan-IDCW Option",
    "sif": "H-SIF",
    "first": "2026-12-01",
-   "last": "2026-12-17"
+   "last": "2026-12-18"
   },
   "SIF-192": {
    "name": "H-SIF Hybrid Long-Short Fund-Growth Option",
    "sif": "H-SIF",
    "first": "2026-12-01",
-   "last": "2026-12-17"
+   "last": "2026-12-18"
   },
   "SIF-191": {
    "name": "H-SIF Hybrid Long-Short Fund-IDCW Option",
    "sif": "H-SIF",
    "first": "2026-12-01",
-   "last": "2026-12-17"
+   "last": "2026-12-18"
   },
   "SIF-145": {
    "name": "INFINITY HYBRID LONG-SHORT FUND-DIRECT - GROWTH",
@@ -1275,7 +1275,7 @@
   "SIF-128": "Shriram Ramanathan, Venugopal Manghat, Praveen Ayathan, Mayank Chaturvedi"
  },
  "link_health": {
-  "https://nsearchives.nseindia.com/trading_security/mf/pdf/Aditya_25032026155946_InvestmentStrategySummaryDocumentApexHybridLongShortFund.pdf": false,
+  "https://nsearchives.nseindia.com/trading_security/mf/pdf/Aditya_25032026155946_InvestmentStrategySummaryDocumentApexHybridLongShortFund.pdf": true,
   "https://apexsif.adityabirlacapital.com/": true,
   "https://www.tatamutualfund.com/system/files/2025-11/Titanium%20Hybrid%20Long%20Short%20Fund%20-%20SIF.pdf": true,
   "https://www.tatamutualfund.com/titanium-sif/schemes-related": true,
@@ -1287,20 +1287,20 @@
   "https://www.isif.icicipruamc.com/media-center/downloads": false,
   "https://www.edelweissmf.com/altivaSIF/docs/Altiva-Hybrid-Long-Short-Fund-presentation.pdf": false,
   "https://www.edelweissmf.com/altivasif/statutory/disclosures": false,
-  "https://sif.itiamc.com/Home/DownloaddFile/10": false,
-  "https://sif.itiamc.com/Disclosure?category=PORTFOLIO%20DISCLOSURES": false,
+  "https://sif.itiamc.com/Home/DownloaddFile/10": true,
+  "https://sif.itiamc.com/Disclosure?category=PORTFOLIO%20DISCLOSURES": true,
   "https://www.sbimf.com/docs/default-source/sif-documents/sid---magnum-hybrid-long-short-fund.pdf?sfvrsn=c6e09ae7_2": true,
   "https://www.sbimf.com/magnumsif-portfolios": true,
   "https://www.unionmf.com/docs/arthayasiflibraries/funddetail-downloads/isid/arthaya-equity-long-short-fund.pdf": false,
   "https://www.unionmf.com/arthayasif/about-us/downloads#factsheets": false,
   "https://www.franklintempletonindia.com/download/en-in/sif-open-end-dvsfd-equity-schemes/3ccdfa21-b19b-4a1c-9f19-eb2989a4ca17/Sapphire%20Equity%20Long-Short%20SIF%20_KIM.pdf": true,
   "https://www.franklintempletonindia.com/sapphiresif": true,
-  "https://miraeassetetf.co.in/wp-content/uploads/2026/05/Platinum-Hybrid-Long-Short-Fund-Four-Pager-1.pdf": false,
-  "https://platinumsif.miraeassetmf.co.in/forms-downloads/regulatory/portfolio": false,
+  "https://miraeassetetf.co.in/wp-content/uploads/2026/05/Platinum-Hybrid-Long-Short-Fund-Four-Pager-1.pdf": true,
+  "https://platinumsif.miraeassetmf.co.in/forms-downloads/regulatory/portfolio": true,
   "https://www.assetmanagement.hsbc.co.in/en/redhex-sif/-/media/Files/attachments/india/redhex-sif/nfo-deck-redhex-hybrid-long-short-fund": true,
   "https://www.assetmanagement.hsbc.co.in/en/redhex-sif/investor-resources/information-library": true,
-  "https://www.wealthcompanyamc.in/uploads/ISID_wsif_Equity_Long_Short_Fund_20d41ea013.pdf": false,
-  "https://www.wealthcompanyamc.in/wsif/downloads/portfolio-holdings/monthly/": false,
+  "https://www.wealthcompanyamc.in/uploads/ISID_wsif_Equity_Long_Short_Fund_20d41ea013.pdf": true,
+  "https://www.wealthcompanyamc.in/wsif/downloads/portfolio-holdings/monthly/": true,
   "https://www.qsif.com/Admin/Pdf/qsif_Equity_Long-Short_Fund_Presentation.pdf": true,
   "https://www.qsif.com/statutory-disclosures": true,
   "https://summitsif.invescomutualfund.com/docs/siflibraries/default-document-library/summit-sif---isid---summit-equity-long-short-fund-(1).pdf?sfvrsn=20cd9fc2_3": true,
