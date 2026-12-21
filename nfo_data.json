@@ -1,21 +1,10 @@
 {
- "generated": "2026-12-19T08:34:09Z",
+ "generated": "2026-12-21T22:24:04Z",
  "source": "https://www.amfiindia.com/api/sif-nfo",
  "note": "AMFI publishes the open-NFO list without dates. first_seen/last_seen are the dates SIFintel observed each offer on that list; launched_on is the scheme's first published NAV.",
- "open_count": 2,
+ "open_count": 1,
  "total_tracked": 18,
  "nfos": [
-  {
-   "key": "isif-sif__isif-sector-rotation-long-short-fund",
-   "fund_house": "iSIF SIF",
-   "strategy": "iSIF Sector Rotation Long-Short Fund",
-   "scheme_id": "S-45",
-   "sif_id": "20",
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-19",
-   "status": "open",
-   "launched_on": null
-  },
   {
    "key": "infinity-sif__infinity-active-asset-allocator-long-short-fund",
    "fund_house": "Infinity SIF",
@@ -23,7 +12,7 @@
    "scheme_id": "S-48",
    "sif_id": "17",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "launched_on": null
   },
@@ -200,6 +189,17 @@
    "sif_id": "90",
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-18",
+   "status": "closed",
+   "launched_on": null
+  },
+  {
+   "key": "isif-sif__isif-sector-rotation-long-short-fund",
+   "fund_house": "iSIF SIF",
+   "strategy": "iSIF Sector Rotation Long-Short Fund",
+   "scheme_id": "S-45",
+   "sif_id": "20",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-19",
    "status": "closed",
    "launched_on": null
   }
