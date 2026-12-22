@@ -65,13 +65,13 @@ so everyone sees fresh data with zero infrastructure. A workflow is included at
 cd sif-dashboard
 git init -b main
 git add -A && git commit -m "SIF dashboard"
-git remote add origin https://github.com/rohitkaran/SIF_Statistics.git
+git remote add origin https://github.com/<org>/SIF_Statistics.git
 git push -u origin main --force
 ```
 
-Then on GitHub: **Settings → Pages → Build and deployment → Source = GitHub Actions**. That's it.
-The Action runs on push, every weekday at 20:00 IST (after NAVs publish), and on demand from the
-**Actions** tab. Your public URL is **`https://rohitkaran.github.io/SIF_Statistics/`**.
+Hosting is **Cloudflare Pages** at **https://www.sifintel.com** (see `handover.md`); the GitHub
+Action only refreshes data. It runs on push, on its weekday schedule, and on demand from the
+**Actions** tab. Do not enable GitHub Pages: it would publish a second copy under the account name.
 
 - The workflow re-downloads real NAVs each run and deploys them; if AMFI ever blocks the CI
   runner, it falls back to the last committed `nav_data.json` so the site never breaks.

@@ -1,6 +1,6 @@
 # Outreach drafts — for a human to send
 
-**Nothing in this folder has been sent.** These are drafts for Aditi Bariar (or Rohit) to send from
+**Nothing in this folder has been sent.** These are drafts for the CEO, Lume Software Private Limited (or a delegate) to send from
 their own mail account, signed by whoever actually sends it. They are not published to the site
 (`robots.txt` disallows `/content/`, and no page links here).
 
