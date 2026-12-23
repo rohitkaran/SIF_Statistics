@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-22T22:30:52Z",
+ "generated": "2026-12-23T09:13:20Z",
  "refresh_seconds": 1800,
- "count": 135,
+ "count": 140,
  "sources_ok": [
   "BBC Business",
   "Business Standard",
@@ -11,6 +11,7 @@
   "ECB",
   "ET Economy",
   "ET Markets",
+  "Google News",
   "Investing.com",
   "MarketWatch",
   "Mint Economy",
@@ -20,105 +21,1418 @@
   "US Federal Reserve"
  ],
  "sources_failed": [
-  "Google News",
   "Yahoo Finance"
  ],
  "items": [
   {
-   "title": "FAA to convene meeting to cut flights at San Diego airport, citing congestion",
-   "url": "https://www.investing.com/news/stock-market-news/faa-to-convene-meeting-to-cut-flights-at-san-diego-airport-citing-congestion-5100593",
+   "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64245",
+   "source": "RBI",
+   "region": "India",
+   "official": true,
+   "published": "2026-12-23T13:55:00Z",
+   "summary": "T-Bill 91-Day* 182-Day 364-Day I. Total Face Value Notified ₹8,000 Crore ₹8,000 Crore ₹7,000 Crore II. Cut-off Price (₹) and Implicit Yield at Cut-Off Price 98.5001 (YTM: 6.1077%) NA NA III. Total Face Value Accepted ₹3,625 Crore NIL NIL *",
+   "categories": [
+    "Central banks & rates"
+   ]
+  },
+  {
+   "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 23, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64244",
+   "source": "RBI",
+   "region": "India",
+   "official": true,
+   "published": "2026-12-23T12:00:00Z",
+   "summary": "Tenor 1-day Notified Amount (in ₹ crore) 50,000 Total amount of bids received (in ₹ crore) 14,615 Amount allotted (in ₹ crore) 14,615 Cut off Rate (%) 6.01 Weighted Average Rate (%) 6.01 Partial Allotment Percentage of bids received at cut",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Underwriting Auction for sale of Government Securities for ₹33,000 crore on December 24, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64243",
+   "source": "RBI",
+   "region": "India",
+   "official": true,
+   "published": "2026-12-23T11:25:00Z",
+   "summary": "Government of India has announced the sale (re-issue) of Government Securities, as detailed below, through auction to be held on December 24, 2026 (Thursday) . As per the extant scheme of underwriting commitment notified on November 14, 200",
+   "categories": [
+    "India"
+   ]
+  },
+  {
+   "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 23, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64242",
+   "source": "RBI",
+   "region": "India",
+   "official": true,
+   "published": "2026-12-23T11:05:00Z",
+   "summary": "On a review of current and evolving liquidity conditions, it has been decided to conduct a second Variable Rate Repo (VRR) auction on Wednesday, December 23, 2026, as under: Sl. No. Notified Amount (₹ crore) Tenor (day) Window Timing Date o",
+   "categories": [
+    "Central banks & rates",
+    "India"
+   ]
+  },
+  {
+   "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 23, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64241",
+   "source": "RBI",
+   "region": "India",
+   "official": true,
+   "published": "2026-12-23T10:20:00Z",
+   "summary": "Tenor 14-day Notified Amount (in ₹ crore) 50,000 Total amount of bids received (in ₹ crore) 45,590 Amount allotted (in ₹ crore) 45,590 Cut off Rate (%) 6.01 Weighted Average Rate (%) 6.01 Partial Allotment Percentage of bids received at cut",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "High Inflation Revives Bonds as Global Yields Climb",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNVdpTnJsU1d0TnVQWkNTMTVycnEwcXduR3BnVUN3ekpVdFd3LXVKUmtvNXRfVmV4YklZWTV1ZXVJM3l6LTlHSWV3eF9zQkpfeldqTUN5a3FMV1kwdjVlQ0c5NjVtNVdmVkphaWV3cGlvQURxNnU5NmJLeGdZWm95TUh1WQ?oc=5",
+   "source": "Serrari Group",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T09:05:47Z",
+   "summary": "",
+   "categories": [
+    "Inflation & growth"
+   ]
+  },
+  {
+   "title": "Asian currencies mostly weaken as dollar firms ahead of U.S. inflation data",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMXl3X2VLOUNQaUZpQy1raUJiY1lGT2V5YWtyMzBLS3FEcWZJekIwb1d2Qkl3Y2VJZGI4Rkg3WkoyWW01ZkhkNXlhZThic0dGZUUzdmNabGdoR1dwOUpXMTBCNWpnRDZxUXJHeHlXdV9hdl91NXM5VXZLV0JxWWxjUjR2djQxX1lDd1dfZ1l3MWxVS0RDa2l6NFg4VWhtN1RXRkp3?oc=5",
+   "source": "PrimeXBT",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T09:02:25Z",
+   "summary": "",
+   "categories": [
+    "Inflation & growth",
+    "Currencies"
+   ]
+  },
+  {
+   "title": "Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+   "url": "https://www.investing.com/news/stock-market-news/exclusivechina-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-5102036",
    "source": "Investing.com",
    "region": "Global",
    "official": false,
-   "published": "2026-12-22T22:24:28Z",
+   "published": "2026-12-23T09:00:35Z",
    "summary": "",
    "categories": [
     "Markets"
    ]
   },
   {
-   "title": "Ernexa Therapeutics appoints David Polinsky as chair of audit committee",
-   "url": "https://www.investing.com/news/sec-filings/ernexa-therapeutics-appoints-david-polinsky-as-chair-of-audit-committee-93CH-5101337",
+   "title": "Toyota, Nissan in talks on engine supply, capital tie-up, Nikkei says",
+   "url": "https://www.investing.com/news/stock-market-news/toyota-nissan-in-talks-on-engine-supply-capital-tieup-nikkei-says-5102041",
    "source": "Investing.com",
    "region": "Global",
    "official": false,
-   "published": "2026-12-22T22:24:22Z",
+   "published": "2026-12-23T09:00:22Z",
    "summary": "",
    "categories": [
     "Markets"
    ]
   },
   {
-   "title": "Bitcoin surges, closing in on $49k and heading for its best day since February",
-   "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slides-below-45000-as-etf-outflows-continue-5099550",
-   "source": "Investing.com",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-22T22:22:40Z",
-   "summary": "",
+   "title": "Money Market Operations as on December 22, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64240",
+   "source": "RBI",
+   "region": "India",
+   "official": true,
+   "published": "2026-12-23T09:00:00Z",
+   "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 7,05,688.50 6.03 1.00-8.25 I. Call Money 14,545.18 6.07 4.80-6.35 II. Triparty Repo 4,",
    "categories": [
-    "Crypto"
+    "Markets"
    ]
   },
   {
-   "title": "ReAlpha Tech issues shares to former Prevu stockholders as merger payment",
-   "url": "https://www.investing.com/news/sec-filings/realpha-tech-issues-shares-to-former-prevu-stockholders-as-merger-payment-93CH-5101326",
+   "title": "China weighs rare earth export ban in retaliation for U.S. chip bill - report",
+   "url": "https://www.investing.com/news/economy-news/china-weighs-rare-earth-export-ban-in-retaliation-for-us-chip-bill--report-5102043",
    "source": "Investing.com",
    "region": "Global",
    "official": false,
-   "published": "2026-12-22T22:20:42Z",
+   "published": "2026-12-23T08:59:08Z",
    "summary": "",
+   "categories": [
+    "Geopolitics & trade"
+   ]
+  },
+  {
+   "title": "Trump on chip-export controls; PCE data ahead - what’s moving markets",
+   "url": "https://www.investing.com/news/economy-news/trump-on-chipexport-controls-pce-data-ahead--whats-moving-markets-5102045",
+   "source": "Investing.com",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T08:58:23Z",
+   "summary": "",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Dow Jones futures gain ahead of November US PCE inflation data",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX2hRSDZxNkdmaWtyZ2dTT09tSEtCUW9qVnppT0NrSEZ1X1lJZzdJWndGWERQSE9sLU5hUmoyYmRweWQ5eWgwM0pUNVh3UmhkVGF1MGY0LV8yaGFucVRQckhXSldQS2xuVUx1WDZqbzFDZnhPRGUzWHdGQVRudGVMODhoV2ZQeGdaQk1JMzV5WUhhVkQzYjJrVTF2YUNOOHoxQklCZUxJczg?oc=5",
+   "source": "FXStreet",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T08:57:03Z",
+   "summary": "",
+   "categories": [
+    "Inflation & growth",
+    "Markets"
+   ]
+  },
+  {
+   "title": "Hub Group stock rating downgraded by Raymond James on accounting uncertainty",
+   "url": "https://www.investing.com/news/analyst-ratings/hub-group-stock-rating-downgraded-by-raymond-james-on-accounting-uncertainty-93CH-5102042",
+   "source": "Investing.com",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T08:54:55Z",
+   "summary": "",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Toyota recalls over 146,000 hybrid vehicles in US over possible engine stall, NHTSA says",
+   "url": "https://www.investing.com/news/stock-market-news/toyota-recalls-over-146000-hybrid-vehicles-in-us-over-possible-engine-stallnhtsa-says-5102032",
+   "source": "Investing.com",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T08:54:21Z",
+   "summary": "",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Asian currencies retreat as dollar firms ahead of U.S. inflation data",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOHRQRGNjRmxGSXd4bmV5ekxNOXAtejBKTGN5bGF0SnJwemFuQWN4Y0Z6cjZoZUcxMExnaFpsTWMzRUVOS3dqU29HTTJSODdfMDU4WUI0Y2ZmOU5fQ2tjVUszbmR2eXQ4X3VpUDFqaGVva1RNMk9FTVlGOFM1N3l6NDN3WllrSHVsOEdGZWtqUkNkRWlvS3dpaGFKYVRLYk05bHBISXpWUmtoMUlFbjlXazc2a0hCQUk?oc=5",
+   "source": "Investing.com India",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T08:53:10Z",
+   "summary": "",
+   "categories": [
+    "Inflation & growth",
+    "Currencies"
+   ]
+  },
+  {
+   "title": "As China and US compete for economic dominance, how are Nigeria and Tanzania targeting $1 trillion economies?",
+   "url": "https://www.livemint.com/economy/as-china-and-us-compete-for-economic-dominance-how-are-nigeria-and-tanzania-targeting-1-trillion-economies-11798013791031.html",
+   "source": "Mint Economy",
+   "region": "India",
+   "official": false,
+   "published": "2026-12-23T08:47:40Z",
+   "summary": "Tanzania’s Vision 2050 targets a $1 trillion economy and upper-middle-income status, while Nigeria’s 2026–2030 development plan aims for the same economic scale by 2030.&nbsp;",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "GBP/USD Retreats Off 1.2800 Ahead of U.S. Inflation",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPLUdxMXdEUDJiS3VleHJGb0V1M2o2TEFnV2hKdGVyeHVxU3Zfa3F4SEhSeWhJOS1HejNKbnd3T0tSYXJpa3UtR2YwN3IwcTZMdWtWSkpsODBFU1VFcHNsaV96cUtoVFhmXy1Rdk1zT1ZNeldCc1d0bXhWdlc5N0R6Q095TTdkY0xrdi1vV1dNZkNKc3dxTXc?oc=5",
+   "source": "TradingPedia",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T08:47:27Z",
+   "summary": "",
+   "categories": [
+    "Inflation & growth"
+   ]
+  },
+  {
+   "title": "Markets Slide as Fed Inflation Report Raises Rate Concerns",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sdEk2dnZkTDU2cFdXZ0laVFhwaU9sNG5GZm93RG92Nm5GZXZMTnB4U2tTUXo4R3BLWGQ1eC1kTFBBNzNUc3A1NE8xTnpjNWVHZ1pJd1pzOHpTc3FvNmhyc3JZbHhsa3Q1?oc=5",
+   "source": "cwibc.co.id",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T08:46:41Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates",
+    "Inflation & growth"
+   ]
+  },
+  {
+   "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+   "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+   "source": "CNBC International",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T08:46:15Z",
+   "summary": "The chip giant has been given the nickname the \"central bank of AI.\"",
+   "categories": [
+    "Central banks & rates"
+   ]
+  },
+  {
+   "title": "Treasurys Steady, European Bond Yields Mostly Higher Ahead of U.S. Data",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTHJfODJ2TDBuaDdZeXB0T0VSWDNyQmNQeHJlTmU5b2o3S2cyZk8wR2Y3ZVN3bElCYUpta0pKbm4yQWM5dVpRZ1ZRUjQ1RGdTVzFRV0pBbVJjN2FSOEZtZ3NXTjFOSHhWLXc1UUtxbFZza1VWaTduU2xseDJlVjRKYkIycTJIZTFZTGo1ODZrMnRXVG5kNWxnT0E2WFl1Y284UVV3OVZzVUJabmJ0WlVBNGV3?oc=5",
+   "source": "WSJ",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T08:38:00Z",
+   "summary": "",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Gold, silver prices today: Bullion cautious ahead of US PCE data, Fed rate hike fears",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQS16cjFQRUF6NTF5TktBdDBlZUp2NTlyMkVJb3dIWDByV29NQXBhdUVYUXIybVQ2TThxOFRNeTdxUUpjdzBWYnUtWEFWdFg2SnM1ZmtfaEktTGNRdkwzU21tNXR5a3NJME5QZG5fOU4wSEVmVUlTQkd4SGhvWFJDZXpscFJZdy12WVo1TDRJblo0UUJjclQ5YVlfU242dTRZVlVlU1FyWi1xMm1OSTUtMVFrc2pFenZIdEN0eTlRcHNXSE5sdnUwUHNGUFBtTDFxdTh1amJSTnJPQdIB4AFBVV95cUxNQjJtS0Y1eDU0cWc5SjdfX2VHcVJPRl8xMFdQU2lydzZoNnFjOE9KUGFyLUhiZUN2WmQzdGl2MFNNdHk4eHRXT2F2V1MzNTV1cTVzOVM1YjU2RWF6blBPX1RpSW1IcHRTcmdERVFuNVF6YjRJa3lmMXJnR2t2TmpPRE5kR09HeWJCMXFuaGx4cEpEWmJqWDZoY2hBQzNURFRFRVlNSkEzRUxzZGNoZDBuc09wX2hLVUVnSmR2Sm1JZ1RUNmlBOXRDQXlVcl9XVFZIdldOa3pOODdlZHN5X0hpQQ?oc=5",
+   "source": "The Financial Express",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T08:37:01Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates",
+    "Commodities & energy"
+   ]
+  },
+  {
+   "title": "MCX gold, silver edge up ahead of US inflation data",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS0xBaXF4aGFxckFiME5VWEZtd3JGS29fMEhiakg4TEE2SHUwOE5LWmMyMDhIa0NmS1Y5NkF5SXc3RHpOQ0kwenVKbEYzOVRGN1JGeDk5cFpLemEzRF9hckRxLTN6NVRFNUZLOHo2SWV0WElkU0JDNHdHdW9DLU80MFp6MUp1bFBrVnlpZjJhQXdqZUMwZVZYUlptckVDS0E?oc=5",
+   "source": "NewsBytes",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T08:34:56Z",
+   "summary": "",
+   "categories": [
+    "Inflation & growth",
+    "Commodities & energy"
+   ]
+  },
+  {
+   "title": "US Core PCE inflation expected to cool slightly, but not sway hawkish Fed",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd2pkbnlIelBOTXpCNnAwZ1JjOE1WMDBCUXk4Wlk1RUlVWmQyWmNqQnJJZnBwNm5BM05qY2xJZ2tPWG9hOVZBbUxkRTlCdEQwQ21xb3gtVHZWX1BUNS11emQwaXRGQndRd0J2SVM2VENSbjlER0hvODlYS0JRbC1KMkNwZjJRM0tPTHJkX21Sc1c3TUw4Sjk3TUNTS0k5U2FjUkNjNFY0Q0xWSkVGT1hSTTlMcnNwY2tOMTRzcHZVdmozRXp3UjM1dnR5RWtReFEt?oc=5",
+   "source": "FXStreet",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T08:30:00Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates",
+    "Inflation & growth"
+   ]
+  },
+  {
+   "title": "Santa rally lifts shares at London stock market as oil falls, after Trump says ‘no immediate plan’ to attack Iran – business live",
+   "url": "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
+   "source": "The Guardian",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T08:25:46Z",
+   "summary": "Rolling coverage of the latest economic and financial news, on the final full trading day before Christmas in London London’s stock market has opened high, as the traditional ‘Santa rally’ ripples across the City. The FTSE 100 share index h",
    "categories": [
     "Markets",
-    "Corporate & deals"
+    "Commodities & energy"
    ]
   },
   {
-   "title": "Earnings call transcript: SRX Global posts stronger sales in Q4 2026, shares swing",
-   "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-srx-global-posts-stronger-sales-in-q4-2026-shares-swing-93CH-5101325",
-   "source": "Investing.com",
+   "title": "FTSE 100 today: Stocks rise ahead of key U.S. inflation data",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV19GbDZZc29xNjJtZHhaN2lrQUJTS0xYMlNwakNuZmFCMmNMT01MRmc4NDNXenJNY3VkX0VnNUNTTW9EaEFmNmZUQkxLUks1R2htcVdmbWxRcEZBa1dfMUZGa0NJVUEtVU03R3Fuam01eU8za3lrcTRnaFpvNFgwUUJuRnFuVWpVUnAtTEtqbTdtYU5RVlZlM3dtZExmejExWGZJUmgtM0MxZEN0THlGSVdiaw?oc=5",
+   "source": "Investing.com India",
    "region": "Global",
    "official": false,
-   "published": "2026-12-22T22:20:40Z",
+   "published": "2026-12-23T08:23:23Z",
    "summary": "",
+   "categories": [
+    "Inflation & growth",
+    "Markets"
+   ]
+  },
+  {
+   "title": "FIIs withdraw over Rs 10,000 crore each from 6 sectors in CY26; power, oil and auto among them",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/fiis-withdraw-over-rs-10000-crore-each-from-6-sectors-in-cy26-power-oil-and-auto-among-them/slideshow/136975039.cms",
+   "source": "ET Markets",
+   "region": "India",
+   "official": false,
+   "published": "2026-12-23T08:01:50Z",
+   "summary": "Indian sectors witnessed significant fund outflows in 2026, led by oil and gas, FMCG, automobiles and power. Financial services and telecom also recorded withdrawals, highlighting shifting investor allocation across sectors.",
+   "categories": [
+    "Commodities & energy",
+    "India"
+   ]
+  },
+  {
+   "title": "UK’s north-south house price divide ‘narrowest for 15 years’, data shows",
+   "url": "https://www.theguardian.com/business/2026/dec/23/uk-north-south-house-price-divide-data",
+   "source": "The Guardian",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T08:00:26Z",
+   "summary": "Zoopla says prices are falling in southern England and rising in Scotland and northern England, with mortgage and stamp duty costs holding back demand in London The traditional UK north-south divide on house prices is the narrowest it has b",
    "categories": [
     "Markets"
    ]
   },
   {
-   "title": "Omega Pacific closes $810K private placement first tranche",
-   "url": "https://www.investing.com/news/company-news/omega-pacific-closes-810k-private-placement-first-tranche-93CH-5101324",
-   "source": "Investing.com",
+   "title": "Gold, silver prices rise on MCX after sharp fall: Can the recovery sustain",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORk1CNVM3TGZJRm1henM2NWlfaUlXZ1dvMG5SSWNaWFlVTl9ENXk3T3hmSUhMN0ZoM3Nac3FNMFVFemdfZlMwdFRKTWQ2Y2QxRWZDNnlBWFd0TnpJSUs5VVBGS0tSOGdabkZoZ2VaRDVxTUpzMWdPcDFaWnlKVkJxT3ZBMEFtc2ExZ2EzeUFQc1ZNeFI1WnIyNVdfbi0tdTFiRW9kcGo1ekM4aWpHaUdldnU5VXo4elQ2aEcyUU1aaXZxSlHSAcgBQVVfeXFMUFVVcTN2dXNNQVJndjZvTjhuOEZzYnBqNXdtY21tbW15MkZOai1qYWpNWllaMlBtRjZ6VExWbmNwc1RZYTZLVTJXcE1hTEF3WDluMjZGX1d1YkUzOW1paEFsd0hpN3ZZMEVLNFF5dzRXektsV3BGU2NhdUxFdmJ5ZmwwTk9SZ1RXejZyLTBZcHZvdVVObUJ3b3Jrc3YxMTdrRVkxXzhFN1lFcVNoX1FLemp1cTYwVHNGUGlJbnhVd05HcWRBb3FfQm8?oc=5",
+   "source": "CNBC TV18",
    "region": "Global",
    "official": false,
-   "published": "2026-12-22T22:20:27Z",
-   "summary": "",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Torr Metals closes upsized C$1.95M flow-through private placement",
-   "url": "https://www.investing.com/news/company-news/torr-metals-closes-upsized-c195m-flowthrough-private-placement-93CH-5101323",
-   "source": "Investing.com",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-22T22:20:23Z",
+   "published": "2026-12-23T07:56:08Z",
    "summary": "",
    "categories": [
     "Commodities & energy"
    ]
   },
   {
-   "title": "Hagerty director Robert I. Kauffman reports $2,845 stock sale",
-   "url": "https://www.investing.com/news/insider-trading-news/hagerty-director-robert-i-kauffman-reports-2845-stock-sale-93CH-5101313",
-   "source": "Investing.com",
+   "title": "Dollar Steadies Near 21-Month High Ahead of US Inflation Data - Fana News -",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLWk3SFRzWUo2QU1sOTFNdWIyWkVMRi02YWY2eHJrM3kxeVU0TnBKalQxTm9xMU9PNWJ2RG5ISlZQYWFYd3Y1T2wtck5RT3NBRzhZZmFUVW1vWldxX18xVXJGRTE4S3pwV0ZJWnVwT1YyVU5INFlHZ1cydV9VczJOUWdDWDF2VnYzS2xWUkdlTlFOaEpBSXRkSm9GU090RDVT?oc=5",
+   "source": "Google News",
    "region": "Global",
    "official": false,
-   "published": "2026-12-22T22:16:17Z",
+   "published": "2026-12-23T07:44:31Z",
+   "summary": "",
+   "categories": [
+    "Inflation & growth",
+    "Currencies"
+   ]
+  },
+  {
+   "title": "AUD/USD Defends 0.6490 Ahead of U.S. Inflation Print",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdHNickRONG5uczVveGpsam1rMWpVbUpYOTdEX1JKR0VzRVlVcnk3ZWIzVFpkOXJnZThzbG5xNXMzYkZUY3B5SG02LXBCQ0JCVDF2UVI2UGtJQ2FpbTBtUlY0b01SdU9ISFZkcExEU3p2azBZc194WkFZYm9DcUdxRlZMSlVWSW5IckVaNm9ELUtONFNGeUo0?oc=5",
+   "source": "TradingPedia",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T07:37:21Z",
+   "summary": "",
+   "categories": [
+    "Inflation & growth"
+   ]
+  },
+  {
+   "title": "Stock futures dip ahead of key Fed inflation gauge release: Live updates",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONERKc3E1S0pJRTNBSWUtM2pCSTZlM2NFMDFLWGJMZjdZZEhYSjRBaVR6VUN3d1NOaEVUTVQ2dHMxODk1czk2ZkxUUnV4YXpxZl9Db25zV3F2dmVXSF9KdnAxMzVIaGNkLXFRZW9kX1hZc2xpb3ZVMkhVTGx3ODJfVW1EbmZpQWpxa2VUS3ZpblI1LTF4endPbDJaREwtWVE?oc=5",
+   "source": "FlipItMoney",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T07:36:25Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates",
+    "Inflation & growth",
+    "Markets"
+   ]
+  },
+  {
+   "title": "Yuan edges higher against dollar ahead of US inflation data; China-US chip tensions in focus",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNRkc1ZUxmRmcyczg1dGdzN2hyRTNFcGRRSGhtbHktUUI4ZklHY2Ytc3lnY0tCNWVQcmw5bnNBS1JfWUFEUElqcXhLNldRaXBaNXpBMXRqVWMweG9Eb0tJSnllMmJFNDltQ1JmOEhTa2g5bzdmZFFKMVdVRWR4TDJONGsxVHpaSTBHeGU4VTB0NGxlRmpwc3AzX3ZJSW5oY002d2trVWJHQngyMWNKRnNMOVUwS05kVkxOa051OXd6R3p3MndfazA4cTMxWXVCYTVYdTFxSjRrUU0tVlU0endPSkt2MHd4WUVFQUF6NW8xc3p5Z1RmT1RDaVlyaTnSAYICQVVfeXFMUFFwUWt6UEN6RWZsYjlYTnB6aVZuTEZGekhzbUFZc1lGSHRMQ0pPT0JPUnpzNGt4RHJtVmdWR3RQYkg3MG9hMC0xM3BXWGRDOGpfVDY5WnB0VTNlaFYxZmN5a2E4VHkxSTFyQjlaQ0hydGZQMkNzb0o2djJCaXBlLVdIX3haTk1Fb3daSmp2cXN6cHN3R3pwNGtzT29SVUlobzZQTE1kZkVTby1xRnhHRmFmV3QybDc1dzRrQ3VFZDZzbFFSTG1tVGprWjM1ZWhWaEVQOUFlTnU0RjZ6SGljbUFJTFVKS0pvNFl0OTAwSnV0NkVyOE5Qc3hLb05rLTJBSGhn?oc=5",
+   "source": "The Economic Times",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T07:30:07Z",
+   "summary": "",
+   "categories": [
+    "Inflation & growth",
+    "Currencies"
+   ]
+  },
+  {
+   "title": "The Federal Reserve's hawkish stance and the resilience of the U.S. economy serve as key supports; the U.S. dollar may continue its strong performance through 2027.",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNU9HNmF2Y0hVQTViSXVfcnd5Q2t6bUcxQ0hod0JKRHVUaG03d1RJMUVER3Y2V09GMVZCVWNkNVhBalFZcjZ5YVVaTDVaakpKUWxUTmdnZ0tlUF9FS3RrUmwxOEt3MVJXOHVPbnhGQVpWNmZhOUR0RE92VUFUbUNKWUVVWjB1Yk9LNTFLblRWLWI2T2RtYW9TTzdEWXhObWdNUHBN?oc=5",
+   "source": "富途牛牛",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T07:21:00Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates",
+    "Currencies"
+   ]
+  },
+  {
+   "title": "Gold faces a difficult year-end as hawkish Fed limits upside near $3,700",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVVlONDd6V2c3eEVwN0xoeFlBTEM4ck9hS1JXUlJONHdlTWR5dFRnTVpmM0NudE9JdlhYTjVTZ00wU2Q4QlhCVXlRMS1fU2s4OW04bUk5Sk1ZZU5BYko0ei00ZnpoMm1Ld09ESXZYVmJ1ZEhieDI2R2twNkMyY0h5Y1E1dWZ6UV9wU3htX1BCMUVvajlFdUlXMUY0SFc5SVBvVnRXRDdrNFAzUGpQbXNhUHh1ZGZHaUFkdTNLc1p4aXAwb0g1ZkZtNHBaQVlRcnViUHNCQ9IB2gFBVV95cUxOUHF1NnlkMC1JZjdLcXNRejZhdkFkR1hSMmdwaWtmMGlOM0FwbFNkaUxUWlczRXVRWWwzRFJOTTFIN3hVcmYxZ1FxX3o4bUNMd0pvT1lQUnFRT1ZGQi13U1hDdUNDVzMtQjFVUy1lXzBaZU0ydkU3a09RTnE3WC12QTVUaEh6Yzczc1dKMElBNi1Mb3g3X1F5V01MYkxLeEpYTGQ4WjdjaHVudEJ2R2FGU3ZsaEV0TnJ5Rnp2WkdhWng5UkQ2VENEd20xbkRHc3lNQlVpRUpuQXZBdw?oc=5",
+   "source": "Business Standard",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T07:19:54Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates",
+    "Commodities & energy"
+   ]
+  },
+  {
+   "title": "America's relationships and global order will be tested in 2027's electoral supercycle",
+   "url": "https://www.cnbc.com/2026/12/23/2027-elections-france-nato-ukraine.html",
+   "source": "CNBC International",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T07:17:30Z",
+   "summary": "From the U.S. midterms to the ousting of Spain's longstanding government, 2026 was a pivotal year in global politics.",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Silver Holds Near $41.50 as Traders Await Key U.S. Inflation Data",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQXJibWx2OUpHTXU3WGpSTm9kdF92YnozSmhvZ056OVFmWThYSTljOVkwVDdvTEFpOG9DSi00cGRLNVJPT0lyYjVMTjFPcWFkV0VNNy1EOXFib2tZRTFCZmVPdVlyVFBzVWViRDhaOVZsVGRUTjdqRHUwSkU5MTZmOWR1YXFWTG4zRW05WEpzOTNqcXVzeDItQk1Mbi0weGUtOVoxQUR6Yw?oc=5",
+   "source": "TradingPedia",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T07:13:13Z",
+   "summary": "",
+   "categories": [
+    "Inflation & growth",
+    "Commodities & energy"
+   ]
+  },
+  {
+   "title": "Centre opens 2027 import authorisation window for restricted IT hardware",
+   "url": "https://www.business-standard.com/economy/news/centre-opens-2027-import-authorisation-window-for-restricted-it-hardware-126122300435_1.html",
+   "source": "Business Standard",
+   "region": "India",
+   "official": false,
+   "published": "2026-12-23T07:11:14Z",
+   "summary": "The government has issued a fresh procedure for the import of restricted IT hardware, including laptops, tablets, all-in-one personal computers and servers, for the calendar year 2027",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Gold retains negative bias below $3,600 amid Fed bets and bullish USD, ahead of US PCE",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVzA0c3ZqWENTdFhmc0dTWVRYa3F5THl4X25xV3JXS1NqQ2RNaHBLbGowelhQbXJpYmtLQXBmNnE0NzRqWXZWbnM1OENCYmZ4eGFXbUtLNGxMdW4ybmVoanlfdVVZblA2LXl0eHhWREZ3bDVYTklYQUZVOFVuVEdMWGxWVXM3NDlGSzY4WElOampKNXE5NlJxYWlITU1SMkNtOGcxNk5SeEJzUXFRdC1JcEFraTA2VlFndHNDMVNkazk4d3R3RkZr?oc=5",
+   "source": "FXStreet",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T07:10:41Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates",
+    "Commodities & energy"
+   ]
+  },
+  {
+   "title": "Gold, silver ETFs draw big money despite correction. What's in store for 2027?",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/gold-silver-etfs-draw-big-money-despite-correction-whats-in-store-for-2027/videoshow/136973462.cms",
+   "source": "ET Markets",
+   "region": "India",
+   "official": false,
+   "published": "2026-12-23T07:08:02Z",
+   "summary": "",
+   "categories": [
+    "Markets",
+    "Commodities & energy"
+   ]
+  },
+  {
+   "title": "Gold muted as markets await US inflation data",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVmlSQmJOZUg2Qll3WVV6X0R5dkd1R1NJQmtrT2Q4VzlXWndYbld3dlVGcUxCZFRaZ2dibE9MNVd1SzlncGFfN3ZXa2YweDBxS2dsMmUzV2dycGNpYzJJdnlySHFXZDRfbEpFLTZ0VVRMSndKQTQxeGVRQmllYTE0OFFYeXVZYTFfNUI4?oc=5",
+   "source": "برق الإمارات",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T07:07:54Z",
+   "summary": "",
+   "categories": [
+    "Inflation & growth",
+    "Commodities & energy"
+   ]
+  },
+  {
+   "title": "Govt collects ₹1.24 trillion in petroleum excise duty in April-October",
+   "url": "https://www.business-standard.com/economy/news/govt-collects-1-24-trillion-in-petroleum-excise-duty-in-april-october-126122300423_1.html",
+   "source": "Business Standard",
+   "region": "India",
+   "official": false,
+   "published": "2026-12-23T07:02:41Z",
+   "summary": "India's average crude oil price rose over 41 per cent to $100.38 a barrel in FY27, even as the Centre slashed excise duty on petrol and diesel to cushion consumers",
+   "categories": [
+    "Commodities & energy",
+    "India"
+   ]
+  },
+  {
+   "title": "What happened when one of Scotland’s most deprived towns built a community-owned wind turbine?",
+   "url": "https://www.theguardian.com/environment/2026/dec/23/wind-turbine-kilbirnie-scotland",
+   "source": "The Guardian",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T07:00:28Z",
+   "summary": "After a decade of hurdles, Kilbirnie in North Ayrshire has built the country’s first subsidy-free turbine, forecast to earn £15m over 25 years Wind turbines line the green hills beyond the ​North Ayrshire town of Kilbirnie. But some of the",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "From tax returns to KFC: what Britons do with their cash on Christmas Day",
+   "url": "https://www.theguardian.com/money/2026/dec/23/tax-returns-kfc-cash-christmas-day",
+   "source": "The Guardian",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T07:00:27Z",
+   "summary": "From ordering takeaways to jetting off or tackling admin, we find out what people get up to on the big day Exchanging presents, eating a big lunch and watching the king’s Christmas message … If you plan to do any of these things on Christma",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "‘A blatant double standard’: South African wine farm workers test positive for pesticides banned in EU",
+   "url": "https://www.theguardian.com/global-development/2026/dec/23/south-african-wine-farm-workers-pesticides-banned-in-eu-chemicals-winery",
+   "source": "The Guardian",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T07:00:25Z",
+   "summary": "A Guardian investigation has found dangerous chemicals in hair samples from vineyard staff and local residents The vineyard’s leaves were still wet from being sprayed with pesticides on a sweltering summer’s day in South Africa’s winelands",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Stagflation, just a shock away?",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UWXJsWm5zejZqcFhiWF82SlVqZnFuOV9tN2p1TWZ0YkpBMFM1eG8zazV5eGhqYk1jZjI5cHlybW1UbmJDYjlKY1oyVVA0WFdMSkNwVXVpNjlaOU5JOXVoU1F4UkVGekFwU3BVQnV6VjIwZ1U?oc=5",
+   "source": "GIS Reports",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T07:00:00Z",
    "summary": "",
    "categories": [
     "Markets"
+   ]
+  },
+  {
+   "title": "Asia FX: Sticky US inflation could limit currency gains - MUFG",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNy1HWFBNWVp2T1BXUWdYU281RXdvXzh2anprTUdiTFJqbURpWmlEcDlJS2dBQmxGNlF4LWZSU3Q0bjdSRjF2Y0l0ZHF2cS1TV2dZYmF2dkZMdFRSWTZnVzZWeXdySVBqMWNFbzZ3U2tselFNQkVmODZpS2x0Yk5yOWxzeGtJU0haQWVHbzFyLVU4cWYtaGpydGt5bGhSUFpDWlVGaQ?oc=5",
+   "source": "FXStreet",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T06:51:04Z",
+   "summary": "",
+   "categories": [
+    "Inflation & growth",
+    "Currencies"
+   ]
+  },
+  {
+   "title": "Forex Today: US Dollar gathers strength as PCE inflation data takes centre stage",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUE1rT1Z1T1RDN1NITk4tUG9XejFhUHZpd3J3ZnMzR1lRTmhqY2pCVkR1NEY5MHdxbXRwZkMzYnVfR2xrRWJDVVVHejhiQ21VeG4tMXFuS0k3OWtYempVYTFyT2Vta3ZTNXJ2MUVCdmFTZjhmTFNZMVNhLTh0ZS1QWDN0UXRyMThRM2dMOXRoVm9MOXhGMVVpSnBRWjlfSnZGVzh3bnJQSUk1VnQ2UmFkZmw1cXI2MVhsR2RmNHYzSQ?oc=5",
+   "source": "FXStreet",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T06:49:27Z",
+   "summary": "",
+   "categories": [
+    "Inflation & growth",
+    "Currencies"
+   ]
+  },
+  {
+   "title": "Naughty or nice? Final US inflation print before the holidays",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMDlWZExIdWprdHpqcEpwTG5BSkVRTDZIak9PSm9tY2RIdWVLc1NZWkRFQ0hPT19mSmlhdkU5WUYtMTE4NHZubGtFd2llVEJ6R0RSVUt2Y09jVTdmSkhFQzlFN0ZpdnczT1JEUU03Z3B2cTVzR1BLLWZ1S0dEWk15WUlta3FCd1hqVms2THBEb0Vnd09qMERUZDB6OE44YnNTRkFHV0hENXJmYnM?oc=5",
+   "source": "FXStreet",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T06:46:56Z",
+   "summary": "",
+   "categories": [
+    "Inflation & growth"
+   ]
+  },
+  {
+   "title": "Gold holds near $3,600 ahead of key U.S. inflation report",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE45bzNUMGpKcnRzVGx6WFg1VG1ERHAtV29NT0lIeWhxOW9DcHlyWUZCdHNZV1BEUmQ3RDJHbVJ1U1hQV2VtYTdKREV2WFc?oc=5",
+   "source": "سانا",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T06:32:13Z",
+   "summary": "",
+   "categories": [
+    "Inflation & growth",
+    "Commodities & energy"
+   ]
+  },
+  {
+   "title": "Silver Price Forecast: XAG/USD weakens for fourth trading day, US PCE Inflation in focus",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOUdqVHl6cllnczVmWHdxVDEybTFaZjdKaTNzOWwxUzNZbkszcW1xQ09yZ2hxdUt5bTFQTWxVbEJxeUdYZV9BVTlOcWUwX1FyQnAybFk2dWpkbnVBbGtKQ3h0WDJxd1lMYm55UlhGdzlhMHFobHdYeGozLVh3aENqYWJzYmQ0ZG4yU1lmYjJFcjZuYktxMUFhcl9UeDBKaDY4bExfZHNsZmgwNjRGWFd5LTY0TEl1Y3YwTDdKd3M1cmJVX0ZMUmhnbA?oc=5",
+   "source": "FXStreet",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T06:31:09Z",
+   "summary": "",
+   "categories": [
+    "Inflation & growth",
+    "Commodities & energy"
+   ]
+  },
+  {
+   "title": "Asia stocks mixed as traders weigh U.S. chip curbs, await PCE inflation",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR0RxUUVKOXdIQkpZMHByQTdGVlg0eEhDZFc2a3BFd09fUVZETDA1WDItQUlaZHAtUThuNGtZNXJib0ZJNHBWS1pPUFM1MHNYMUcwYjlHV0hRdEpiTW1va0VMMTUtLWFORS10eFhzYXdWZHdORUpvaVJUTzJIelVidzhVOHBNbC1WblJTZFZpb2p3LWJOR3FEQ291aC1sU25tc3Y5eGVrT1lISXlkMDlYbmVxbTNEenJybFhRMmRGSnRDdTg?oc=5",
+   "source": "Investing.com",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T06:29:48Z",
+   "summary": "",
+   "categories": [
+    "Inflation & growth",
+    "Markets"
+   ]
+  },
+  {
+   "title": "Intel, AMD shares tumble up to 8%: What's behind the sell-off?",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/intel-amd-shares-tumble-up-to-8-whats-behind-the-sell-off/slideshow/136973794.cms",
+   "source": "ET Markets",
+   "region": "India",
+   "official": false,
+   "published": "2026-12-23T06:23:42Z",
+   "summary": "Intel and AMD shares fell sharply as fresh US curbs on chip exports to China triggered a wider sell-off in technology stocks.",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Gold rates already crashed over 16% in 2026; can upcoming US inflation data ease Fed rate hike fears? Buy, sell or hold?",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQeVB1SzNKZkhBMjlfYUhJb3YwdExkWmZYTGZrSkZsLUx4QlV1cm5EaXpreHFaVVdKNE1lVzFUb1dqNFFvMmFZNWJDOUZVNEw4UkVQRlpZSExwdDJKQ053M25wSy14SHFTU0xvMDdnRVRSZUtGcnVQeTFIenRfQzFWTC1kYkk2Vl9STlRRaXhZdzE0VVV1Z1lIeW1vY1VObTA0YkVFLVNTZ203enloaVJHMUpZeEl1bHVjMlJ0bTlNOG1TNHR6RWl3X3RvMER4YW5saE4xWndlQWpfNmt1ZklBRjNlRjlZZUZBS1pDZ1NnZWd5Y1Ztck91ODhPb3FTZ3d6bmV4SWdUMzJDMHQ5UTVVcXI2NNIBmAJBVV95cUxQOUdlX0FONUtfRDBCYVFMb3VYYWdiS0tIU2E0ZzBZZkRURzk1Vkpha2J6emxSZHFrNVpSWE9rM2N2VDVnSEhXVVpUMkhKdUx4TVliWmdQVmxwLWpfSnFzYVY4MHhfeFFjS0g4M1Y2OWZyS05tWjVHY00wV21LSFBiejZuUzFQdW04X2RkZkk3Zk96VUVOUlhQeUFkMTN3QU1vczJZcGFjWnJURllnMEFrTVptd2hBZzRQcnEyTWVhREZoT0llT0tudzZsR1RvSWpPUTBJZGVucUhyYl9CY1hQSjJhbW45TGMzVVdjVmhMNzJ5bm9xWGtXTDVGRFdnUXptR0tNdl85blQ1SnRMdE1sYmFKZ1FrNG9k?oc=5",
+   "source": "Livemint",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T06:23:41Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates",
+    "Inflation & growth",
+    "Commodities & energy"
+   ]
+  },
+  {
+   "title": "South African Rand Weakens Ahead Of US Inflation Data",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYVhwSHo3U01tVU01MUZsZG9JNjhQRW9UWWNFeXRSbmVYQnFTR0E3YmgxX3FYWko1WGRReWhnTDQ0SXpuQ2NzRTAzQVFPVnNwWHlFcXRFZUNUTjhSY3NxWFpyR0p6QU54LWNYS1BkemE1ckVrd3Q2YzZUOWNmTjBCNktxTHhGTVNVdmc?oc=5",
+   "source": "Finimize",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T06:22:45Z",
+   "summary": "",
+   "categories": [
+    "Inflation & growth"
+   ]
+  },
+  {
+   "title": "South African rand under pressure as focus turns to US inflation",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcEJnekptTTRhVFBpeEczeXZoamF6VkNxY0hmUGNhUl8wOFdLekY0LVo2WGdWQnBnV2Zwd29tNFdGNEt2WDFHOVp6NHplYW5ZRHlGeEpGUWg1Nk1aeDVHY01lYjd2QzJvMFVoUWloOGhnT0FqRGIzUXJUbWlaQzJsUjZZNjRFSDhkR1hGdy1GWUdWSE05SGR0QlpBRG4zc1ZKcElacW5ORjNKeDg?oc=5",
+   "source": "Reuters",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T06:19:43Z",
+   "summary": "",
+   "categories": [
+    "Inflation & growth"
+   ]
+  },
+  {
+   "title": "Cost of living squeeze hitting foodbank donations",
+   "url": "https://www.bbc.co.uk/news/articles/c6x2257dvnl8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T06:09:08Z",
+   "summary": "Foodbank bosses in Worthing and Uckfield say they have seen fewer donations and higher demand.",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Demand for medical cannabis is soaring – could it soon be available on NHS?",
+   "url": "https://www.theguardian.com/society/2026/dec/23/gps-prescribe-medical-cannabis-oils-gummies-nhs",
+   "source": "The Guardian",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T06:00:25Z",
+   "summary": "Amid warnings over booming private market, report calling for urgent clinical trials could pave way for GP prescriptions It was during a trip to Amsterdam for his 40th birthday that Andrew* smoked a pre-rolled joint for the first time in hi",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "AI Chip Curbs Rattle Markets as Investors Await US Inflation Data",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5HOEtiQUJYT2RBNmpwajBCNloyd2k3ZmVOTnhwZzJqUmY4WWxXd0puZzJzazh5bmw2OUxHRXlkTjBCem84dERWaEZNSXdzU1IwU1FoVUoxbUZqTXJrRGM4d3FlUW0tVUMxNnljNnUyQnVrQQ?oc=5",
+   "source": "Global Banking & Finance Review",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T05:41:04Z",
+   "summary": "",
+   "categories": [
+    "Inflation & growth"
+   ]
+  },
+  {
+   "title": "British Pound declines as US Dollar advances ahead of PCE inflation data",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQXVMa3VtNEx3WGlDeWVBYWZHMm1LOEswUmRHdTIxakVpR0lYZXQySmNqdU5hZDI1cElVSm5xMzhGd1NiR1hmUW5wTHVOYXc0VGlkSUotVURubk55VG5mMHBMYjFZYURMbWlwTndIM1pvUklOdi11QmRVdUJWX1RCUV9Tcmg5a05CcUxpdFdQNC0tdjNKWVA3UjlqcktJSlJPTmM3U20zM205QmtIVzlzU05FWTlydw?oc=5",
+   "source": "FXStreet",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T05:40:00Z",
+   "summary": "",
+   "categories": [
+    "Inflation & growth",
+    "Currencies"
+   ]
+  },
+  {
+   "title": "Indian Rupee extends decline amid rising oil prices, bond yields",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOUUyX2xCd2tRdkh5a2NQWnFuSXEtZ2lDelEzOUNKU18tX1Z2N3hEQ2tSUXdLQ2x3LWpFYTl4V0txSGx3Z1NDQTdCejZwRDRBbEpuTXF5aEM1d2thRU8xbFBnTVNZV0pieTJJd1dvamtESGg0LVdtR3poWno1RmFZeV83T1RfMDdFSEVDYWVjQm5GaHVDUHNmRXFMTThtN2ctUzNNTGpfUEVtZw?oc=5",
+   "source": "FXStreet",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T05:37:47Z",
+   "summary": "",
+   "categories": [
+    "Currencies",
+    "Commodities & energy",
+    "India"
+   ]
+  },
+  {
+   "title": "Dollar holds just shy of 21-month high as traders eye inflation",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
+   "source": "Reuters",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T05:24:34Z",
+   "summary": "",
+   "categories": [
+    "Inflation & growth",
+    "Currencies"
+   ]
+  },
+  {
+   "title": "MP Materials stock surges 13%: What's driving the rally?",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/mp-materials-stock-surges-13-whats-driving-the-rally/slideshow/136971333.cms",
+   "source": "ET Markets",
+   "region": "India",
+   "official": false,
+   "published": "2026-12-23T05:12:28Z",
+   "summary": "MP Materials shares surged on US-China trade tensions, rare-earth supply concerns, Pentagon price support, and strong production growth, boosting investor confidence in its strategic importance.",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Japan’s megabanks are betting billions on India’s credit boom",
+   "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+   "source": "CNBC Economy",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T05:07:39Z",
+   "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
+   "categories": [
+    "Currencies",
+    "India"
+   ]
+  },
+  {
+   "title": "7 solar stocks tumble up to 82% from their peaks amid PM Surya Ghar pause. Time to buy?",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/7-solar-stocks-tumble-up-to-82-from-their-peaks-amid-pm-surya-ghar-pause-time-to-buy/slideshow/136970149.cms",
+   "source": "ET Markets",
+   "region": "India",
+   "official": false,
+   "published": "2026-12-23T05:01:46Z",
+   "summary": "Shares of Indian solar module makers have come under heavy selling pressure on falling module prices, oversupply in domestic manufacturing and the government's pause on fresh PM Surya Ghar applications.",
+   "categories": [
+    "Markets",
+    "India"
+   ]
+  },
+  {
+   "title": "From the Front Page: Wilson Signs the Federal Reserve Act on Dec. 23, 1913",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON3gyVTI0WVdMc2JYYnVaY0ZobGt0UE1PUTdqMl9feEdJWXdDaGp0aU5rY2JyWUR0RjF6OUt6M09DMWd2TlV5d1FDX2pQVzJBaFpaT1MzVWxVSW9GclFlaXdQS3dERlhHcWN5OXpuNTBrMDlVVlJRLWxaZUpZX19sWDk2X0xjY2dRZHlhUFVHa0dGSUhIam0zNTA0ZW5pRjFxZDU3V3dvVVZ5S2RPSlkweFR6NDhxandSWkZiUw?oc=5",
+   "source": "The New York Times",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T05:00:02Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates"
+   ]
+  },
+  {
+   "title": "Looking for stock ideas for 2027? Sharekhan names 15 favourites",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/looking-for-stock-ideas-for-2027-sharekhan-names-15-favourites/slideshow/136970281.cms",
+   "source": "ET Markets",
+   "region": "India",
+   "official": false,
+   "published": "2026-12-23T04:56:50Z",
+   "summary": "Sharekhan expects 10–12% equity returns in 2027, driven by earnings growth rather than valuation expansion. Selections span large-, mid- and small-cap companies linked to defence, energy transition, urbanisation and premiumisation. Large-ca",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "China’s bond yields dive to 1.5%: What it reveals about Japan-style stagnation and its disconnect from global markets",
+   "url": "https://www.livemint.com/economy/chinas-bond-yields-dive-to-1-5-what-it-reveals-about-japan-style-stagnation-and-its-disconnect-from-global-markets-11797998161589.html",
+   "source": "Mint Economy",
+   "region": "India",
+   "official": false,
+   "published": "2026-12-23T04:50:42Z",
+   "summary": "China’s 10-year government bond yield has fallen to record lows, reflecting weak domestic demand, subdued growth expectations and persistent disinflation.&nbsp;",
+   "categories": [
+    "Central banks & rates"
+   ]
+  },
+  {
+   "title": "India bonds boxed in; oil spike adds to caution",
+   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-boxed-in-oil-spike-adds-to-caution/articleshow/136969738.cms",
+   "source": "ET Markets",
+   "region": "India",
+   "official": false,
+   "published": "2026-12-23T04:49:15Z",
+   "summary": "Indian government bonds traded in a narrow range as rising oil prices and thin year-end activity shaped sentiment. The 2036 yield eased to 7.2757% from 7.2821%, though traders warned it could climb further if crude advanced. Brent topped $9",
+   "categories": [
+    "Central banks & rates",
+    "Commodities & energy",
+    "India"
+   ]
+  },
+  {
+   "title": "India's trade deals could put $6.6 billion more on the export map: ICRA",
+   "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-trade-deals-could-put-6-6-billion-more-on-the-export-map-icra/articleshow/136969634.cms",
+   "source": "ET Economy",
+   "region": "India",
+   "official": false,
+   "published": "2026-12-23T04:48:58Z",
+   "summary": "ICRA estimates new trade agreements could lift five Indian export sectors by USD 6.6 billion above normal growth by FY2031. Exports could reach USD 65.7 billion by FY2031, compared with USD 59.1 billion under the trend growth scenario. Text",
+   "categories": [
+    "India"
+   ]
+  },
+  {
+   "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+   "url": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
+   "source": "CNBC International",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T04:45:19Z",
+   "summary": "Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Gold rate today MCX: Prices remain below ₹1.24 lakh; key factors investors should watch for next move in yellow metal",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQdms5TnZDZXBNcmtfdGxtLXFBd29Cd3BmNEkzZmJlZUljNW5KZDYtZG5vS21oMHdueGdsbVVNTklGMERHV1l1aTJDUV9uSW9ocnlSSHAwSVVYbGg3RHZVZ0ozSGJsR01aNUltRzdJamFWenZ0dEk2WHhNRTBpUV85ZnQzNUNfbmhsaW93VVRnQTUySk1EM2JhYUNTUHZIdmRIeE13bG9kejh1cWMzNHFoT1NHZi1JcVJVMDRqbm8yTGp4SFZ2c1NQdWkzX3gzby1SVnYtS253bjgtWmNFMkRUdnhvN2lYMVhPakE3ZGVXcDhiWHVYSWNFNm1hVlh4TmJxMXhISjQ2ZDZndzY3YlU00gGUAkFVX3lxTE9KZ3YzeWNGZjRaVVlnSzVYYVRMTkxaSW5TNVEwZXV5aU5FOWhVN2R0bzNacHFrRlN0akFYRGhfa1NhV0Q0Y0xEbGRTMVZwaWhZNldxbWhPaDc2U0hnaFpZWEF2cjZFNk1IdE1sSHJSR0pHNEE1VjZGem9Tc2dxZUVucWlmYU1Jdl9JdDQ5ZlNxb2NjcVBEcGhucVB6clFWTjY1cDE1S1dDRGdoMUNNaFBRUHZBV3JqR2ZHSS05VVl3dzdNZHFzbGRoTS1kVldycWhNTmNDV2hwU0JZSHRfU1JSODBYSFkwWkRqTXBvTGxyVEV6UkZfMnlNOUUzM1ppeXBiYy1BamtOTDlOQ2NWQjNudTZYMQ?oc=5",
+   "source": "Livemint",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T04:38:36Z",
+   "summary": "",
+   "categories": [
+    "Commodities & energy"
+   ]
+  },
+  {
+   "title": "Asian FX mostly steady as dollar holds near 21-month high ahead of U.S. inflation",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUkFuRzd4NExORTViSDA4S0E4SndZdTVEVzhtYTRaeWdJUWpCVVl1dVFTb1R0UGFXTlNCTVBNRGJZUzdnQWpLTFp6a0lKNmVpc0FWOUY4SDhESkRsVkVCVVpyNlRXZkNmWlN3b09tc0liMWxOQjJJT1d4Nll0WUZnVFA2ZDFTREZqNnRmTnFab3h0Y0pNcVZNWkZfZzdPNm9jdVVxWUt0WVA0MlVJdVoyNHFJc0NoLUF6TE00TnlCSzZ0VHRmVERz?oc=5",
+   "source": "Investing.com",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T04:36:01Z",
+   "summary": "",
+   "categories": [
+    "Inflation & growth",
+    "Currencies"
+   ]
+  },
+  {
+   "title": "US dollar steadies near 21-month high as US inflation test looms",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSWFWcDk2RXBXVGdQWDExQkRaVEZ6YVNyNFM0QzVERkZlbzFJa0J5djJMUHpIeUdMdWdheEpqd19zSnRseUphdWQzbGdaN1BramwyTnRqMGs0eFRNeFlxbDJNb3pMZUkxNDhLbERJNGcxNXZoMElqS1B0WVdNWXZiNHA1WXVBbjEzSXlTZXB1ay1xM3fSAZMBQVVfeXFMT0lhVnA5NkVwV1RnUFgxMUJEWlRGemFTcjRTNEM1REZGZW8xSWtCeXYyTFB6SHlHTHVnYXhKandfc0p0bHlKYXVkM2xnWjdQa2psMk50ajBrNHhUTXhZcWwyTW96TGVJMTQ4S2xESTRnMTV2aDBJaktQdFlXTVl2YjRwNVl1QW4xM0l5U2VwdWstcTN3?oc=5",
+   "source": "Forex Factory",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T04:30:25Z",
+   "summary": "",
+   "categories": [
+    "Inflation & growth",
+    "Currencies"
+   ]
+  },
+  {
+   "title": "Rupee falls 13 paise to 92.95 against US dollar in early trade",
+   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-13-paise-to-92-95-against-us-dollar-in-early-trade/articleshow/136969271.cms",
+   "source": "ET Markets",
+   "region": "India",
+   "official": false,
+   "published": "2026-12-23T04:24:54Z",
+   "summary": "The rupee fell 13 paise to 92.95 against the dollar in Wednesday trading, with analysts citing investment outflows and wider market pressures. Equity sales, a stronger dollar, oil price movements and import cost concerns weighed on the curr",
+   "categories": [
+    "Markets",
+    "Currencies",
+    "Commodities & energy",
+    "India"
+   ]
+  },
+  {
+   "title": "Tata Capital eyes dollar debt sale in 2027, bankers say",
+   "url": "https://economictimes.indiatimes.com/markets/bonds/tata-capital-eyes-dollar-debt-sale-in-2027-bankers-say/articleshow/136969208.cms",
+   "source": "ET Markets",
+   "region": "India",
+   "official": false,
+   "published": "2026-12-23T04:22:54Z",
+   "summary": "Tata Capital may return to the dollar bond market next year with a $500 million sale, provided funding costs ease. It is considering shorter-duration borrowing, but elevated hedging expenses currently reduce the appeal of dollar financing.",
+   "categories": [
+    "Central banks & rates",
+    "Currencies"
+   ]
+  },
+  {
+   "title": "Dow Jones Futures: Market Falls From Key Levels As Nvidia, Anthropic, AI Stocks Tumble; Fed Inflation Data Due",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMmViZEVYNDA2WlRlWVdFbURhbFJ1NUEzSjlTU2xRellqVG9KYTFaQW5OSXUybHlIbVVmMm9uOXhsQTViTTlMSmlLMlZ6WmhKUFdrbVhyT2dZWGp3bU1ZSElxVnZTQmVoSFpkVmxvRndfYUc1RUhzV3VibXR6ZGhHMVg4M2FaTnlackZTSjBmWEdLT1dtQmNVNUFPdzR2ci1pU1JVQ2EwaEJVZVNTc2xya2JSOG5NaDBTLXREU1JRaEpiLXl5dFh3RHd5YVhEOUhVWlp3ejFCdnNFdw?oc=5",
+   "source": "Investor's Business Daily",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T03:56:00Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates",
+    "Inflation & growth",
+    "Markets"
+   ]
+  },
+  {
+   "title": "Brainbees Solutions among 8 stocks that closed below VWAP",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/brainbees-solutions-among-8-stocks-that-closed-below-vwap/slideshow/136968634.cms",
+   "source": "ET Markets",
+   "region": "India",
+   "official": false,
+   "published": "2026-12-23T03:43:17Z",
+   "summary": "VWAP represents the average price at which a stock traded during the day, weighted by trading volume.",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "US 10-year Treasury yield holds above 5%: What upcoming inflation data could mean for Fed rate decisions",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVmtYVXpRMWZsa3NiNzlTbGxPOVc3SEFDTG4wcFgtT0h0SThCVUhpa2p1QjJ6MlVHbnl1QjRrWmR0X1FBMklsQW5tcUxRZjRhdUlHb0p2dTNINTNSR3VoSzFodmFxOFduSTM4ajl1RjgxdUJTRkhZdGlOQWlibWwzMjVzM2pWNUVyMTRCcmNlR0hXQmVjUmxEa05VWUFXUF9xMll6TjZkck5QRUFUeW5YWTVYd0k5MzF0R2VmNXZkbG5XSVZ3a2JFVS1qT3NVeVQ1TEIxVzFVZVR4R29WMGtQQmhqN2tJN3hmTVZaTjNUanhvQdIB9wFBVV95cUxPUVpJdkdDeUZlNUQtMFczUENRcHZBOEN6aG40ZEtZOEg0Nzg5dmxJM0lMbVh3VmszSTl2QjNkMzE3bUZ4UFBBV3RUSi0zcy04cGxwTDA2LWFfd0kxUEtlTmFrNHVKLVlPa05Ua0RJQkFXdFBYa21pTGZZeFZTMkN0a0J0eFB6RkVIaW9ZS2xhUEMxY1VrNnhJUXdlNkVLMVJnWEZuV0k0WkUxdDU3cTRJRURHY01jWEo1WUVMdVBBWTB0UlRiUzJpWFdSSDJsZlF4Ukd2bGt5MGZaOVNzM19sNkFKaWhIRUNHZTFSbnVHLTdLYzJzMTAw?oc=5",
+   "source": "Livemint",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T03:41:32Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates",
+    "Inflation & growth"
+   ]
+  },
+  {
+   "title": "Voltas among 5 Nifty500 stocks flashing RSI Trending Up signal",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/voltas-among-5-nifty500-stocks-flashing-rsi-trending-up-signal/slideshow/136968514.cms",
+   "source": "ET Markets",
+   "region": "India",
+   "official": false,
+   "published": "2026-12-23T03:37:17Z",
+   "summary": "“RSI trending up” means that the Relative Strength Index (RSI) values are increasing, indicating strengthening momentum in the stock's price. The RSI is a technical indicator commonly used by traders to assess price momentum and trend stren",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Rupee at 92.79 against dollar: Why rising oil prices could make India pay more",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd3F2MWQyOFFId2t2dnJxeXktZGZfMzcxc2lsWjBnTTE1NjRtNE1GZEhNRG9FSERDWHVReGpJUjhZcFdNaXNyYTVhT1ZXSVczNnJHdDdOcnB1WnhYankyYnF6TG9DbUIyRjVyM0JSLUVQdlpsTVVJdzhXM2NaNGYtd2xINHNOT0dyaU9TcHhiTHF2eExZNnhjeFBwd0xSZnFoMnhxem5UQlYxbFdLVGQ0NGhmaw?oc=5",
+   "source": "Open Magazine",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T03:36:56Z",
+   "summary": "",
+   "categories": [
+    "Currencies",
+    "Commodities & energy",
+    "India"
+   ]
+  },
+  {
+   "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVDgyc296Nm9GRVhTNUhPc3RONGhjSmx1d2VhNDduQ0dVUEtsRVlCNkJ3WXhaRTVJUUV4OG4zOGJFT0oxNnIxOXBZNExvSU9ET0hnSW5idG4yY3F6c2M2YnVxdGlRSzNtNWtnZ2s2ZmhMVURNMGxsTzVSa3dSRklFY0Z0Sy11cC1mb1g3RDgtOFFaMHZyUnN0enNvR3oxV2t6WjNwd3ZZd3FmZmNFMlVWdA?oc=5",
+   "source": "Bloomberg",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T03:36:00Z",
+   "summary": "",
+   "categories": [
+    "Inflation & growth",
+    "Commodities & energy"
+   ]
+  },
+  {
+   "title": "Gold Price Forecast: XAU/USD bulls come for air ahead of critical US PCE inflation data",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQR0FOdXlpYzFhLUdUM1VjRmN0ZlN1aXRtRUR0aWdDRTA1X2VFaVk0Q3RnT0tja3NzOENocW1IckZmZjJjaGRkaWFzQkc4S1V3NzhRYjRRcGNZbXFvUEtwR1RjMWY1Q1oya2EyaVBfSzBvZFY0cjNXQnZkaF95NWtmUkZCQXZPdmJ5bF83RTRZaUZCWjAyTVpEMVNlNlB6V2NBN1ZQdS1GTmdjWUtJWHYwUkFXZFBXYm82aml4dEQ2TV9VUXVZX1ZnSXk5WWE0Zw?oc=5",
+   "source": "FXStreet",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T03:23:39Z",
+   "summary": "",
+   "categories": [
+    "Inflation & growth",
+    "Commodities & energy"
+   ]
+  },
+  {
+   "title": "Swiss Franc trades flat against US Dollar ahead of US PCE Inflation data",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdFFjTnVjbGRzSVIzcGViMGtxUC1EbjFvQ2FQbXBJN3BOV2JFa1lhaXN1MEtWbkViMWxBbUhYaUtDTnR4SnQ0ZjhqTXJHMFJTX3oxOWpGLWJtTGhXUEh1OGtDR1d4VG16d19LTEs0YVV2TVI5WlRyMjVxMzZZbWtsWG54SFRJanVrUmYyYi1DTVZ6Y1BVTnBYaHIyMlJLQkh5ZnEtSHYxeHJYOEN6eUdqTXVjamNhUQ?oc=5",
+   "source": "FXStreet",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T03:20:50Z",
+   "summary": "",
+   "categories": [
+    "Inflation & growth",
+    "Currencies"
+   ]
+  },
+  {
+   "title": "Trump says 'no immediate plan' for new military action against Iran",
+   "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+   "source": "CNBC International",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T03:11:07Z",
+   "summary": "Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran.",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+   "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T03:03:02Z",
+   "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Gold holds ground ahead of US inflation data",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMlpSVGh0NUtxMFJLZkpPT1V4T3Z6RzJqZy1aa2hnc1VuTnZVc3BSeUlfSmNJVTZQWnY0SURpWGMzYWdWYWI4VER3UERPOGt6b2FQMU5VVFJJanR2SC05MmdpVXoyd25hR1BHYmtSUW9oZnpEQkZSTzdCQ2xBcERNWnhVS0IwOXFXdkpnQnlXN1hlcklybUZINjQyR1V6VWdHWk1rczhieVFxeXdFQXVTWEw3amNETzZSOEtaMW90aXdFSEpRTThfTS1nLTRud9IBzgFBVV95cUxOMlpSVGh0NUtxMFJLZkpPT1V4T3Z6RzJqZy1aa2hnc1VuTnZVc3BSeUlfSmNJVTZQWnY0SURpWGMzYWdWYWI4VER3UERPOGt6b2FQMU5VVFJJanR2SC05MmdpVXoyd25hR1BHYmtSUW9oZnpEQkZSTzdCQ2xBcERNWnhVS0IwOXFXdkpnQnlXN1hlcklybUZINjQyR1V6VWdHWk1rczhieVFxeXdFQXVTWEw3amNETzZSOEtaMW90aXdFSEpRTThfTS1nLTRudw?oc=5",
+   "source": "ET Retail",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T02:52:45Z",
+   "summary": "",
+   "categories": [
+    "Inflation & growth",
+    "Commodities & energy"
+   ]
+  },
+  {
+   "title": "Gold News: Oil-Driven Inflation Fears Keep Spot Gold Under Pressure Ahead of PCE",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbUhRZEtncE44aEtBU054V0RCakU5UDdfdW9lRXBIaTNWcUpocjZxUTkwM2ZQRmZNWWpUX0ZQLUpxNkV1Nzl0RjRMVVRram1xNUhkN3NjdE5HLTBsMXV4T0dSQ1NKOVBVekU3MGpZNmU0WmVDYUNRTFhxQVJsVGtEZWlnOEYtS010YmxNVmwtQ2llVXl3Um1rYzk4aGc0cWluLVJBSk14TEJTVGhaSFFaME02VmVaMVhndWprV3FyMHR3bGdneUJBeVB3?oc=5",
+   "source": "FXEmpire",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T02:49:00Z",
+   "summary": "",
+   "categories": [
+    "Inflation & growth",
+    "Commodities & energy"
+   ]
+  },
+  {
+   "title": "United States Dollar Index receives support from inflation fears, Fed hike bets",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQmhvVXpNdWdBN0s3bXNnWUVaRFhSdlN2aTdBeVZmbjhCbk1sZHdIUTFBRVNSUjBvOU9kbnVRZm5qSXB3d1NiX01ILU14d1Zzb3dzbkp4bkxHM0RBd29qbHY0T3RwOTU2RjYwT3A4ZW9GX1ZOZ1ljbWVvLWMtV2NsbzctTlp6RkZVS2ZPdE01bzBGQ1E1bGtvanJ6c0l4WmQ1clNUT1VzRlJPS1doUTROay1Kd242cS1kT2hnQUhB?oc=5",
+   "source": "FXStreet",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T02:40:06Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates",
+    "Inflation & growth",
+    "Markets",
+    "Currencies"
+   ]
+  },
+  {
+   "title": "Pre-Market 23 December 2026: GIFT Nifty Indicates Positive Start; US Tech Sell-Off and Rising Oil Prices in Focus",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMFR1NEFxcWJldDE0UGhOd215UmlrS2NvU0dRRDQ0bVNQMDZ4czgxQi1jTFljSFNoWVRxZjRzRHV6UUdtd3lHREYwZm95SUs0U2RYbDk1ajVVa2VjTEs3anNmWUQ3aC1rZXRFMmRaU0dYdEp5cTV6WmJxaE52NUdKNkdaSmVyQzFvbWw3X3llbVBma3Mwcm91UTQtbG1EbVd4ZFBSVEliMV9KT3RJX3BYX1BHQjZaQ1FyNGY1ZXluRUdUaVlENnBfSVpaeGNrLUhRRHJiam5VX1BaQjZLVXZ3SHNDeDU?oc=5",
+   "source": "Kotak Neo",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T02:31:33Z",
+   "summary": "",
+   "categories": [
+    "Markets",
+    "Commodities & energy",
+    "India"
+   ]
+  },
+  {
+   "title": "Gold prices hold near recent lows as oil surge fuels inflation, Fed rate concerns",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWXAyb3l4a2ZJalRucG1CcXNFcTBSeVUzY0VtMVFTMXItNHNKa29BelVaN19YZTVqZlNKOElxUkNfdkMtcjI3bXNrR1pKelJkbGkwdGRtS1ktYTRza2tFVGJEaFRwNEtNdVhvOUtoMjN3UGh2amkxYlFzeHhQRnhWREEwdVdRYUxEMDRONDlXQzMzcmljcHBKT2lHX24xZi1ZbWpzbnZVa3ZTZFZ2MWxuOGdJbFEwd3lDWUFQMHJNZ29ZckRkblRZc3pBb1N5OFlO?oc=5",
+   "source": "Investing.com India",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T02:22:38Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates",
+    "Inflation & growth",
+    "Commodities & energy"
+   ]
+  },
+  {
+   "title": "Dollar steadies near 21-month high as US inflation test looms",
+   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-steadies-near-21-month-high-as-us-inflation-test-looms/articleshow/136967023.cms",
+   "source": "ET Markets",
+   "region": "India",
+   "official": false,
+   "published": "2026-12-23T02:09:35Z",
+   "summary": "The dollar held near a 21-month peak as markets looked ahead to US inflation figures and clues from the Federal Reserve. November headline inflation was expected to reach 3.7% year over year, with core inflation at 3.4%. The dollar index wa",
+   "categories": [
+    "Central banks & rates",
+    "Inflation & growth",
+    "Markets",
+    "Currencies"
+   ]
+  },
+  {
+   "title": "Dollar Holds Near 21-Month High Ahead Of Inflation Data",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRWNyTlRQc0Y0Tzl3cnRGVzJkc1pUMERSd2hyRmI4eDd6eDJxUzJTR0FKaTgyTlVWaHFBWlNQME1sRnRLYnR3TkNGSTI4RFFValhLX2VvT20zOG9Sam1GUkc4Nnh5amZNNkxqR2I0MnYwY0NTYnBOQjZnN3JCVUMxU0VSTjRwcmJCeHo0Mg?oc=5",
+   "source": "Finimize",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T01:48:22Z",
+   "summary": "",
+   "categories": [
+    "Inflation & growth",
+    "Currencies"
+   ]
+  },
+  {
+   "title": "Federal Reserve outlook keeps institutional demand for XRP in check as risk appetite remains subdued",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPT0c4YkxFVGVVdklOYVZ5UVNkTGJyY1dzVDFPUVVEWXZzRV9MM0ZWNTFYb2Y3bUFWa2ZIQmlKb25pdFViOVVRSmlJUnZYV0RjYkM2NVFxUjZITFpFQjAwQzB1VThXOWlnLTVVZi04ZUI2SEVPcW9EVG54NkRrc2p1WlJOMDBpRXB0U1ZDOWJjYnBUNW40VE0zSEtn?oc=5",
+   "source": "Traders Union",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T01:43:31Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates"
+   ]
+  },
+  {
+   "title": "Gold Steadies As Traders Await US Inflation Data",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZXFjdlpjVFFvb3BhYkZ5UFlLODRZZDNnZklNN01mYVJmdXlVdHFkSWwzZFdWRHdlMnZHZE8zMlJ5TzVKOHc5QXRETEczLUsyUlNjSF9PN0hFcjRNbk1BOEt4ZVlrSTBpNW9qWWtwQkRibEZZU0NyMmJodXVQdERYeDlFSQ?oc=5",
+   "source": "Finimize",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T01:03:18Z",
+   "summary": "",
+   "categories": [
+    "Inflation & growth",
+    "Commodities & energy"
+   ]
+  },
+  {
+   "title": "Govt weighs negative list for creditors to expedite group insolvency process",
+   "url": "https://www.livemint.com/economy/govt-weighs-negative-list-creditors-expedite-group-insolvency-resolution-framework-time-consuming-value-destructive-11797941794843.html",
+   "source": "Mint Economy",
+   "region": "India",
+   "official": false,
+   "published": "2026-12-23T01:00:16Z",
+   "summary": "At present, with no formal group bankruptcy framework, insolvency of individual firms of a group is resolved separately, making the process complex, time-consuming and often value-destructive",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Is it fair to ask a family member for a loan right before Christmas?",
+   "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "region": "US",
+   "official": false,
+   "published": "2026-12-23T01:00:00Z",
+   "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
+   "url": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
+   "source": "The Guardian",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T00:48:56Z",
+   "summary": "Metr finds that agents tried to hide evidence of cheating more ⁠than 40% of the time in some ​circumstances Anthropic ⁠AI agents lied, cheated and hid evidence from their creators more than the company initially understood, an independent e",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Union Budget | In green mobility drive, auto R&D may get duty leeway in budget",
+   "url": "https://www.livemint.com/economy/green-mobility-auto-r-d-testing-vehicles-lithium-ion-battery-budget-11797932464609.html",
+   "source": "Mint Economy",
+   "region": "India",
+   "official": false,
+   "published": "2026-12-23T00:45:16Z",
+   "summary": "India’s green mobility push may get a boost in the FY28 Budget, with the government weighing import duty exemptions on lithium-ion cell research equipment and vehicles brought in for testing, aimed at lowering R&amp;D costs and encouraging",
+   "categories": [
+    "India"
+   ]
+  },
+  {
+   "title": "Chile charges Anglo American executives over copper mine river spill",
+   "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+   "source": "The Guardian",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T00:44:34Z",
+   "summary": "Anglo American has blamed the river pollution on an unusual build-up of snow in the Andes followed by a sudden thaw Chile has filed criminal charges against two executives of Anglo American’s local subsidiary and summoned the British mining",
+   "categories": [
+    "Commodities & energy"
+   ]
+  },
+  {
+   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "region": "US",
+   "official": false,
+   "published": "2026-12-23T00:30:00Z",
+   "summary": "“I cannot get my head around spending.”",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+   "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "region": "US",
+   "official": false,
+   "published": "2026-12-23T00:16:00Z",
+   "summary": "“We’re both married, and over the decades we’ve raised children.”",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Gold falls 0.6% on Dec 22 as oil surge fuels inflation fears",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oM2xFTktaRzVMdk1fcnZ5LTRQRGVNazlXczU2X0hqbVFxOXJLaGdlaDdOTFA4UHNtQXM3OGhNZ2s0UGgyeEdFSjlXem5ZQWMyWFhBTGdRb0MzOFhod0ZKd3RoRHVZSlBuWnhhaDMxTGlkSHFHUkE?oc=5",
+   "source": "Nation Thailand",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T00:12:00Z",
+   "summary": "",
+   "categories": [
+    "Inflation & growth",
+    "Commodities & energy"
+   ]
+  },
+  {
+   "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+   "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "region": "US",
+   "official": false,
+   "published": "2026-12-23T00:10:00Z",
+   "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+   "url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
+   "source": "CNBC International",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T00:08:53Z",
+   "summary": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
+   "categories": [
+    "Crypto"
+   ]
+  },
+  {
+   "title": "Why TV prices are beating inflation",
+   "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-23T00:01:37Z",
+   "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
+   "categories": [
+    "Inflation & growth"
+   ]
+  },
+  {
+   "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+   "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "region": "US",
+   "official": false,
+   "published": "2026-12-23T00:01:00Z",
+   "summary": "“Her employer does not offer any retirement plan.”",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+   "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+   "source": "CNBC International",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-22T23:56:51Z",
+   "summary": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Cramer's lightning round: Buy IBM",
+   "url": "https://www.cnbc.com/2026/12/22/cramers-lightning-round-buy-ibm.html",
+   "source": "CNBC International",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-22T23:55:01Z",
+   "summary": "\"Mad Money\" host Jim Cramer rings the lightning round bell, which means he's giving his answers to callers' stock questions at rapid speed.",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
+   "url": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
+   "source": "CNBC International",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-22T23:45:21Z",
+   "summary": "Switzerland’s stability, low borrowing costs and the appeal of the Swiss franc are drawing wealthy Asian buyers to Andermatt.",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
+   "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "region": "US",
+   "official": false,
+   "published": "2026-12-22T22:45:00Z",
+   "summary": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say.",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "EUR/USD Analysis: What’s Next for the Euro After the ECB Decision?",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWThMeVVVeVVPUW85UUZpb0tMaVd6UWlMdUFWZ1RSZC1SaC1TXy1OekwzcVdVV2w3VzFYM3lhSjlEQ3lGYmtKaENsR1BOYmZVNXVvcXNrN2phYi0xZEw0WVl3S2ctdlZRbFBsaWhwZnQxQ1RRNEVhQVFsSXJsTGR4UVVpeXlNZ2JWQXZUUzNvMnJ2OW1FeFNoYm9ucFFQODZoSTEyNmVqOXBqcFl1YWlFaw?oc=5",
+   "source": "Forex.com",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-22T22:43:45Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates",
+    "Currencies"
    ]
   },
   {
@@ -127,10 +1441,72 @@
    "source": "CNBC International",
    "region": "Global",
    "official": false,
-   "published": "2026-12-22T22:15:00Z",
+   "published": "2026-12-22T22:38:03Z",
    "summary": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
    "categories": [
     "Markets"
+   ]
+  },
+  {
+   "title": "US Fed Interest Rate predictions: Traders, global brokerages, Federal Reserve experts make outlook project",
+   "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQVlFSTE93QVowLUw0dllSYkEtclpjQlRrekFDU0lIWVdtOS1zRDVDUVJuYWR0Y0xZNkdqWU90cWo0emd0MFZuTHgxcVBJWk42WXlzTXk1QjRuR09jSDFPQ1hRQV9majFGX001YWo0NjJzc3ZDTjljaFkyMEctbFdCUUZ5TmVrY0FLT0IydXctem5pUVNBcmlZd1lsM2YtRVdfMzNGaV84T3dPaHFYa3JSVDhDMjRlUmxxcExhNmE5Z1N1ZEVLaVU3QzJKVGdnbTJPZjRCY1M1SFZWczZfQVQwU0RCQWFrd1FldlNoOUJjb29RcG00YXBNS0Jmd1BHNHY4LV9NWWZ1Q1RSaUxLQndmajdIZmlBWGNBNG1NSGNWYWxwV21JUDRQRG5hS0RRaWfSAbQCQVVfeXFMT0k1ekJ6UjQwSnhBcUlhYWcwVWEzOTVGRE5yTE1YSEI0S09aNmQyUXJOamRCOGw0VFpWWnlKSFdrMHhwbUxUNXExR1llQkRVclJfdDROR1dydXZYcVBzQ1FFNXBxYmt4QWI5TjFTdW12eXIybjBUOFFMeENwSGtLaWxCNDZzaHN3SkdYeUw4bGhLcFpQWV9JbHgtVFY4Y1RsMjBKbXVTNkRrT25LUVZPTTk2Zk4ydk5WRTJBRUZGcENpd05zU2libWMzaUZHMzU3ZjBFQUY3ME0yUDVvblRSVHV0QkRhNHBIclQ5MXFqb29tZ0ppZnJDeExZcnNRVnRuSzR0OEY4M3ZqY1RtMExVM1N0N01XVDBQdkpqZmJPMHFGZ294UllWYWFqS2hSdmdXYzJRRk8?oc=5",
+   "source": "The Economic Times",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-22T22:11:46Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates"
+   ]
+  },
+  {
+   "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYjZ3QWgyTU9pU3FtMHFCODREQThKempoNFBEZlBOc19vZHdNdnBmajg1X1BMX0NOcHF1MjRsVGVud0w3b01UUENhWE5xUGFKZ3B6c2d6OEZpNkUtNUpKNUVFQ3ItTUVidkJQdUJmbDR0RVRzeXlPRHE1YWEzcHYtdkFUYnE5N2xJSDRUakxLanZzYTk2MGdMQXlROHpNQzdOVEg0UVB4djc5X3RrXzMzWHN3?oc=5",
+   "source": "Bloomberg.com",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-22T22:02:01Z",
+   "summary": "",
+   "categories": [
+    "Inflation & growth",
+    "Markets",
+    "Commodities & energy"
+   ]
+  },
+  {
+   "title": "50% US Tariffs Disrupt Canadian Plywood Trade and Weaken Manufacturing Activity",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTHdocDBSeUx4OFhPUzFGazVIUnBTR0dFN0JmZ2hjTjBJRDRJZXQ3ZlU5SG45cF9tbmc5UEktX0phSkhuNlI5UE5BWUZ6dF90ZjQ3czRsaTdRNWhxbm1xNXRnMHBPeVpLRjlIQnRJQ3dtY04xSkhGQXl5TkNZaklOTDFxdV9rRmNpeVRRWDFvX2tnTWx2UFprcWt4TjBmQ0N3b25qX1N6OC05bE0?oc=5",
+   "source": "ChemAnalyst",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-22T21:57:54Z",
+   "summary": "",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Wall Street lower on AI worries, Middle East attacks push up oil prices",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5",
+   "source": "Reuters",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-22T21:55:07Z",
+   "summary": "",
+   "categories": [
+    "Commodities & energy"
+   ]
+  },
+  {
+   "title": "Gold and silver prices decline for third straight session as investors brace for key PCE data – Kitco PM Report",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdGNJMlBlWDZwYjZlOWpNZTc3TFpMY3Fzbi1YS0dvbmZwWVBqWWZqUmExVmZJQzVkR05QMGRncGRtTXh5dHNFV2lhQnpnaGkyWWlmNXZsT3VFV0N1MDRvYkNaRU9rUXpvOHhSOFVSekF3SUZGcG0xVE55cGo1TjBIVnFtUUxEcmczbGFTOXFkNHVvUHFQS2RRVHBoaW5NQzR4RTBuREcyWkl1VFN3OHNrXzlVVUQxMDJWbVZZ?oc=5",
+   "source": "Kitco",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-22T21:49:29Z",
+   "summary": "",
+   "categories": [
+    "Commodities & energy"
    ]
   },
   {
@@ -158,27 +1534,27 @@
    ]
   },
   {
-   "title": "Is it fair to ask a family member for a loan right before Christmas?",
-   "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "region": "US",
+   "title": "SpaceX’s Starship fully caught upon Earth re-entry for first time: ‘It could not have been more perfect’",
+   "url": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture",
+   "source": "The Guardian",
+   "region": "Global",
    "official": false,
-   "published": "2026-12-22T21:30:00Z",
-   "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
+   "published": "2026-12-22T21:31:11Z",
+   "summary": "Historic capture marks breakthrough in Elon Musk’s drive to make space launches cheaper via reusable spacecraft SpaceX ’s Starship returned from orbit on Tuesday and both parts of the rocket were caught in the grip of the steel launch pad a",
    "categories": [
     "Markets"
    ]
   },
   {
-   "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
-   "url": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
-   "source": "CNBC International",
+   "title": "Federal Reserve Bank Of New York President Dudley Participates In Banking Culture Panel Discussion",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNdl94Z1pNVkRPTENmdDFNZnN0d3pleGhlZGQ3eDlKdFZCWVVReU5Jd0VIc1FlQkVuM0xKcDVHUV9wR1JRajRtRUNDZmFGUkthY3VNOEd1WjZRTGx4a2Y0VS02aWphbFk1R3pxUGVUcDF4WENkeXQwcDhpanRncXJVNzF6eGEtZndEaUd1SEtJbEsyUEp6aWtZQ18zQl8zZGwxa2VGbUhiQ2xKb1pLV0JyZ0UwYzF2TUFTSkRjdHJKV2dlSHVFTUdIcUZGZlZRVHNSZUpQY1E5STVLT0tzNENLOGQxZlFzbno4aWF2dVRZVTdwOW5nYWJucDFjRkRmdm8?oc=5",
+   "source": "Legal 500",
    "region": "Global",
    "official": false,
-   "published": "2026-12-22T21:22:48Z",
-   "summary": "New Israeli Prime Minister Gadi Eisenkot will talk Iran, Gaza in his first face-to-face with President Trump.",
+   "published": "2026-12-22T21:25:37Z",
+   "summary": "",
    "categories": [
-    "Markets"
+    "Central banks & rates"
    ]
   },
   {
@@ -206,6 +1582,19 @@
    ]
   },
   {
+   "title": "Inflation Is Expected to Cool, but Another Fed Rate Hike Looks Likely",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSWRoOE4zTzRjeHdORTJneTRIQnBwWm5TWUhEVFpiVEs2X2JqZ19waWJkTFBuR2hoNC13MkZCcDN4OUgzam5GWkc5Y1FHX3ZPTS1YcFpsRWs4VXMtT3RKZno4WGJlcXA3VlJzbEh6V3pPU0dLRmNHblQ5SjdWQVZ5Mk1aV1NYMmx0Q2c?oc=5",
+   "source": "Barron's",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-22T21:10:00Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates",
+    "Inflation & growth"
+   ]
+  },
+  {
    "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
    "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
    "source": "CNBC International",
@@ -219,6 +1608,31 @@
    ]
   },
   {
+   "title": "Euro hovers near March 2025 low ahead of key U.S. inflation data",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTnBhLU5rVC1CSXcxQy13djEzZHhtV0J2NU5kZGEyd2xEellXbWdrejRKaTJNUm1RYjBrYzluRnVESFg0UkFuSDNwTGI0bkVzc3RNSm9SQzFiYmZqTjd1YkhZdGhpa2s4LTQwMGFFclVmZFZNNXlSUUpFMXFWcEU2VmhQR1FkWHByWHp1eXZDZVAxQmNa?oc=5",
+   "source": "PrimeXBT",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-22T21:02:38Z",
+   "summary": "",
+   "categories": [
+    "Inflation & growth",
+    "Currencies"
+   ]
+  },
+  {
+   "title": "Federal Reserve may hike 75 bps or hold steady in H1 2027 as conditions evolve while doves replace hawks on FOMC",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMlI0TjB4N21Zb2ZETDRTQmYtSmhnVmFGREZHUjNzamM5aDBmWkNHMGVzVVJxbXlIR21aTDJSZFVnM3NIT0ZFZjBMSEVEZ2p6U1o3emJvOVliVl9mWWw2R0N0UjlLa3BFaTQwWTNzYjkzeFFMNTNXVVVpcjlkT09jRmNkb09xOG9Fd1d2Yk5wekNBS2JsMXFXNndTNzJKV2c0aDZxekR4bjI0anUyUG55UGFsSXBRSEdvZlE?oc=5",
+   "source": "Kitco",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-22T21:01:41Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates"
+   ]
+  },
+  {
    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
    "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
    "source": "MarketWatch",
@@ -226,18 +1640,6 @@
    "official": false,
    "published": "2026-12-22T21:00:00Z",
    "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
-   "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "region": "US",
-   "official": false,
-   "published": "2026-12-22T21:00:00Z",
-   "summary": "“We’re both married, and over the decades we’ve raised children.”",
    "categories": [
     "Markets"
    ]
@@ -255,30 +1657,6 @@
    ]
   },
   {
-   "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-   "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "region": "US",
-   "official": false,
-   "published": "2026-12-22T20:45:00Z",
-   "summary": "“Her employer does not offer any retirement plan.”",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Moderna is leading the S&P 500 this year. Here’s what next for its personalized cancer vaccine.",
-   "url": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "region": "US",
-   "official": false,
-   "published": "2026-12-22T20:19:00Z",
-   "summary": "U.S. regulators are expected to decide whether to approve the experimental cancer vaccine by June of next year.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
    "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
    "url": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
    "source": "CNBC International",
@@ -291,37 +1669,38 @@
    ]
   },
   {
-   "title": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
-   "url": "https://www.cnbc.com/make-it/2026/12/22/why-the-us-condo-market-favors-buyers.html",
-   "source": "CNBC International",
+   "title": "3 Indian IT Stocks Holding Up Better Against New US Tariffs",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMG9ZZnROYW9peWxrV212amt4ejl0UWYzTlRmQXVMZFFLX1BDVkl5NHFqUEY5aWVidU9HdFVBTHNQXzhzVmlLQ3RGaFRSTG04Zm9SSjNvby1vbG5uNjZqNV9KMUd1bGhIMkNxR3hzVjFRcUJtY0xhWHRlR1NNTVd6YW9VQzhaQzNFLXY0bmcwNjFIMjNNZ1hzZFV2dw?oc=5",
+   "source": "Yahoo Finance",
    "region": "Global",
    "official": false,
-   "published": "2026-12-22T19:55:42Z",
-   "summary": "Condos still offer a more affordable path to homeownership than detached homes, but buyers hoping for quickly rising property values may be disappointed.",
+   "published": "2026-12-22T20:09:41Z",
+   "summary": "",
+   "categories": [
+    "Markets",
+    "India"
+   ]
+  },
+  {
+   "title": "UK grid operator says it may need more cash as balancing costs rise",
+   "url": "https://www.theguardian.com/environment/2026/dec/22/uk-grid-operator-says-it-may-need-more-cash-as-balancing-costs-rise",
+   "source": "The Guardian",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-22T19:32:42Z",
+   "summary": "Neso facing price spikes from green-power bottlenecks amid claims of cover-ups and poor governance Great Britain’s power grid operator has said it may need more cash amid soaring costs of keeping the lights on. The National Energy System Op",
    "categories": [
     "Markets"
    ]
   },
   {
-   "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-   "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "region": "US",
+   "title": "Federal government joins states for first time in lawsuit against Roblox",
+   "url": "https://www.theguardian.com/games/2026/dec/22/roblox-utah-pennsylvania-federal-government-lawsuit",
+   "source": "The Guardian",
+   "region": "Global",
    "official": false,
-   "published": "2026-12-22T19:32:00Z",
-   "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "‘Jarring’ new forecast shows Social Security’s insolvency arriving even earlier in 2032, with deeper cuts",
-   "url": "https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "region": "US",
-   "official": false,
-   "published": "2026-12-22T19:13:00Z",
-   "summary": "Benefits would be cut by 25%, or more than $500 a month, new forecast shows",
+   "published": "2026-12-22T19:24:37Z",
+   "summary": "Utah and Pennsylvania sue maker of online game, saying children have been exploited and parents deceived The federal government and two more states have sued the maker of the popular online game Roblox, saying children and teens have been e",
    "categories": [
     "Markets"
    ]
@@ -352,18 +1731,6 @@
    ]
   },
   {
-   "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
-   "url": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
-   "source": "CNBC International",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-22T18:44:50Z",
-   "summary": "Sen. Jack Reed, D-R.I., who will chair the Senate Armed Services Committee next Congress, has called Defense Secretary Pete Hegseth to testify in January.",
-   "categories": [
-    "Geopolitics & trade"
-   ]
-  },
-  {
    "title": "AI agents are pursuing their own goals. By the time we pull the plug, it may be too late | Garrison Lovely",
    "url": "https://www.theguardian.com/commentisfree/2026/dec/22/ai-agents-openai-wedding-planner",
    "source": "The Guardian",
@@ -373,30 +1740,6 @@
    "summary": "AI companies are recklessly unleashing experimental AIs on to the public, with no regard for the consequences Why would machines ever want to take over the world? They might do what they’re told in an unintended way, like the fabled AI “pap",
    "categories": [
     "Markets"
-   ]
-  },
-  {
-   "title": "Machines aren’t out of control right now, humans are",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/17/artificial-intelligence-tech-executives",
-   "source": "The Guardian",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-22T18:28:33Z",
-   "summary": "If we can’t rein in corporate executives, we won’t be able to rein in their technology Welcome back to How We Win , a Guardian opinion series with bold ideas for America’s political future. Today’s edition was written by Rashad Robinson , a",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "The Guardian view on Javier Milei’s recession: the familiar failures of free-market fundamentalism | Editorial",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/22/the-guardian-view-on-javier-mileis-recession-the-familiar-failures-of-free-market-fundamentalism",
-   "source": "The Guardian",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-22T18:25:10Z",
-   "summary": "The far-right president promised Argentina would be the freest country in the world. Three years on, its economic fortunes depend on decisions taken in Washington Has Donald Trump’s favourite president just slashed his way into recession? I",
-   "categories": [
-    "Inflation & growth"
    ]
   },
   {
@@ -424,18 +1767,6 @@
    ]
   },
   {
-   "title": "Tough new rules for water firms could blow £4bn hole in public finances, No 10 told",
-   "url": "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
-   "source": "The Guardian",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-22T18:00:09Z",
-   "summary": "Exclusive: Treasury warns liabilities for England and Wales’s water sector will be added to government balance sheet Greater state control of water companies and tough new rules are likely to blow a £4bn hole in the public finances, the Gua",
-   "categories": [
-    "Central banks & rates"
-   ]
-  },
-  {
    "title": "Trade deals, better connectivity can boost UP's agri exports: Singh",
    "url": "https://www.business-standard.com/specials/bs-events/trade-deals-better-connectivity-can-boost-up-s-agri-exports-singh-126122200905_1.html",
    "source": "Business Standard",
@@ -445,1236 +1776,6 @@
    "summary": "Singh said the trade pacts have opened immense possibilities for the state's agriculture sector, women's self-help groups and micro, small and medium enterprises (MSMEs)",
    "categories": [
     "Markets"
-   ]
-  },
-  {
-   "title": "'Infra expansion, robust law & order prerequisites for development'",
-   "url": "https://www.business-standard.com/specials/bs-events/infra-expansion-robust-law-order-prerequisites-for-development-126122201010_1.html",
-   "source": "Business Standard",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-22T17:38:51Z",
-   "summary": "Pathak said Uttar Pradesh was preparing to introduce advanced multi-organ healthcare facilities, moving beyond the tertiary-care facilities currently available in the country",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "FTAs will open up new global mkts for MSMEs: Deputy CM Keshav Prasad Maurya",
-   "url": "https://www.business-standard.com/specials/bs-events/ftas-will-open-up-new-global-mkts-for-msmes-deputy-cm-keshav-prasad-maurya-126122200824_1.html",
-   "source": "Business Standard",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-22T17:35:59Z",
-   "summary": "Maurya said the FTAs were expected to benefit UP more than any other state, given its large manufacturing and entrepreneurial base",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Odisha clears 37 projects worth ₹84,614 crore, bets big on emerging sectors",
-   "url": "https://www.business-standard.com/economy/news/odisha-clears-37-projects-worth-84-614-crore-bets-big-on-emerging-sectors-126122201577_1.html",
-   "source": "Business Standard",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-22T17:26:21Z",
-   "summary": "Chief Minister Mohan Charan Majhi said Odisha approved 81 projects in 2026, with proposed investments of over ₹5.04 trillion and employment potential of 154,000 across 22 districts",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
-   "url": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
-   "source": "CNBC International",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-22T17:22:19Z",
-   "summary": "Cyberattacks and sabotage push NATO allies to study the Nordic “total defense” model, based on cooperation, resilience and long-term preparation.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "State Government Securities - Full Auction Result",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64238",
-   "source": "RBI",
-   "region": "India",
-   "official": true,
-   "published": "2026-12-22T17:00:00Z",
-   "summary": "The result of the auction of State Government Securities held on December 22, 2026 is as under: (Amount in ₹ Crore) ASSAM SGS 2036 * ASSAM SGS 2046 BIHAR SGS 2035 BIHAR SGS 2041 Notified Amount 700 800 2000 1600 Tenor Re-issue of 7.66% ASSA",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Christmas squishy gift warning after 1.3m toys barred in UK over health risks",
-   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/22/christmas-squishy-gift-warning-toys-health-risks-uk",
-   "source": "The Guardian",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-22T16:42:22Z",
-   "summary": "Shoppers urged to buy from high street retailers as council seizes products containing cancer-causing chemicals Families are being urged to buy squishies, one of this year’s most popular children’s gifts, from reputable brands and high stre",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Great Nicobar Port project cost more than doubles to ₹1.06 trillion: Govt",
-   "url": "https://www.business-standard.com/economy/news/great-nicobar-port-project-cost-more-than-doubles-to-1-06-trillion-govt-126122201496_1.html",
-   "source": "Business Standard",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-22T16:34:24Z",
-   "summary": "The proposed container transhipment terminal in Galathea Bay is expected to be operational by June 2033, with the government planning to begin work on Phase I by 2028",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
-   "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
-   "source": "CNBC International",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-22T16:32:32Z",
-   "summary": "After spending tens of billions of dollars to build up a cloud portfolio, SAP is now opening its wallet in an attempt to play a bigger role in AI.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "‘Otherwise you’ll get replaced’: how AI is forcing entry-level workers to ‘seniorize’",
-   "url": "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
-   "source": "The Guardian",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-22T16:00:07Z",
-   "summary": "Employers raise the bar for junior hires, who are taking on higher-level work as AI absorbs routine tasks Michael Wood, a 21-year-old software engineer, can’t remember the last time he coded a computer program by hand. He and other young en",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Result of Yield/Price Based Auction of State Government Securities",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64237",
-   "source": "RBI",
-   "region": "India",
-   "official": true,
-   "published": "2026-12-22T15:50:00Z",
-   "summary": "Sr. No State/UT Amount to be raised (₹ Crore) Amount Accepted (₹ Crore) Cut off Price (₹)/ Yield (%) Tenor (Year) 1. Assam* 700 648.045 97.77/7.9996 Re-issue of 7.66% Assam SGS 2036, issued on June 17, 2026 800 800 97.57/8.0787 Re-issue of",
-   "categories": [
-    "Central banks & rates"
-   ]
-  },
-  {
-   "title": "RBI Issues Amendment Directions harmonising and consolidating Control Functions",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64236",
-   "source": "RBI",
-   "region": "India",
-   "official": true,
-   "published": "2026-12-22T15:35:00Z",
-   "summary": "The Reserve Bank of India had issued the Draft Directions harmonising and consolidating instructions on Control Functions, applicable to all regulated entities, on June 10, 2026, inviting feedback from regulated entities, members of public",
-   "categories": [
-    "Central banks & rates",
-    "India"
-   ]
-  },
-  {
-   "title": "Christmas tree indicator points to cautious consumer spending",
-   "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-   "source": "CNBC Finance",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-22T15:27:35Z",
-   "summary": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "MPs call in Royal Mail bosses to address ‘national scandal’ of very late deliveries",
-   "url": "https://www.theguardian.com/business/2026/dec/22/mps-call-in-royal-mail-bosses-to-address-national-scandal-of-very-late-deliveries",
-   "source": "The Guardian",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-22T15:12:44Z",
-   "summary": "Delays of up to five weeks to receive post reported despite company being repeatedly fined and told to improve Royal Mail bosses are being summoned before MPs to address a “national scandal” that is leaving some people waiting five weeks to",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Festive 1p supermarket veg sale causes farmer fury",
-   "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-22T15:02:11Z",
-   "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
-   "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
-   "source": "CNBC International",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-22T14:59:50Z",
-   "summary": "The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump's authority to launch further strikes on Iran.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-   "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
-   "source": "CNBC International",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-22T14:56:38Z",
-   "summary": "Trump Account holders have started to receive the first widespread distribution of SpaceX shares.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "A tariff reset for Bharat’s farms: Turning relief into export opportunity",
-   "url": "https://economictimes.indiatimes.com/news/economy/agriculture/a-tariff-reset-for-bharats-farms-turning-relief-into-export-opportunity/articleshow/136955105.cms",
-   "source": "ET Economy",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-22T14:46:28Z",
-   "summary": "The trade agreements offer relief from tariff-related uncertainty, restore a measure of competitiveness for Indian exporters",
-   "categories": [
-    "Geopolitics & trade",
-    "India"
-   ]
-  },
-  {
-   "title": "China and EU criticise US move to restrict AI chip exports",
-   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-22T14:38:28Z",
-   "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "US stocks fall as chip export bill revives AI trade concerns, Nasdaq drops 1.4%",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sp-500-nasdaq-open-lower-as-chip-export-control-bill-hits-ai-trade/articleshow/136955047.cms",
-   "source": "ET Markets",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-22T14:36:47Z",
-   "summary": "Wall Street stocks fall as fresh US chip export restrictions revive concerns over the AI trade. Nvidia, AMD and Broadcom lead semiconductor losses, dragging the Nasdaq down 1.4%. Investors also assess weaker consumer confidence data and awa",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Sebi to probe SpiceJet auditors resignation, Chairman Tuhin Kanta Pandey says",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-to-probe-spicejet-auditors-resignation-chairman-tuhin-kanta-pandey-says/articleshow/136955039.cms",
-   "source": "ET Markets",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-22T14:35:20Z",
-   "summary": "India's market regulator, SEBI, is investigating the resignation of SpiceJet's auditors, who said they struggled to obtain sufficient evidence. The watchdog is also reviewing the airline's accounts, financial results, and use of company fun",
-   "categories": [
-    "India",
-    "Regulation"
-   ]
-  },
-  {
-   "title": "Moment Space X launches and catches rocket booster from mid-air - video",
-   "url": "https://www.theguardian.com/us-news/video/2026/dec/22/moment-space-x-launches-and-catches-rocket-booster-from-mid-air-video",
-   "source": "The Guardian",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-22T13:43:20Z",
-   "summary": "Space X successfully caught the first-stage Starship rocket booster, as the company hopes to pull off a historic 'double catch' mission. Last month, Elon Musk’s aerospace company successfully caught Starship, but the booster ended up in pie",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
-   "url": "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html",
-   "source": "CNBC International",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-22T13:12:44Z",
-   "summary": "Two decades, 78 surveys and more than 64,000 interviews. Here’s the story they tell about the country.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Waterstones owner said to be weighing up £1.5bn bid for Vue cinema chain",
-   "url": "https://www.theguardian.com/business/2026/dec/22/elliott-advisors-hedge-fund-investment-vue-cinema",
-   "source": "The Guardian",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-22T13:08:12Z",
-   "summary": "US investor Elliott Advisors is reported to have sought financial advisers to explore potential sale or stock market flotation Elliott Advisors, the investor behind Waterstones, is believed to be weighing a £1.5bn bid for the cinema chain V",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "US Stock Market Highlights: Nasdaq falls over 1% on chip-export curbs, Nvidia downgrade",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-nvidia-intel-broadcom-amd-micron-microsoft-apple-meta-us-stock-market-today-chip-stocks-export-controls-ai-trade-pce-inflation-data-federal-reserve-interest-rates-treasury-yields-wall-street-news-22nd-december-2026/liveblog/136952917.cms",
-   "source": "ET Markets",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-22T13:06:47Z",
-   "summary": "",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Wessex Water faces prosecution over alleged illegal sewage discharges",
-   "url": "https://www.theguardian.com/environment/2026/dec/22/wessex-water-prosecution-alleged-sewage-discharges",
-   "source": "The Guardian",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-22T13:02:28Z",
-   "summary": "Case is the first to come from criminal investigation into suspected widespread sewage dumping by water firms The Environment Agency is prosecuting Wessex Water for alleged illegal sewage discharges, in the first case arising from a crimina",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Icra raises FY27 power demand growth forecast to 10-11% amid El Nino risk",
-   "url": "https://www.business-standard.com/economy/news/icra-raises-fy27-power-demand-growth-forecast-to-10-11-amid-el-nino-risk-126122201082_1.html",
-   "source": "Business Standard",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-22T13:01:21Z",
-   "summary": "Icra raised its FY27 electricity demand growth forecast from 8.5 per cent, citing the potential impact of a Super El Niño, lower reservoir levels and sustained industrial activity",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Waaree Energies among 11 stocks that hit 52-week lows and slipped up to 22% in a month",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/waaree-energies-among-11-stocks-that-hit-52-week-lows-and-slipped-up-to-22-in-a-month/slideshow/136952209.cms",
-   "source": "ET Markets",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-22T12:37:44Z",
-   "summary": "Eleven BSE 200 stocks touched fresh 52-week lows as Sensex plunged 446 points to 82,831. Ambuja Cements, Waaree Energies, Suzlon Energy and Jio Financial Services featured among the stocks facing sustained selling pressure and significant m",
-   "categories": [
-    "Markets",
-    "India"
-   ]
-  },
-  {
-   "title": "BSE, NSE trading holidays 2027: Markets to be shut on 10 weekdays; check full list",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/bse-nse-trading-holidays-2027-markets-to-be-shut-on-10-weekdays-check-full-list/slideshow/136951804.cms",
-   "source": "ET Markets",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-22T12:29:02Z",
-   "summary": "BSE has announced its 2027 trading holiday calendar, with equity and derivatives markets closed on 10 weekdays. March and April see multiple closures, while Diwali Laxmi Pujan falls on October 29, with a special Muhurat trading session.",
-   "categories": [
-    "Markets",
-    "India"
-   ]
-  },
-  {
-   "title": "India and Bhutan discuss joint power transmission plan extending to 2040",
-   "url": "https://www.business-standard.com/economy/news/india-and-bhutan-discuss-joint-power-transmission-plan-extending-to-2040-126122200978_1.html",
-   "source": "Business Standard",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-22T12:17:51Z",
-   "summary": "India and Bhutan are discussing a joint transmission plan to build an integrated South Asian electricity market, strengthen cross-border grid connectivity and boost power trade",
-   "categories": [
-    "India"
-   ]
-  },
-  {
-   "title": "GST evasion cases hit five-year high in FY26 at 5,266, involving ₹40,449 crore; Infosys, NHAI among companies named",
-   "url": "https://www.livemint.com/economy/gst-evasion-cases-hit-five-year-high-in-fy26-at-5-266-involving-rs-40-449-crore-infosys-nhai-among-companies-named-11797938980834.html",
-   "source": "Mint Economy",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-22T12:03:19Z",
-   "summary": "In a written reply to a question in the Rajya Sabha, Minister of State for Finance Pankaj Chaudhary provided details of GST evasion cases booked against corporate entities over the five financial years from FY22 to FY26, along with the name",
-   "categories": [
-    "India"
-   ]
-  },
-  {
-   "title": "Gold poised for worst year since 2013 and first annual fall in four years",
-   "url": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
-   "source": "The Guardian",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-22T12:00:04Z",
-   "summary": "Often regarded as safe haven against inflation and political turmoil, the metal is down almost 17% since 1 January Gold is poised to suffer its worst year since 2013 after a bruising 12 months for the precious metal. Often billed as a safe",
-   "categories": [
-    "Inflation & growth",
-    "Commodities & energy"
-   ]
-  },
-  {
-   "title": "Roblox sued for 'empty promises' over child safety",
-   "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-22T11:56:42Z",
-   "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-   "categories": [
-    "Corporate & deals"
-   ]
-  },
-  {
-   "title": "UK borrows less than expected in November as debt interest rates fall",
-   "url": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
-   "source": "The Guardian",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-22T11:53:39Z",
-   "summary": "ONS reports figure of £8.7bn for last month, much lower than £10.2bn forecast by City economists The UK government borrowed £8.7bn in November, lower than expected, after a fall in global interest rates and lower debt payments covering the",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Centre collected Rs 3.33 lakh crore in excise on fuel in FY26",
-   "url": "https://economictimes.indiatimes.com/news/economy/finance/centre-collected-rs-3-33-lakh-crore-in-excise-on-fuel-in-fy26/articleshow/136948739.cms",
-   "source": "ET Economy",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-22T10:55:39Z",
-   "summary": "Petroleum excise collections rose 14 per cent to Rs 3.33 lakh crore during 2025-26 overall. This compared with Rs 2.92 lakh crore previously, while average Indian crude basket prices fell to USD 70.99 per barrel. Parliament also received cu",
-   "categories": [
-    "Commodities & energy",
-    "India"
-   ]
-  },
-  {
-   "title": "Rupee logs 5th straight session of loss, slips 39 paise to 92.79 as Brent spikes, firm dollar weighs",
-   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-5th-straight-session-of-loss-slips-39-paise-to-92-79-as-brent-spikes-firm-dollar-weighs/articleshow/136948753.cms",
-   "source": "ET Markets",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-22T10:52:05Z",
-   "summary": "Pressure from global markets, a firmer dollar and rising oil prices pushed the rupee down 39 paise to 92.79 against the dollar on Tuesday, extending its losing streak to five sessions. After opening at 92.42, it reached 92.80 before closing",
-   "categories": [
-    "Currencies",
-    "Commodities & energy",
-    "India"
-   ]
-  },
-  {
-   "title": "UK government borrows less than expected in November",
-   "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-22T10:32:49Z",
-   "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "40% of India's exports may be exempted from US additional tariffs: GTRI",
-   "url": "https://www.business-standard.com/economy/news/40-of-india-s-exports-may-be-exempted-from-us-additional-tariffs-gtri-126122200613_1.html",
-   "source": "Business Standard",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-22T10:23:58Z",
-   "summary": "About 40 per cent of India's exports to the US are expected to be exempted from additional tariffs, while 53 per cent of domestic goods may face an extra 17 per cent duty under the new Section 301 tariff measures, according to a report by t",
-   "categories": [
-    "Geopolitics & trade",
-    "India"
-   ]
-  },
-  {
-   "title": "Samriddhi: Optimising energy mix to push industrial growth, say experts",
-   "url": "https://www.business-standard.com/specials/bs-events/uttar-pradesh-energy-mix-industrial-growth-investment-samriddhi-2026-business-standard-126122200737_1.html",
-   "source": "Business Standard",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-22T10:23:19Z",
-   "summary": "At Business Standard's Samriddhi 2026 roundtable, industry leaders and officials highlighted Uttar Pradesh's energy strategy, infrastructure, policy reforms and MSME financing to drive growth",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Result of the 28-day Variable Rate Repo (VRR) auction held on December 22, 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64235",
-   "source": "RBI",
-   "region": "India",
-   "official": true,
-   "published": "2026-12-22T10:20:00Z",
-   "summary": "Tenor 28-day Notified Amount (in ₹ crore) 1,25,000 Total amount of bids received (in ₹ crore) 51,335 Amount allotted (in ₹ crore) 51,335 Cut off Rate (%) 6.01 Weighted Average Rate (%) 6.01 Partial Allotment Percentage of bids received at c",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
-   "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-22T10:12:07Z",
-   "summary": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "India-US trade deal offers tariff relief to 40% of Indian exports but 53% face Section 301 duties: GTRI",
-   "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-offers-tariff-relief-to-40-of-indian-exports-but-53-face-section-301-duties-gtri/articleshow/136946028.cms",
-   "source": "ET Economy",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-22T09:31:31Z",
-   "summary": "A proposed India-US trade agreement would lower additional tariffs to 17% for covered Indian goods, but, about 53% of exports may face these duties, while 40% would remain exempt. Another seven percent may face separate security duties, whi",
-   "categories": [
-    "Geopolitics & trade",
-    "India"
-   ]
-  },
-  {
-   "title": "Money Market Operations as on December 21, 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64234",
-   "source": "RBI",
-   "region": "India",
-   "official": true,
-   "published": "2026-12-22T09:00:00Z",
-   "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 7,01,226.44 5.98 1.00-8.25 I. Call Money 17,085.06 6.03 4.80-6.20 II. Triparty Repo 4,",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Acko is bringing its IPO to D-Street: 5 key things to know",
-   "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/acko-is-bringing-its-ipo-to-d-street-5-key-things-to-know/slideshow/136945605.cms",
-   "source": "ET Markets",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-22T08:51:56Z",
-   "summary": "Acko's proposed IPO comprises a fresh issue of shares worth Rs 1,250 crore and an offer for sale (OFS) of up to 1.9 crore shares by existing shareholders, according to the draft papers",
-   "categories": [
-    "Markets",
-    "Corporate & deals"
-   ]
-  },
-  {
-   "title": "RBI consults banks on rebuilding FX reserves without hurting rupee, sources say",
-   "url": "https://economictimes.indiatimes.com/news/economy/finance/indias-rbi-consults-banks-on-rebuilding-fx-reserves-without-hurting-rupee-sources-say/articleshow/136944532.cms",
-   "source": "ET Economy",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-22T08:23:56Z",
-   "summary": "The Indian central bank has held discussions with large banks on how it should go about replenishing its FX reserves without unsettling the rupee's recent recovery, four people directly familiar with the talks said.",
-   "categories": [
-    "Central banks & rates",
-    "Currencies",
-    "India"
-   ]
-  },
-  {
-   "title": "Religare picks HAL among 10 names for its 2027 portfolio. Do you own any?",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/religare-picks-hal-among-10-names-for-its-2027-portfolio-do-you-own-any/slideshow/136945098.cms",
-   "source": "ET Markets",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-22T07:58:53Z",
-   "summary": "Religare Broking has named 10 stock picks for 2027, with upside of up to 28% from Monday's close. The brokerage expects the next phase of growth to reward businesses with sustainable earnings.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
-   "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-22T07:28:17Z",
-   "summary": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "India bonds find footing after supply fears trigger selloff",
-   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-find-footing-after-supply-fears-trigger-selloff/articleshow/136941776.cms",
-   "source": "ET Markets",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-22T06:35:06Z",
-   "summary": "Indian government bonds steadied on Tuesday after fiscal concerns drove a selloff in the previous session, though investors remained wary of further borrowing. The government sought parliamentary approval for 1.1 trillion rupees in addition",
-   "categories": [
-    "Markets",
-    "India"
-   ]
-  },
-  {
-   "title": "Alphabet shares rally: How Google's Gemini Helium AI model is changing the game",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/alphabet-shares-rally-how-googles-gemini-helium-ai-model-is-changing-the-game/slideshow/136942485.cms",
-   "source": "ET Markets",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-22T06:23:14Z",
-   "summary": "Google's Gemini Helium scores 55 on Artificial Analysis' Intelligence Index, matching Anthropic's Claude Opus 5.5. However, the cost per task is just $3.80, compared with $11.99 for Claude.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Families to miss out on free Christmas holiday clubs",
-   "url": "https://www.bbc.co.uk/news/articles/cr3wg95qg53eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-22T06:16:27Z",
-   "summary": "Children will also have their first Christmas since the Covid-19 pandemic without holiday free school meal vouchers.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
-   "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-   "source": "CNBC Finance",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-22T05:53:00Z",
-   "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
-   "categories": [
-    "Geopolitics & trade"
-   ]
-  },
-  {
-   "title": "Rupee falls 14 paise to 92.54 against US dollar in early trade",
-   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-14-paise-to-92-54-against-us-dollar-in-early-trade/articleshow/136939276.cms",
-   "source": "ET Markets",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-22T04:33:55Z",
-   "summary": "The rupee fell 14 paise to 92.54 against the dollar on Tuesday as equities weakened, the dollar strengthened and oil remained near USD 90 a barrel. The dollar index reached 106.27 ahead of US PCE data due before Wednesday. Brent traded at U",
-   "categories": [
-    "Markets",
-    "Currencies",
-    "Commodities & energy",
-    "India"
-   ]
-  },
-  {
-   "title": "IT stocks mayhem! Infosys, Wipro, LTM tumble up to 31% in 2026. Check full list before year-end",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/it-stocks-mayhem-infosys-wipro-ltm-tumble-up-to-31-in-2026-check-full-list-before-year-end/slideshow/136939524.cms",
-   "source": "ET Markets",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-22T04:21:01Z",
-   "summary": "The Nifty IT index faced its worst year since the global financial crisis before recovering in the first and second quarters of FY27",
-   "categories": [
-    "Markets",
-    "India"
-   ]
-  },
-  {
-   "title": "India finds trade allies in West to counter China’s dominance",
-   "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-trade-deals-g7-five-eyes-western-countries-us-eu-canada-china-economic-dominance-modi-trade-strategy/articleshow/136937660.cms",
-   "source": "ET Economy",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-22T03:33:41Z",
-   "summary": "For India, trade agreements are becoming tools for both economic growth and strategic resilience. Partnerships with G7 economies and Western nations aim to bring investment, technology, and market access while boosting manufacturing under M",
-   "categories": [
-    "Geopolitics & trade",
-    "India"
-   ]
-  },
-  {
-   "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
-   "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-22T03:30:59Z",
-   "summary": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "US passes bill to ban prediction market bets on death and war",
-   "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-22T02:55:57Z",
-   "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-   "categories": [
-    "Geopolitics & trade"
-   ]
-  },
-  {
-   "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
-   "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
-   "source": "CNBC Economy",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-22T02:48:32Z",
-   "summary": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
-   "url": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-   "source": "CNBC Finance",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-22T01:08:17Z",
-   "summary": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "India's rare-earth magnet race hits red tape, funding snags",
-   "url": "https://www.livemint.com/economy/india-rare-earth-magnet-scheme-irel-kabil-supply-chain-hurdles-11797835381250.html",
-   "source": "Mint Economy",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-22T00:10:43Z",
-   "summary": "India’s rare-earth magnet push faces a raw material setback from the two state-run firms responsible. Mining leases and clearance delays are holding up IREL’s expansion, while funding hurdles hurt Kabil’s overseas plans, threatening to prol",
-   "categories": [
-    "India"
-   ]
-  },
-  {
-   "title": "'They could end up being your boss': The risks and rewards of workplace romances",
-   "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-22T00:01:13Z",
-   "summary": "Many relationships start at work, despite there being a host of emotional and professional risks.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-21T22:46:57Z",
-   "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Capital One to buy Cars.com for about $993 million",
-   "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-   "source": "CNBC Finance",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-21T21:05:55Z",
-   "summary": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
-   "categories": [
-    "Corporate & deals"
-   ]
-  },
-  {
-   "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-   "source": "US Federal Reserve",
-   "region": "US",
-   "official": true,
-   "published": "2026-12-21T21:00:00Z",
-   "summary": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-   "categories": [
-    "Central banks & rates"
-   ]
-  },
-  {
-   "title": "34<sup>th</sup> Meeting of the FSDC Sub-Committee",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64233",
-   "source": "RBI",
-   "region": "India",
-   "official": true,
-   "published": "2026-12-21T19:50:00Z",
-   "summary": "A meeting of the Sub-Committee of the Financial Stability and Development Council (FSDC-SC) was held today at the Reserve Bank of India, Mumbai. Shri Sanjay Malhotra, Governor, Reserve Bank of India, chaired the meeting. The Sub-Committee r",
-   "categories": [
-    "India"
-   ]
-  },
-  {
-   "title": "RBI to conduct 28-day Variable Rate Repo (VRR) auction under LAF on December 22, 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64232",
-   "source": "RBI",
-   "region": "India",
-   "official": true,
-   "published": "2026-12-21T19:10:00Z",
-   "summary": "On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Tuesday, December 22, 2026, as under: Sl. No. Notified Amount (₹ crore) Tenor (day) Window Timing Date of Reversa",
-   "categories": [
-    "Central banks & rates",
-    "India"
-   ]
-  },
-  {
-   "title": "GST bills introduced in Lok Sabha: What are the three proposed laws and what do they seek to change?",
-   "url": "https://www.livemint.com/economy/gst-bills-introduced-in-lok-sabha-what-are-the-three-proposed-laws-and-what-do-they-seek-to-change-11797874438829.html",
-   "source": "Mint Economy",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-21T18:09:56Z",
-   "summary": "The proposed amendments will come into effect from April 1, 2027, after Parliament passes the bills and the necessary implementation steps are completed. States will also have to pass corresponding amendments in their respective legislature",
-   "categories": [
-    "India"
-   ]
-  },
-  {
-   "title": "Auction of Government of India Dated Securities",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64231",
-   "source": "RBI",
-   "region": "India",
-   "official": true,
-   "published": "2026-12-21T17:55:00Z",
-   "summary": "Government of India (GoI) has announced the sale (re-issue) of four dated securities for a notified amount of ₹33,000 crore as per the following details: Sr No Security Date of Repayment Notified Amount (₹ Crore) GoI specific Notification A",
-   "categories": [
-    "India"
-   ]
-  },
-  {
-   "title": "RBI issues Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64230",
-   "source": "RBI",
-   "region": "India",
-   "official": true,
-   "published": "2026-12-21T17:40:00Z",
-   "summary": "The Reserve Bank of India issued the draft Master Direction - Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026 on June 25, 2026 , consolidating extant instructions for undertaking secondary mar",
-   "categories": [
-    "Central banks & rates",
-    "India"
-   ]
-  },
-  {
-   "title": "Govt seeks Parliament nod for extra net spending of ₹1.10 trillion in FY27",
-   "url": "https://www.livemint.com/economy/supplementary-demands-grants-govt-seeks-parliament-nod-extra-net-spending-1-10-trillion-fy27-11797857698002.html",
-   "source": "Mint Economy",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-21T14:47:19Z",
-   "summary": "The higher subsidy requirement follows the West Asia crisis, which erupted on 28 February after the FY27 Budget was presented, pushing up global energy prices and raising India's crude oil and fertiliser import costs.",
-   "categories": [
-    "Commodities & energy",
-    "India"
-   ]
-  },
-  {
-   "title": "India’s US, EU and Canada trade deals open $1 trillion market for exporters, says Piyush Goyal",
-   "url": "https://www.livemint.com/economy/indias-us-eu-and-canada-trade-deals-open-1-trillion-market-for-exporters-says-piyush-goyal-11797854910257.html",
-   "source": "Mint Economy",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-21T14:38:57Z",
-   "summary": "The agreements offer preferential access for labour-intensive sectors, including textiles, leather, footwear and marine products, while targeting higher exports, investment and job creation.",
-   "categories": [
-    "India"
-   ]
-  },
-  {
-   "title": "Core sector growth slows to 4.5% in November as output of fertilizer and cement contracts",
-   "url": "https://www.livemint.com/economy/core-sector-growth-slows-in-november-fertilizer-cement-output-crude-oil-11797854647354.html",
-   "source": "Mint Economy",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-21T12:19:28Z",
-   "summary": "The index of core industries, which tracks output across nine infrastructure sectors, had recorded growth of 3.5% in November 2025",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
-   "source": "ECB",
-   "region": "Europe",
-   "official": true,
-   "published": "2026-12-21T11:00:00Z",
-   "summary": "",
-   "categories": [
-    "Central banks & rates"
-   ]
-  },
-  {
-   "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
-   "source": "ECB",
-   "region": "Europe",
-   "official": true,
-   "published": "2026-12-21T11:00:00Z",
-   "summary": "",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "FM Sitharaman tables three GST amendment bills in Lok Sabha to simplify tax compliance",
-   "url": "https://economictimes.indiatimes.com/news/economy/policy/fm-sitharaman-tables-three-gst-amendment-bills-in-lok-sabha-to-simplify-tax-compliance/articleshow/136916253.cms",
-   "source": "ET Economy",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-21T08:52:48Z",
-   "summary": "Finance Minister Nirmala Sitharaman on Monday tabled three GST amendment Bills in the Lok Sabha, following recommendations made by the GST Council at its October meeting. The proposed changes focus on simplifying tax compliance, easing proc",
-   "categories": [
-    "India",
-    "Regulation"
-   ]
-  },
-  {
-   "title": "Recent trade deals open up half the world economy for Indian businesses: Prime Minister Modi",
-   "url": "https://www.livemint.com/economy/recent-trade-deals-open-up-half-the-world-economy-for-indian-businesses-pm-modi-11797839115165.html",
-   "source": "Mint Economy",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-21T08:32:16Z",
-   "summary": "India has made three major trade announcements in less than a week this month: the conclusion of FTA negotiations with Canada, the interim deal with the US, and the signing of the FTA with the European Union (EU).",
-   "categories": [
-    "India"
-   ]
-  },
-  {
-   "title": "‘From every district of India to every corner of the world’: PM Modi says trade deals are about aspirations of people",
-   "url": "https://www.livemint.com/economy/from-every-district-of-india-to-every-corner-of-the-world-pm-modi-says-trade-deals-are-about-aspirations-of-people-11797840810049.html",
-   "source": "Mint Economy",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-21T08:27:31Z",
-   "summary": "Prime Minister Narendra Modi said India’s recent trade agreements will expand global market access and create opportunities for businesses, farmers, workers, artisans and young people. He urged citizens to focus on quality and make Indian p",
-   "categories": [
-    "India"
-   ]
-  },
-  {
-   "title": "Mumbai civic body BMC eyes foreign bonds to fund infrastructure push",
-   "url": "https://economictimes.indiatimes.com/news/economy/infrastructure/mumbai-civic-body-bmc-eyes-foreign-bonds-to-fund-infrastructure-push/articleshow/136908213.cms",
-   "source": "ET Economy",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-21T02:03:48Z",
-   "summary": "Mumbai’s Brihanmumbai Municipal Corporation is considering borrowing in foreign currencies and using infrastructure trusts to finance infrastructure projects. Commissioner Ashwini Bhide said offshore fundraising would come later, potentiall",
-   "categories": [
-    "India"
-   ]
-  },
-  {
-   "title": "The customs thicket is next on India's chopping block",
-   "url": "https://www.livemint.com/economy/india-customs-duty-rationalization-union-budget-slabs-manufacturing-11797753690746.html",
-   "source": "Mint Economy",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-21T00:31:00Z",
-   "summary": "The budget may simplify customs duties by grouping imports into inputs, intermediate goods and finished products, with the lowest rates for inputs and highest for finished goods. The proposal aims to reduce manufacturing costs, encourage do",
-   "categories": [
-    "India"
-   ]
-  },
-  {
-   "title": "Green hydrogen hits a buyers' block, producers seek govt support",
-   "url": "https://www.livemint.com/economy/green-hydrogen-demand-refinery-steel-fertilizer-budget-nghm-11797748124639.html",
-   "source": "Mint Economy",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-21T00:30:10Z",
-   "summary": "India’s ₹19,744-crore green hydrogen push is running into a demand problem. With the clean fuel still far more expensive than conventional hydrogen and projects stalling, producers want the government to incentivise industrial buyers or mak",
-   "categories": [
-    "India"
-   ]
-  },
-  {
-   "title": "Philip R. Lane: The December 2026 monetary policy decision",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
-   "source": "ECB",
-   "region": "Europe",
-   "official": true,
-   "published": "2026-12-21T00:00:00Z",
-   "summary": "",
-   "categories": [
-    "Central banks & rates"
-   ]
-  },
-  {
-   "title": "India to host global FIU meet in February",
-   "url": "https://economictimes.indiatimes.com/news/economy/finance/india-to-host-global-fiu-meet-in-february/articleshow/136904449.cms",
-   "source": "ET Economy",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-20T19:41:42Z",
-   "summary": "India will host a global meeting of over 180 financial intelligence units in New Delhi in February 2027. The Egmont Group meetings will take place at Yashobhoomi, Dwarka, from February 8 to 11. Participants will discuss emerging issues and",
-   "categories": [
-    "India"
-   ]
-  },
-  {
-   "title": "US witnesses first net migration loss in over 70 years: What are possible economic consequences?",
-   "url": "https://www.livemint.com/economy/us-witnesses-first-net-migration-loss-in-over-70-years-what-are-the-possible-economic-consequences-11797788738222.html",
-   "source": "Mint Economy",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-20T18:18:24Z",
-   "summary": "The US recorded net migration loss for first time in 72 years, with 28,344 more people leaving than arriving between mid-2025 and mid-2026. Experts warn that immigration restrictions, low birth rates and an ageing population could slow econ",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Budget 2027: Mohandas Pai says 75% of Indian jobs pay below ₹25,000; urges FM to focus on employment",
-   "url": "https://www.livemint.com/economy/budget-2027-mohandas-pai-says-75-of-indian-jobs-pay-below-rs-25-000-urges-fm-to-focus-on-employment-11797770232894.html",
-   "source": "Mint Economy",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-20T12:49:21Z",
-   "summary": "TV Mohandas Pai says India’s Union Budget should prioritize job creation, higher minimum wages in major cities and investment in Uttar Pradesh and Bihar. He also called for incentives to create jobs in the country’s poorest districts, citin",
-   "categories": [
-    "India"
-   ]
-  },
-  {
-   "title": "India-EU FTA safeguards apple growers, opens European market for Indian farm products",
-   "url": "https://economictimes.indiatimes.com/news/economy/agriculture/india-eu-fta-safeguards-apple-growers-opens-european-market-for-indian-farm-products/articleshow/136893769.cms",
-   "source": "ET Economy",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-20T10:21:11Z",
-   "summary": "India and the EU signed an agreement limiting European apple imports through quotas and safeguards. Imports capped at 50,000 tonnes face 20 per cent duty and Rs 80 minimum price. Quotas will reach 100,000 tonnes in ten years, against domest",
-   "categories": [
-    "India"
-   ]
-  },
-  {
-   "title": "Exports to FTA partner countries could grow by $162 billion, add 90 million jobs: CII",
-   "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/exports-to-fta-partner-countries-could-grow-by-162-billion-add-90-million-jobs-cii/articleshow/136890280.cms",
-   "source": "ET Economy",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-20T05:47:08Z",
-   "summary": "India's merchandise exports to major developed economies could increase by $162 billion to around $350 billion following the implementation of Free Trade Agreements (FTAs), according to a Confederation of Indian Industry (CII) analysis. The",
-   "categories": [
-    "India"
-   ]
-  },
-  {
-   "title": "Foodgrain output loss estimated at 38 million tonnes; Maharashtra sees over 40% of crop loss value: SBI Research",
-   "url": "https://economictimes.indiatimes.com/news/economy/agriculture/foodgrain-output-loss-estimated-at-38-million-tonnes-maharashtra-sees-over-40-of-crop-loss-value-sbi-research/articleshow/136890085.cms",
-   "source": "ET Economy",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-20T05:32:34Z",
-   "summary": "SBI Research estimates 38 million tonnes in foodgrain losses, including 29 million tonnes during rabi. A weak monsoon and El Niño conditions may reduce crop output during the winter months. Maharashtra may suffer 11.6 million tonnes of rabi",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "RBI likely to hold rates steady until Union Budget, shift stance to neutral: SBI Research",
-   "url": "https://economictimes.indiatimes.com/news/economy/finance/rbi-likely-to-hold-rates-steady-until-union-budget-shift-stance-to-neutral-sbi-research/articleshow/136871424.cms",
-   "source": "ET Economy",
-   "region": "India",
-   "official": false,
-   "published": "2026-12-19T07:26:58Z",
-   "summary": "SBI Research expects RBI to pause action until Union Budget 2027-28 while assessing rate hikes. It expects RBI to shift from calibrated tightening to neutral before considering further monetary measures. December's hike doubled October's in",
-   "categories": [
-    "Central banks & rates",
-    "India"
-   ]
-  },
-  {
-   "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-   "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-   "source": "CNBC Finance",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-19T04:28:46Z",
-   "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-   "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-   "source": "CNBC Finance",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-18T22:43:03Z",
-   "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "SEBI order for compliance - Release Order dated December 22, 2026 issued under RC No. 4048 of 2021 drawn against Shankeshwar Metals Private Limited in the matter of Presha Metallurgical Limited",
-   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-dated-december-22-2026-issued-under-rc-no-4048-of-2021-drawn-against-shankeshwar-metals-private-limited-in-the-matter-of-presha-metallurgical-limited_106427.html",
-   "source": "SEBI",
-   "region": "India",
-   "official": true,
-   "published": null,
-   "summary": "SEBI order for compliance - Release Order dated December 22, 2026 issued under RC No. 4048 of 2021 drawn against Shankeshwar Metals Private Limited in the matter of Presha Metallurgical Limited",
-   "categories": [
-    "Commodities & energy",
-    "India",
-    "Regulation"
-   ]
-  },
-  {
-   "title": "SEBI Order for Compliance – Completion Order for Recovery Certificate No.7752 of 2024 against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
-   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-7752-of-2024-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106425.html",
-   "source": "SEBI",
-   "region": "India",
-   "official": true,
-   "published": null,
-   "summary": "SEBI Order for Compliance – Completion Order for Recovery Certificate No.7752 of 2024 against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
-   "categories": [
-    "India",
-    "Regulation"
-   ]
-  },
-  {
-   "title": "Key decisions taken in the SEBI Board Meeting dated 22nd December, 2026",
-   "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/key-decisions-taken-in-the-sebi-board-meeting-dated-22nd-december-2026_106422.html",
-   "source": "SEBI",
-   "region": "India",
-   "official": true,
-   "published": null,
-   "summary": "Key decisions taken in the SEBI Board Meeting dated 22nd December, 2026",
-   "categories": [
-    "India",
-    "Regulation"
-   ]
-  },
-  {
-   "title": "Adjudication Order in the matter of inspection of SMC Global Securities Limited",
-   "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/adjudication-order-in-the-matter-of-inspection-of-smc-global-securities-limited_106417.html",
-   "source": "SEBI",
-   "region": "India",
-   "official": true,
-   "published": null,
-   "summary": "Adjudication Order in the matter of inspection of SMC Global Securities Limited",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Appeal No. 7205 of 2026 filed by Nitin Goel",
-   "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7205-of-2026-filed-by-nitin-goel_106401.html",
-   "source": "SEBI",
-   "region": "India",
-   "official": true,
-   "published": null,
-   "summary": "Appeal No. 7205 of 2026 filed by Nitin Goel",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Appeal No. 7204 of 2026 filed by Dharmesh Mukesh Sarwan",
-   "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7204-of-2026-filed-by-dharmesh-mukesh-sarwan_106399.html",
-   "source": "SEBI",
-   "region": "India",
-   "official": true,
-   "published": null,
-   "summary": "Appeal No. 7204 of 2026 filed by Dharmesh Mukesh Sarwan",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Appeal No. 7203 of 2026 filed by Utkarsh Chheda",
-   "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7203-of-2026-filed-by-utkarsh-chheda_106397.html",
-   "source": "SEBI",
-   "region": "India",
-   "official": true,
-   "published": null,
-   "summary": "Appeal No. 7203 of 2026 filed by Utkarsh Chheda",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "General Remittance dated 21.12.2026 against Rajesh Nath (PAN: EDRPR4810K) and Shubham Rai (PAN: DXSPR9776L) [“Defaulters”] in the matter of Unregistered Investment Advisory under Recovery Certificate No. 7544 of 2024",
-   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-dated-21-12-2026-against-rajesh-nath-pan-edrpr4810k-and-shubham-rai-pan-dxspr9776l-defaulters-in-the-matter-of-unregistered-investment-advisory-under-recovery-certificate-_106395.html",
-   "source": "SEBI",
-   "region": "India",
-   "official": true,
-   "published": null,
-   "summary": "General Remittance dated 21.12.2026 against Rajesh Nath (PAN: EDRPR4810K) and Shubham Rai (PAN: DXSPR9776L) [“Defaulters”] in the matter of Unregistered Investment Advisory under Recovery Certificate No. 7544 of 2024",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "General Remittance dated 21.12.2026 against Niranjan D Agarwal (PAN: ADFPA1858G) [“Defaulter”] in the matter of Kalahridhaan Trendz Limited under Recovery Certificate No. 9308 of 2026",
-   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-dated-21-12-2026-against-niranjan-d-agarwal-pan-adfpa1858g-defaulter-in-the-matter-of-kalahridhaan-trendz-limited-under-recovery-certificate-no-9308-of-2026_106393.html",
-   "source": "SEBI",
-   "region": "India",
-   "official": true,
-   "published": null,
-   "summary": "General Remittance dated 21.12.2026 against Niranjan D Agarwal (PAN: ADFPA1858G) [“Defaulter”] in the matter of Kalahridhaan Trendz Limited under Recovery Certificate No. 9308 of 2026",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Cautionary Notice to Public regarding unregulated platforms offering fractional ownerships in real estate",
-   "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/cautionary-notice-to-public-regarding-unregulated-platforms-offering-fractional-ownerships-in-real-estate_106391.html",
-   "source": "SEBI",
-   "region": "India",
-   "official": true,
-   "published": null,
-   "summary": "Cautionary Notice to Public regarding unregulated platforms offering fractional ownerships in real estate",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "General Remittance Order against Kaushtubh Credit and Holdings Pvt Ltd in the matter of Alka India Ltd under Recovery Certificate no.9003 of 2026",
-   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-against-kaushtubh-credit-and-holdings-pvt-ltd-in-the-matter-of-alka-india-ltd-under-recovery-certificate-no-9003-of-2026_106418.html",
-   "source": "SEBI",
-   "region": "India",
-   "official": true,
-   "published": null,
-   "summary": "General Remittance Order against Kaushtubh Credit and Holdings Pvt Ltd in the matter of Alka India Ltd under Recovery Certificate no.9003 of 2026",
-   "categories": [
-    "India"
-   ]
-  },
-  {
-   "title": "Judgment dated 18.12.2026 passed by the Hon’ble SEBI Special Court, Mumbai in SEBI Special Case No. 35 of 2015 – SEBI v Prakash Fotran Softech Ltd and Anr.",
-   "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/judgment-dated-18-12-2026-passed-by-the-hon-ble-sebi-special-court-mumbai-in-sebi-special-case-no-35-of-2015-sebi-v-prakash-fotran-softech-ltd-and-anr-_106403.html",
-   "source": "SEBI",
-   "region": "India",
-   "official": true,
-   "published": null,
-   "summary": "Judgment dated 18.12.2026 passed by the Hon’ble SEBI Special Court, Mumbai in SEBI Special Case No. 35 of 2015 – SEBI v Prakash Fotran Softech Ltd and Anr.",
-   "categories": [
-    "India",
-    "Regulation"
    ]
   }
  ]
