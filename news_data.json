@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T20:13:35Z",
+ "generated": "2026-12-25T22:16:36Z",
  "refresh_seconds": 1800,
  "count": 140,
  "sources_ok": [
@@ -24,6 +24,116 @@
   "Yahoo Finance"
  ],
  "items": [
+  {
+   "title": "Russia stocks higher at close of trade; MOEX Russia Index up 1.08%",
+   "url": "https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-108-5104120",
+   "source": "Investing.com",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-25T21:20:03Z",
+   "summary": "",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Coinbase says bug led to theft of small amount of corporate cash",
+   "url": "https://www.investing.com/news/company-news/coinbase-says-bug-led-to-theft-of-small-amount-of-corporate-cash-5104119",
+   "source": "Investing.com",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-25T21:16:09Z",
+   "summary": "",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
+   "url": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
+   "source": "Investing.com",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-25T21:00:20Z",
+   "summary": "",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Rising chip prices add to inflation and interest rate pressures",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01WXV3NWl2Vnh2dkFYNTdZVXVmTENGRzNUUDg5QTE4Z0FzdENpZ0RxZHFobGlDVkxHd1FrVC0tMzJBSXJTNVVRXzU4M1YxbjA0T0l6TXBHUXZiZ3ZveVp6OFdzYkplbUhzaVBuZW5SVm9mdnZvTkIwYlhaZHVJdXPSAZMBQVVfeXFMTUduVnFvRUZmMWpENFN0QXBJQmhIRzZqNndZQ0ZoNVJCT0haSjVtQmtTRzhPTWZVdE5TRE15eWdWdzVod050Q3J4NDlwcHVpYnhvZGttMFVkeFZxeXFyZXcwSUJ0X0plNnJwRWE3ZG42d19HTFNuWVh0WENpc3FyZHdmeWM1ekQyQTB3VGpkUmJVemtN?oc=5",
+   "source": "Chosunbiz",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-25T21:00:00Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates",
+    "Inflation & growth"
+   ]
+  },
+  {
+   "title": "Coinbase Expects Federal Reserve Interest Rates and Quantum Computing Security to Impact Bitcoin Price in 2027",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMHF2Z2lPaVE3X29lVWc2SVAyMWl5aERCMHhINmlpa0VxdWxsTUpPdW9ZcThXQnlXakZpT2hpb3JSdGtRUkU2ZmhSckFTcUowNDJDeGlLd3V2a05COGVYUWVfdDctbFI2U3NOQ3ZsWjhXOUxKQmR1WkZteWpNMEM1dXFrdlZQaENNRFh2LW96Y01zYXI3R3FMSC1Ccy1RaHp5UnVfOVlxXzRmMzJmQ29GRFcyY0c0T2ozQ2wzNUh2T09NcDJpWEhlN0x3UzQ0WGVCMmhmcUpyd1FUcXJTdXBvNG1HNXNsSXhNT05TRXBRTFE?oc=5",
+   "source": "Crowdfund Insider",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-25T20:42:45Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates",
+    "Crypto"
+   ]
+  },
+  {
+   "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+   "url": "https://www.investing.com/news/commodities-news/iranbacked-iraq-militia-says-it-attacked-us-base-in-kuwait-5104115",
+   "source": "Investing.com",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-25T20:36:17Z",
+   "summary": "",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "region": "US",
+   "official": false,
+   "published": "2026-12-25T20:30:00Z",
+   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "Personal incomes rose in November",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRW51UWE2SldQREZzYnd3YkRzYlhsUTVCbF9iQ0pCYXU0b1BINmFuLWs0QVNVcnh2MjhrTFdyTjVvUjdObnRVVHV6bFNHRl9MV0VBUS1qWTdlME13YzZjSlBSWlhsY3JlWHRzTEctOW9ybG1mYWxodXdWZkhOR1VCdnRvcnViSmtsYnpRSFE0dk9RQTk1S1BsVWZB?oc=5",
+   "source": "www.marketplace.org",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-25T20:23:25Z",
+   "summary": "",
+   "categories": [
+    "Markets"
+   ]
+  },
+  {
+   "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+   "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "region": "US",
+   "official": false,
+   "published": "2026-12-25T20:12:00Z",
+   "summary": "“Her employer does not offer any retirement plan.”",
+   "categories": [
+    "Markets"
+   ]
+  },
   {
    "title": "Bitcoin nears $50k as crypto extends Christmas rebound",
    "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071",
@@ -194,42 +304,6 @@
    ]
   },
   {
-   "title": "Israel stocks lower at close of trade; TA 35 down 0.82%",
-   "url": "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-082-5104103",
-   "source": "Investing.com",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-25T15:55:04Z",
-   "summary": "",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Turkey stocks lower at close of trade; BIST 100 down 0.19%",
-   "url": "https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-019-5104101",
-   "source": "Investing.com",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-25T15:30:03Z",
-   "summary": "",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Morocco stocks higher at close of trade; Moroccan All Shares up 0.35%",
-   "url": "https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-035-5104099",
-   "source": "Investing.com",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-25T15:10:03Z",
-   "summary": "",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
    "title": "TN clears 17 projects worth ₹97,060 crore; Parandur airport shelved: Inside CM Vijay's big push to create 40k jobs",
    "url": "https://www.livemint.com/economy/tn-cabinet-clears-17-industrial-projects-worth-rs-97-060-cr-aims-to-create-40k-jobs-parandur-airport-expansion-cancell-11798205398086.html",
    "source": "Mint Economy",
@@ -254,6 +328,18 @@
    ]
   },
   {
+   "title": "China warns of global economic chaos over US chip law",
+   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-25T14:01:20Z",
+   "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+   "categories": [
+    "Geopolitics & trade"
+   ]
+  },
+  {
    "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
    "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
    "source": "MarketWatch",
@@ -263,6 +349,19 @@
    "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
    "categories": [
     "Markets"
+   ]
+  },
+  {
+   "title": "1 FCR to NEAR - Federal Crypto Reserve to NEAR Live Exchange Rate",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1SMjd0QTk4Wm1PT1FLWTVZUE9FTXdUQ29ITTBRbEkzYXYzZTl5cTFlQmZTN0F1VU1FYTcxUTlRX0lndXVKTzhhbG1tYzJxbVc1bE1YTTJfNXdYMXI4aWsyckVrZjMzUS1RZDRhTmZBRDB3bGpWMGhQbVRR?oc=5",
+   "source": "Bleap",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-25T13:29:36Z",
+   "summary": "",
+   "categories": [
+    "Currencies",
+    "Crypto"
    ]
   },
   {
@@ -303,18 +402,6 @@
     "Inflation & growth",
     "Geopolitics & trade",
     "India"
-   ]
-  },
-  {
-   "title": "Russia’s Samolet secures about $2.3 bln debt restructuring deal with banks",
-   "url": "https://www.investing.com/news/company-news/russias-samolet-secures-about-23-bln-debt-restructuring-deal-with-banks-5104089",
-   "source": "Investing.com",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-25T12:48:16Z",
-   "summary": "",
-   "categories": [
-    "Markets"
    ]
   },
   {
@@ -491,20 +578,6 @@
    ]
   },
   {
-   "title": "Silver and gold prices in India under pressure as markets brace for more Fed rate hikes",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOGpHRzhVS05QRnBaeGl2cGhYRVE4UVd6dk5mTFQwNnc2SlN0N3dNUC1MZGFZemIzMmlGejJiRHlDZV92YXBSMU5LYzRLMWZTTm9uTmdwYW1kMmlxN2lib0NPdUlmT20xMlZZbVdnVjE3T1JqTDNyMkduRWVvTXR5X0VXWXZWWUZLY2tEY2FuaEZYYWUzZlZ1NFdVRFpKTng2eHhKSzg5cmZBVXBRMzZVSmgtZl9FWlE4TlBJZ1dldUZhUkI1VGNDcmh4Qk1Zc3E1SjF5bDZpWGE2azZORmVz0gHmAUFVX3lxTFBSdnZwWkhlaWdXZXJoelRsQWk1eFJydk1HTDlTWG5vbFBZYUI5Y2E3Rng2eEFNenUtaTBGaTVYamx6cE1Cd2JnS1JNZnRMcmNvRFhYUVgwSXlrTW4ydktVMjA4MVd6aERYVWZpUTFRZjFRVUJYREFHWTlVUUNQUFpGWHhpeEt6WlhGc2FCbVBHUW1KdnZNc3NuTzN1TnAwYVhFaXN1MW4yRU1KZGg5UTBra1FVcm1ETllVeXJ4TTNidjRFVUFTUWZIOWZnSnhia3hjQXZld0JQN29EcTJUWU9mLVpRR2NB?oc=5",
-   "source": "The Financial Express",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-25T07:54:33Z",
-   "summary": "",
-   "categories": [
-    "Central banks & rates",
-    "Commodities & energy",
-    "India"
-   ]
-  },
-  {
    "title": "Christmas shows 'our fears can be met with hope beyond measure'",
    "url": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Business",
@@ -526,19 +599,6 @@
    "summary": "",
    "categories": [
     "Central banks & rates"
-   ]
-  },
-  {
-   "title": "Is the Fed Fighting Inflation in the Wrong Economy? Bank of America’s Credit Charts Raise an Uncomfortable Question",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZDhaSDk4VnQxMzRQUEpPUV90eVhJSHJ0UWlQUGJ3cEFjdDFDQmxUQXdNOE1Ha2xQWDJOcW1UaF9JZEh2T0dzM1lNOEtudGN5X2EyQWVGOXJVdndKekJWcXVaN2owWEJzM1NHWlJ2Uk5ZaTBqaTBXcGhPekV5Yk9WdFVn?oc=5",
-   "source": "The Dark Side Of The Boom",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-25T06:01:43Z",
-   "summary": "",
-   "categories": [
-    "Central banks & rates",
-    "Inflation & growth"
    ]
   },
   {
@@ -623,6 +683,20 @@
    "summary": "Donald Trump's order to assess American jobs moving overseas comes as India strengthens its position as a global hub for technology, research and business operations",
    "categories": [
     "India"
+   ]
+  },
+  {
+   "title": "S&P, Nasdaq muted as markets brace for inflation data, Fed meeting",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY3ZpdTFNRHVKUWlZZ0wtejVtOVpUdTB3bjZSRWVxYmJ2NnB6Uy1SenlWWE1kQlphVDZmWXhEQnpPVDZYanZPbHdMZ1drZ1hoRUNnZFNzNUp1Y3RJWXdZSGdpazM1Mm5RTEdZb3JTeWVqUWFXTHJhUUhqMndudW9IQW9oc21ORnh6LWlmM2Vtazg1Sks5dnNvc1BDTkRvZThwMUtMeThUN0UybHVhVzZRZ01CMWIzX3R0TVQwctIBwgFBVV95cUxPaWlEN3M4VWNBbUZPYjhRNzFwQkVkVS1HM1g4Qm5TQ29zVkpvcUtFRV9WODVsWkdSbzJUSWpacWJSaWV1b2tCRTBmaGJ2NkRHdVN6Tk15MDBwLS1Sd2s0VkV1TVRWWG55bHhYZ1pfMXlzX1lEeEI5VUlqM2FVMHY5bTIzUFpnUjQ5OGhkOVBtSE9kdm1Ta0VqZklBTGN1ZUJxZ0xRb0lIMm9qdWkxT3ZzNy1rLS1mYm5vMXAtVkVXWHhMdw?oc=5",
+   "source": "bfsi.economictimes.indiatimes.com",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-25T04:52:08Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates",
+    "Inflation & growth",
+    "Markets"
    ]
   },
   {
@@ -816,6 +890,18 @@
    ]
   },
   {
+   "title": "Gold climbs 0.5% but heads for third consecutive weekly loss",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11c1MyWFgzYy1BS1VMVHRvWF9tS25FdmVsMks4UmgtOGJMY0dUajdsYms3QUZ2RW1uY1hOdnZzcUZXYkZYVldQbTNHZkxBb1g1U2VmUEVuWUIySmNYVm5OUFRra01pZFowaE9scHY5czhoS1hleFE?oc=5",
+   "source": "Nation Thailand",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-25T00:45:00Z",
+   "summary": "",
+   "categories": [
+    "Commodities & energy"
+   ]
+  },
+  {
    "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
    "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
    "source": "The Guardian",
@@ -849,18 +935,6 @@
    "summary": "",
    "categories": [
     "Inflation & growth"
-   ]
-  },
-  {
-   "title": "Economists say Fed on track to raise rates in January and March",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObE1kWjY5MzEzVV9HNkRCbS15cXJYa0FpNUdqQ1FoSElGMzZpWlJERHFlYmVXSVNpUkh5eVpqMVJlRVQtOE1KN2VLX0hqdkRCTEJPRGdna1lNTEZneHpFdURvNzZ2Nk9PTkVZT1Y5YUZ1U3N4aDhXQzM0VFpjNFlZY1RFVnlkek8tLTNSbWlYTHYwek5zV0RkX1lheXR1UQ?oc=5",
-   "source": "Yahoo Finance",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-24T21:33:18Z",
-   "summary": "",
-   "categories": [
-    "Central banks & rates"
    ]
   },
   {
@@ -902,6 +976,19 @@
    ]
   },
   {
+   "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
+   "source": "Reuters",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-24T20:36:53Z",
+   "summary": "",
+   "categories": [
+    "Central banks & rates",
+    "Currencies"
+   ]
+  },
+  {
    "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
    "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
    "source": "MarketWatch",
@@ -927,18 +1014,6 @@
    ]
   },
   {
-   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-   "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "region": "US",
-   "official": false,
-   "published": "2026-12-24T19:30:00Z",
-   "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
    "title": "Demand for cash jumps in Canada after cyber-attack warning",
    "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Business",
@@ -946,18 +1021,6 @@
    "official": false,
    "published": "2026-12-24T19:16:27Z",
    "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
-   "url": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "region": "US",
-   "official": false,
-   "published": "2026-12-24T19:08:00Z",
-   "summary": "SpaceX’s big spending is key to revving power stocks once more, according to Jefferies analysts.",
    "categories": [
     "Markets"
    ]
@@ -1155,7 +1218,7 @@
   {
    "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
    "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-   "source": "CNBC Finance",
+   "source": "CNBC International",
    "region": "Global",
    "official": false,
    "published": "2026-12-24T16:34:28Z",
@@ -1608,6 +1671,19 @@
    ]
   },
   {
+   "title": "Yuan leads gains as trade truce lifts mood; dollar holds firm on sticky inflation",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOM2xhTTl0OTFWQTM1enZ3ZVd0TGxudGU0QlNPQkVyWkxISjdTNjBOYl8tZlR0WE80WUVneGtxOHA2OTZURUtoMm1yM1pMSnFxLVBlWFVaZTRzNGlUQ1pET3o1MnFpUkdZOEpDa0JlRjVaeFVZZU9zaHZ0N2lHWWd3a1M4cWtSYVFXbEVPWHFyRlN6WWotM2tlSHVCb3NIYmxIelZmbXFBWmxXd1gtSEZzLXNoaWw3Z1hNT3gyN0RCTTU3NVBudnc?oc=5",
+   "source": "Investing.com India",
+   "region": "Global",
+   "official": false,
+   "published": "2026-12-24T10:31:17Z",
+   "summary": "",
+   "categories": [
+    "Inflation & growth",
+    "Currencies"
+   ]
+  },
+  {
    "title": "Fed’s Biggest Hawks Are Losing Their Votes. That Could Mean Fewer Rate Increases in 2027.",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRnV0VkdJNVU3dTFCNk9rcXd2NVRYLU81Y2pCdzVRWnZkNVVNVlhzUzhJTDRYSGNMTHFHbGtuTXJEaVJ2WXFZOEFYRENSWDdDMjBZMGpuUDNueUtkaG81V0kyVmdUTjJveWZGLUpyd3RqWlNaX05xTG41aEVWblpxNC12TFNpYUl0RXF6NTZCcU8tZlJLZms4VjdaQ201d0xlanZHa1BB?oc=5",
    "source": "Barron's",
@@ -1690,79 +1766,6 @@
    "summary": "",
    "categories": [
     "Commodities & energy"
-   ]
-  },
-  {
-   "title": "U.S. inflation sticky, Washington-Beijing truce extended - What’s moving markets",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdFBEN0FNTDRKMmN3ZzF5TDhzaGZwckxwam1BRmt5amYzS3d3TDhSSFdxWTRnU2pyeGFLN29oZU5NRldwWm5aT3JzN3JsWTItVUdOMzlCa0ZqN3pvTFMwUDBWUHBaZHNib012TFZqYVZQd0M1QjR3TWhNeFBjZWxYaGNONWRtalBUM0d1RWxOdkJqNmlKMzZZU2t5S2NXM1d0VmtCSzVLVmdZamEyc3hwc3pPOE8xWTNJb2h6WlNsdU1kbnFQ?oc=5",
-   "source": "Investing.com",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-24T09:07:36Z",
-   "summary": "",
-   "categories": [
-    "Inflation & growth"
-   ]
-  },
-  {
-   "title": "Money Market Operations as on December 23, 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247",
-   "source": "RBI",
-   "region": "India",
-   "official": true,
-   "published": "2026-12-24T09:00:00Z",
-   "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 6,88,862.41 6.03 4.80-8.25 I. Call Money 13,564.58 6.15 4.80-6.30 II. Triparty Repo 4,",
-   "categories": [
-    "Markets"
-   ]
-  },
-  {
-   "title": "Watch Neuberger Berman 'Optimistic' About US Inflation in 2027",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeTdOZW1SZnNhVDZMblFGTExDY2N2czB6TWU5RmFkZE9UUkYwTlBqY2x4Ml8tc3d0VDZRNnJhVmJ6MTFLS29xV2FVZUx5SzA4amhqdl96QUNiU3N0Q3RTb2Rob0JsMmhwc3lEUi1FRFEtNFhVeE5LVktQVDJDaHZBYkpseHM2WnU2QjZ4SktKdmZDbVBITHh4YzNZRk1lazNGYjdEeE1WTzlad1NUY0E?oc=5",
-   "source": "Bloomberg.com",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-24T08:56:12Z",
-   "summary": "",
-   "categories": [
-    "Inflation & growth"
-   ]
-  },
-  {
-   "title": "US Federal Reserve expected to raise rates in January, March",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUFJ1SVlpWTlaVFAxMXdlUGttWElFTklTb25vWjJSR1JLOUdjcXNEUm5JX1VlbHljTE80NF9UQ3oxT2ZaX2JrY29JaXgxZGtsQWg0b1FCbm1qWjVPU3dVeUdBc1o0bHVfOGdsdW8yLUtadWNNaW5iOG1paXM2YkVDVDR4ODJQZkExZ3MteFVEaE14WkRsdkc0VklxZzFkQTNlZmxxRzRoOTZLVkU?oc=5",
-   "source": "NewsBytes",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-24T08:51:34Z",
-   "summary": "",
-   "categories": [
-    "Central banks & rates"
-   ]
-  },
-  {
-   "title": "US Fed seen raising interest rates twice more in early 2027 as inflation stays elevated",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOV1BXNllXVlFxRG1ncHotMjJYSi1rU0RUa3hzN3FEZi1aU1F0b3Bvbk5JSTRwRUxGeGNaUEFyVGd5TnNsZzVPcXk2T2NOVURucXJLYVcxb2ppQWVXdXVfU2FULXlOVTVQWFBSdV9sUU1OTnlPcVYzNkoyaFB1NzZIcGdGMEU1UEE4LWVuMldPSTVVOXhfRkZvb1RJZzNNWnZycDdZODBhcnRXYjgxVmhHeFNqYkV3c3FCbDk2Y0xjdWRQOTlWQnZPM3dMZjZyYzBObHBtRzB4d0FOTWE2a1B3dzBJZGRKNi1lcUZKa1V0X3FkaGxPTVZF0gH8AUFVX3lxTE5sOW1yaDRfMkZ3aVlveUtxWTl3UFNXNkdWQm9xMXJtRC1kajVhT3NRUXNUOVhsNy13ODRTMlZ6TDlRNWxJNVVlRU5ySVVvZHU3ajVHSFdKMnl5emNvMlZoVlowTEpKb29nM0huV194dEh0SVd2bzNOMzNSN0lYbVA2MXFFbm1QSmNrU3B2THdQWldRd2RyWjR2N1d6aUh1WTl2YTJCLWR2aGdpb2Nuc3VGNGgybU1NdlNFZEQ5OWZyU3dfUjNTWnhmN3pVVkNtQndBa3Z6anBkV29vWkpVRlZOM1JrVGhIbVdybGJYdzI1c0xMVFN0dkhlaC1xZw?oc=5",
-   "source": "The Economic Times",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-24T08:34:09Z",
-   "summary": "",
-   "categories": [
-    "Central banks & rates",
-    "Inflation & growth"
-   ]
-  },
-  {
-   "title": "'Isolating' but 'hopeful': Making the most of Christmas without a job",
-   "url": "https://www.bbc.co.uk/news/articles/cr62p6vgvjyxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "region": "Global",
-   "official": false,
-   "published": "2026-12-24T07:51:44Z",
-   "summary": "Christmas comes with new challenges and opportunities for young people not in employment or education.",
-   "categories": [
-    "Markets"
    ]
   }
  ]
