@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T09:09:45Z",
+ "generated": "2026-12-29T00:09:15Z",
  "source": "https://www.amfiindia.com/api/sif-nfo",
  "note": "AMFI publishes the open-NFO list without dates. first_seen/last_seen are the dates SIFintel observed each offer on that list; launched_on is the scheme's first published NAV.",
  "open_count": 0,
@@ -189,8 +189,8 @@
    "sif_id": "20",
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-19",
-   "status": "closed",
-   "launched_on": null
+   "status": "launched",
+   "launched_on": "2026-12-28"
   },
   {
    "key": "infinity-sif__infinity-active-asset-allocator-long-short-fund",
