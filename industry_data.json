@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T23:00:48Z",
+ "generated": "2027-01-01T10:19:17Z",
  "source": "AMFI SIF Monthly Report — https://www.amfiindia.com/sif/sif-monthly",
  "basis": "Official AMFI industry figures. Every month is a whole-industry snapshot at the same month-end, so month-on-month comparisons are valid.",
  "units": "INR crore",
@@ -20,7 +20,8 @@
   "2026-11"
  ],
  "months_missing": [
-  "2026-12"
+  "2026-12",
+  "2027-01"
  ],
  "latest": "2026-11",
  "latest_total": {
